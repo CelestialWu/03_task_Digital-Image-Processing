@@ -1,6 +1,6 @@
 # 进度
 日期：2026-12-03（Asia/Shanghai）
-当前：Phase 0–4完成；Phase 5完成成像扰动拓展；Phase 6报告、PPT及演示材料完成，正在最终版式检查与归档。
+当前：Phase 0–4完成；Phase 5完成成像扰动拓展；Phase 6报告、PPT及演示材料与最终检查完成。
 - 已克隆用户指定仓库，初始提交120c04e；项目位于课程实验目录/实验四。
 - Python3.12.8，PyTorch2.9.1+cpu，torchvision0.24.1+cpu；CUDA不可用；32GB内存。
 - 建立隔离venv，复用已有科学计算库（system-site-packages）；后续保存实际依赖版本。
@@ -22,6 +22,9 @@
 - 在线/离线FP16精度对齐属于数值一致性修正；离线模型、阈值和测试指标未改变。OpenCV4.10.0.84已在项目venv内单独固定，全局环境未修改。
 - 21页报告、19页PPT（含备注）、2页独立局限清单、讲稿、答辩问答与迁移说明已生成；使用本机Office文件导出API生成真实布局PDF，保留原生DOCX/PPTX。
 
-下一步：核对最终版式、清单及Git提交；本人后续填写姓名学号、录制腾讯会议视频，并整合实验一至三提交。完整局限见docs/limitations.md。
+- 最终报告21页、局限清单2页、PPT19页均已用本机Office真实导出并检查；图表、页码、正文与表格未发现裁切或遮挡，定性图标签重排后可读。
+- 项目主体已于提交54b5dd9同步用户GitHub仓库；提交身份沿用该仓库已有初始提交作者，仅配置本仓库。
+
+本人后续填写姓名学号、录制腾讯会议视频，并整合实验一至三提交；移动硬盘迁移遵循deliverables/guides/migration.md。完整局限见docs/limitations.md。
 
 恢复入口：先阅读PROJECT_SPECIFICATION.md、AGENTS.md、docs/decisions.md和本文件；检查outputs/experiments各run_log.json与当前Python进程，不重复启动仍在运行的实验。默认命令从项目根目录使用.venv/Scripts/python.exe。

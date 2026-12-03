@@ -12,3 +12,5 @@ outputs/features/
 outputs/anomaly_maps/
 outputs/experiments/*/maps/
 outputs/logs/environment_full.txt
+outputs/logs/demo_stdout.log
+outputs/logs/demo_stderr.log

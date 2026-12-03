@@ -1,5 +1,0 @@
-INFO:     127.0.0.1:1026 - "GET /samples HTTP/1.1" 200 OK
-INFO:     127.0.0.1:1027 - "POST /predict HTTP/1.1" 200 OK
-INFO:     127.0.0.1:1061 - "POST /predict HTTP/1.1" 200 OK
-INFO:     127.0.0.1:1066 - "POST /predict HTTP/1.1" 200 OK
-INFO:     127.0.0.1:1075 - "POST /predict HTTP/1.1" 400 Bad Request
