@@ -1,0 +1,9 @@
+{
+  "category": "splicing_connectors",
+  "seeds": [42,123,2026],
+  "data_protocol": "Official directory roles; all mirrored normal files; raw counts and hashes audited; no test tuning",
+  "traditional": {"size":[512,256],"median_kernel":3,"opening_kernel":3,"min_component_area":35},
+  "deep": {"backbone":"facebook/dinov2-small","revision":"ed25f3a31f01632728cabb09d1542f84ab7b0056","size":[448,224],"clusters":8,"memory_size":512,"candidate_pool":16000,"projection_dim":24},
+  "calibration": {"normal_validation_quantile":0.95,"decision":"score > threshold","fusion":"equal weights after validation median/IQR scaling; floor 1e-6"},
+  "evaluation": {"groups":["all","logical","structural"],"spro_fpr_limit":0.05,"bootstrap_replicates":1000,"bootstrap_seed":2026}
+}

@@ -1,0 +1,14 @@
+.venv/
+data/raw/
+data/downloads/
+data/weights/
+work/
+__pycache__/
+*.pyc
+.pytest_cache/
+~$*
+outputs/checkpoints/
+outputs/features/
+outputs/anomaly_maps/
+outputs/experiments/*/maps/
+outputs/logs/environment_full.txt

@@ -1,0 +1,1815 @@
+{
+  "kind": "resnet",
+  "input_size": [
+    448,
+    224
+  ],
+  "patch_grid": [
+    32,
+    16
+  ],
+  "frozen": true,
+  "seconds": 33.859254599999986,
+  "rows": [
+    {
+      "path": "data/raw/splicing_connectors/train/good/000.png",
+      "feature": "outputs/features/resnet/train/good/000.npy",
+      "seconds": 0.1731990999996924
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/001.png",
+      "feature": "outputs/features/resnet/train/good/001.npy",
+      "seconds": 0.13104699999985314
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/002.png",
+      "feature": "outputs/features/resnet/train/good/002.npy",
+      "seconds": 0.09085510000022623
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/003.png",
+      "feature": "outputs/features/resnet/train/good/003.npy",
+      "seconds": 0.0974499999992986
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/004.png",
+      "feature": "outputs/features/resnet/train/good/004.npy",
+      "seconds": 0.10306990000026417
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/005.png",
+      "feature": "outputs/features/resnet/train/good/005.npy",
+      "seconds": 0.09959880000042176
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/006.png",
+      "feature": "outputs/features/resnet/train/good/006.npy",
+      "seconds": 0.0985899999996036
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/007.png",
+      "feature": "outputs/features/resnet/train/good/007.npy",
+      "seconds": 0.09062659999926836
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/008.png",
+      "feature": "outputs/features/resnet/train/good/008.npy",
+      "seconds": 0.08486679999987246
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/009.png",
+      "feature": "outputs/features/resnet/train/good/009.npy",
+      "seconds": 0.08134479999989708
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/010.png",
+      "feature": "outputs/features/resnet/train/good/010.npy",
+      "seconds": 0.08389270000043325
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/011.png",
+      "feature": "outputs/features/resnet/train/good/011.npy",
+      "seconds": 0.08204250000017055
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/012.png",
+      "feature": "outputs/features/resnet/train/good/012.npy",
+      "seconds": 0.08371420000003127
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/013.png",
+      "feature": "outputs/features/resnet/train/good/013.npy",
+      "seconds": 0.08398750000014843
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/014.png",
+      "feature": "outputs/features/resnet/train/good/014.npy",
+      "seconds": 0.07726550000006682
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/015.png",
+      "feature": "outputs/features/resnet/train/good/015.npy",
+      "seconds": 0.08392670000012004
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/016.png",
+      "feature": "outputs/features/resnet/train/good/016.npy",
+      "seconds": 0.07967769999959273
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/017.png",
+      "feature": "outputs/features/resnet/train/good/017.npy",
+      "seconds": 0.08081629999924189
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/018.png",
+      "feature": "outputs/features/resnet/train/good/018.npy",
+      "seconds": 0.08314659999996366
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/019.png",
+      "feature": "outputs/features/resnet/train/good/019.npy",
+      "seconds": 0.08401789999970788
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/020.png",
+      "feature": "outputs/features/resnet/train/good/020.npy",
+      "seconds": 0.0952012999996441
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/021.png",
+      "feature": "outputs/features/resnet/train/good/021.npy",
+      "seconds": 0.08762360000037006
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/022.png",
+      "feature": "outputs/features/resnet/train/good/022.npy",
+      "seconds": 0.08944419999988895
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/023.png",
+      "feature": "outputs/features/resnet/train/good/023.npy",
+      "seconds": 0.08490329999949608
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/024.png",
+      "feature": "outputs/features/resnet/train/good/024.npy",
+      "seconds": 0.09924919999957638
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/025.png",
+      "feature": "outputs/features/resnet/train/good/025.npy",
+      "seconds": 0.0837426999996751
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/026.png",
+      "feature": "outputs/features/resnet/train/good/026.npy",
+      "seconds": 0.08046520000061719
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/027.png",
+      "feature": "outputs/features/resnet/train/good/027.npy",
+      "seconds": 0.08413749999999709
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/028.png",
+      "feature": "outputs/features/resnet/train/good/028.npy",
+      "seconds": 0.09607710000000225
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/029.png",
+      "feature": "outputs/features/resnet/train/good/029.npy",
+      "seconds": 0.0886980000004769
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/030.png",
+      "feature": "outputs/features/resnet/train/good/030.npy",
+      "seconds": 0.09102029999939987
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/031.png",
+      "feature": "outputs/features/resnet/train/good/031.npy",
+      "seconds": 0.09095090000027994
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/032.png",
+      "feature": "outputs/features/resnet/train/good/032.npy",
+      "seconds": 0.07839210000020103
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/033.png",
+      "feature": "outputs/features/resnet/train/good/033.npy",
+      "seconds": 0.07838260000062292
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/034.png",
+      "feature": "outputs/features/resnet/train/good/034.npy",
+      "seconds": 0.08171470000070258
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/035.png",
+      "feature": "outputs/features/resnet/train/good/035.npy",
+      "seconds": 0.08665099999961967
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/036.png",
+      "feature": "outputs/features/resnet/train/good/036.npy",
+      "seconds": 0.08426000000054046
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/037.png",
+      "feature": "outputs/features/resnet/train/good/037.npy",
+      "seconds": 0.08304140000018378
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/038.png",
+      "feature": "outputs/features/resnet/train/good/038.npy",
+      "seconds": 0.08469240000067657
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/039.png",
+      "feature": "outputs/features/resnet/train/good/039.npy",
+      "seconds": 0.08339340000020457
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/040.png",
+      "feature": "outputs/features/resnet/train/good/040.npy",
+      "seconds": 0.09376009999959933
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/041.png",
+      "feature": "outputs/features/resnet/train/good/041.npy",
+      "seconds": 0.09829420000005484
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/042.png",
+      "feature": "outputs/features/resnet/train/good/042.npy",
+      "seconds": 0.08336840000083612
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/043.png",
+      "feature": "outputs/features/resnet/train/good/043.npy",
+      "seconds": 0.08416889999989507
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/044.png",
+      "feature": "outputs/features/resnet/train/good/044.npy",
+      "seconds": 0.09509389999948326
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/045.png",
+      "feature": "outputs/features/resnet/train/good/045.npy",
+      "seconds": 0.08948980000059237
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/046.png",
+      "feature": "outputs/features/resnet/train/good/046.npy",
+      "seconds": 0.09247719999984838
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/047.png",
+      "feature": "outputs/features/resnet/train/good/047.npy",
+      "seconds": 0.08718729999964125
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/048.png",
+      "feature": "outputs/features/resnet/train/good/048.npy",
+      "seconds": 0.08740430000034394
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/049.png",
+      "feature": "outputs/features/resnet/train/good/049.npy",
+      "seconds": 0.08031969999956345
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/050.png",
+      "feature": "outputs/features/resnet/train/good/050.npy",
+      "seconds": 0.08899459999975079
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/051.png",
+      "feature": "outputs/features/resnet/train/good/051.npy",
+      "seconds": 0.09222120000049472
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/052.png",
+      "feature": "outputs/features/resnet/train/good/052.npy",
+      "seconds": 0.08665170000040234
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/053.png",
+      "feature": "outputs/features/resnet/train/good/053.npy",
+      "seconds": 0.08650349999970786
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/054.png",
+      "feature": "outputs/features/resnet/train/good/054.npy",
+      "seconds": 0.08147230000031414
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/055.png",
+      "feature": "outputs/features/resnet/train/good/055.npy",
+      "seconds": 0.08216619999984687
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/056.png",
+      "feature": "outputs/features/resnet/train/good/056.npy",
+      "seconds": 0.09119909999935771
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/057.png",
+      "feature": "outputs/features/resnet/train/good/057.npy",
+      "seconds": 0.092114600000059
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/058.png",
+      "feature": "outputs/features/resnet/train/good/058.npy",
+      "seconds": 0.09066789999997127
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/059.png",
+      "feature": "outputs/features/resnet/train/good/059.npy",
+      "seconds": 0.08826109999972687
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/060.png",
+      "feature": "outputs/features/resnet/train/good/060.npy",
+      "seconds": 0.0897821999997177
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/061.png",
+      "feature": "outputs/features/resnet/train/good/061.npy",
+      "seconds": 0.09635470000011992
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/062.png",
+      "feature": "outputs/features/resnet/train/good/062.npy",
+      "seconds": 0.0783886999997776
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/063.png",
+      "feature": "outputs/features/resnet/train/good/063.npy",
+      "seconds": 0.08078070000010484
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/064.png",
+      "feature": "outputs/features/resnet/train/good/064.npy",
+      "seconds": 0.08276769999974931
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/065.png",
+      "feature": "outputs/features/resnet/train/good/065.npy",
+      "seconds": 0.08159819999946194
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/066.png",
+      "feature": "outputs/features/resnet/train/good/066.npy",
+      "seconds": 0.08753410000008444
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/067.png",
+      "feature": "outputs/features/resnet/train/good/067.npy",
+      "seconds": 0.08135649999985617
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/068.png",
+      "feature": "outputs/features/resnet/train/good/068.npy",
+      "seconds": 0.08372489999965183
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/069.png",
+      "feature": "outputs/features/resnet/train/good/069.npy",
+      "seconds": 0.0833375000001979
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/070.png",
+      "feature": "outputs/features/resnet/train/good/070.npy",
+      "seconds": 0.08599679999952059
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/071.png",
+      "feature": "outputs/features/resnet/train/good/071.npy",
+      "seconds": 0.0869139999995241
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/072.png",
+      "feature": "outputs/features/resnet/train/good/072.npy",
+      "seconds": 0.08609339999929944
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/073.png",
+      "feature": "outputs/features/resnet/train/good/073.npy",
+      "seconds": 0.09343900000021677
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/074.png",
+      "feature": "outputs/features/resnet/train/good/074.npy",
+      "seconds": 0.08644549999917217
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/075.png",
+      "feature": "outputs/features/resnet/train/good/075.npy",
+      "seconds": 0.09207570000035048
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/076.png",
+      "feature": "outputs/features/resnet/train/good/076.npy",
+      "seconds": 0.08749650000027032
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/077.png",
+      "feature": "outputs/features/resnet/train/good/077.npy",
+      "seconds": 0.09967560000040976
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/078.png",
+      "feature": "outputs/features/resnet/train/good/078.npy",
+      "seconds": 0.09258399999998801
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/079.png",
+      "feature": "outputs/features/resnet/train/good/079.npy",
+      "seconds": 0.09718970000085392
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/080.png",
+      "feature": "outputs/features/resnet/train/good/080.npy",
+      "seconds": 0.09831789999952889
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/081.png",
+      "feature": "outputs/features/resnet/train/good/081.npy",
+      "seconds": 0.08876930000042194
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/082.png",
+      "feature": "outputs/features/resnet/train/good/082.npy",
+      "seconds": 0.08942639999986568
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/083.png",
+      "feature": "outputs/features/resnet/train/good/083.npy",
+      "seconds": 0.09151980000024196
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/084.png",
+      "feature": "outputs/features/resnet/train/good/084.npy",
+      "seconds": 0.1075909999999567
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/085.png",
+      "feature": "outputs/features/resnet/train/good/085.npy",
+      "seconds": 0.08680219999951078
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/086.png",
+      "feature": "outputs/features/resnet/train/good/086.npy",
+      "seconds": 0.08259550000002491
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/087.png",
+      "feature": "outputs/features/resnet/train/good/087.npy",
+      "seconds": 0.08836739999969723
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/088.png",
+      "feature": "outputs/features/resnet/train/good/088.npy",
+      "seconds": 0.08875689999968017
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/089.png",
+      "feature": "outputs/features/resnet/train/good/089.npy",
+      "seconds": 0.09315080000033049
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/090.png",
+      "feature": "outputs/features/resnet/train/good/090.npy",
+      "seconds": 0.0857663999995566
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/091.png",
+      "feature": "outputs/features/resnet/train/good/091.npy",
+      "seconds": 0.09207700000024488
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/092.png",
+      "feature": "outputs/features/resnet/train/good/092.npy",
+      "seconds": 0.09770160000061878
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/093.png",
+      "feature": "outputs/features/resnet/train/good/093.npy",
+      "seconds": 0.08285479999995005
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/094.png",
+      "feature": "outputs/features/resnet/train/good/094.npy",
+      "seconds": 0.08309370000006311
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/095.png",
+      "feature": "outputs/features/resnet/train/good/095.npy",
+      "seconds": 0.0975005999998757
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/096.png",
+      "feature": "outputs/features/resnet/train/good/096.npy",
+      "seconds": 0.09277269999984128
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/097.png",
+      "feature": "outputs/features/resnet/train/good/097.npy",
+      "seconds": 0.09251159999985248
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/098.png",
+      "feature": "outputs/features/resnet/train/good/098.npy",
+      "seconds": 0.091750100000354
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/099.png",
+      "feature": "outputs/features/resnet/train/good/099.npy",
+      "seconds": 0.08407450000049721
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/100.png",
+      "feature": "outputs/features/resnet/train/good/100.npy",
+      "seconds": 0.08981190000031347
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/101.png",
+      "feature": "outputs/features/resnet/train/good/101.npy",
+      "seconds": 0.08928000000014435
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/102.png",
+      "feature": "outputs/features/resnet/train/good/102.npy",
+      "seconds": 0.09318970000003901
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/103.png",
+      "feature": "outputs/features/resnet/train/good/103.npy",
+      "seconds": 0.08980479999991076
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/104.png",
+      "feature": "outputs/features/resnet/train/good/104.npy",
+      "seconds": 0.08271979999972245
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/105.png",
+      "feature": "outputs/features/resnet/train/good/105.npy",
+      "seconds": 0.09107130000029429
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/106.png",
+      "feature": "outputs/features/resnet/train/good/106.npy",
+      "seconds": 0.09779969999999594
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/107.png",
+      "feature": "outputs/features/resnet/train/good/107.npy",
+      "seconds": 0.09309769999981654
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/108.png",
+      "feature": "outputs/features/resnet/train/good/108.npy",
+      "seconds": 0.09395700000004581
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/109.png",
+      "feature": "outputs/features/resnet/train/good/109.npy",
+      "seconds": 0.0969132999998692
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/110.png",
+      "feature": "outputs/features/resnet/train/good/110.npy",
+      "seconds": 0.08840000000054715
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/111.png",
+      "feature": "outputs/features/resnet/train/good/111.npy",
+      "seconds": 0.1035053000005064
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/112.png",
+      "feature": "outputs/features/resnet/train/good/112.npy",
+      "seconds": 0.10193660000004456
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/113.png",
+      "feature": "outputs/features/resnet/train/good/113.npy",
+      "seconds": 0.084984600000098
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/114.png",
+      "feature": "outputs/features/resnet/train/good/114.npy",
+      "seconds": 0.09281230000033247
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/115.png",
+      "feature": "outputs/features/resnet/train/good/115.npy",
+      "seconds": 0.09857360000023618
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/116.png",
+      "feature": "outputs/features/resnet/train/good/116.npy",
+      "seconds": 0.09515540000029432
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/117.png",
+      "feature": "outputs/features/resnet/train/good/117.npy",
+      "seconds": 0.08934959999987768
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/118.png",
+      "feature": "outputs/features/resnet/train/good/118.npy",
+      "seconds": 0.08442040000045381
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/119.png",
+      "feature": "outputs/features/resnet/train/good/119.npy",
+      "seconds": 0.09123249999993277
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/120.png",
+      "feature": "outputs/features/resnet/train/good/120.npy",
+      "seconds": 0.08609729999989213
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/121.png",
+      "feature": "outputs/features/resnet/train/good/121.npy",
+      "seconds": 0.08842149999964022
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/122.png",
+      "feature": "outputs/features/resnet/train/good/122.npy",
+      "seconds": 0.09191370000007737
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/123.png",
+      "feature": "outputs/features/resnet/train/good/123.npy",
+      "seconds": 0.09001589999934367
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/124.png",
+      "feature": "outputs/features/resnet/train/good/124.npy",
+      "seconds": 0.08457519999956276
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/125.png",
+      "feature": "outputs/features/resnet/train/good/125.npy",
+      "seconds": 0.1059080000004542
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/126.png",
+      "feature": "outputs/features/resnet/train/good/126.npy",
+      "seconds": 0.09275909999996657
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/127.png",
+      "feature": "outputs/features/resnet/train/good/127.npy",
+      "seconds": 0.09298459999990882
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/128.png",
+      "feature": "outputs/features/resnet/train/good/128.npy",
+      "seconds": 0.0945134000003236
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/129.png",
+      "feature": "outputs/features/resnet/train/good/129.npy",
+      "seconds": 0.09014029999980266
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/130.png",
+      "feature": "outputs/features/resnet/train/good/130.npy",
+      "seconds": 0.10282719999941037
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/131.png",
+      "feature": "outputs/features/resnet/train/good/131.npy",
+      "seconds": 0.10175919999983307
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/132.png",
+      "feature": "outputs/features/resnet/train/good/132.npy",
+      "seconds": 0.1124971999997797
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/133.png",
+      "feature": "outputs/features/resnet/train/good/133.npy",
+      "seconds": 0.09475829999973939
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/134.png",
+      "feature": "outputs/features/resnet/train/good/134.npy",
+      "seconds": 0.09452959999998711
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/135.png",
+      "feature": "outputs/features/resnet/train/good/135.npy",
+      "seconds": 0.09146429999964312
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/136.png",
+      "feature": "outputs/features/resnet/train/good/136.npy",
+      "seconds": 0.09141559999989113
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/137.png",
+      "feature": "outputs/features/resnet/train/good/137.npy",
+      "seconds": 0.09269870000025549
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/138.png",
+      "feature": "outputs/features/resnet/train/good/138.npy",
+      "seconds": 0.09034770000016579
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/139.png",
+      "feature": "outputs/features/resnet/train/good/139.npy",
+      "seconds": 0.09427159999995638
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/140.png",
+      "feature": "outputs/features/resnet/train/good/140.npy",
+      "seconds": 0.09123949999957404
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/141.png",
+      "feature": "outputs/features/resnet/train/good/141.npy",
+      "seconds": 0.09795459999986633
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/142.png",
+      "feature": "outputs/features/resnet/train/good/142.npy",
+      "seconds": 0.0959844000008161
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/143.png",
+      "feature": "outputs/features/resnet/train/good/143.npy",
+      "seconds": 0.08094729999993433
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/144.png",
+      "feature": "outputs/features/resnet/train/good/144.npy",
+      "seconds": 0.09729090000018914
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/145.png",
+      "feature": "outputs/features/resnet/train/good/145.npy",
+      "seconds": 0.09021660000053089
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/146.png",
+      "feature": "outputs/features/resnet/train/good/146.npy",
+      "seconds": 0.09398359999977401
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/147.png",
+      "feature": "outputs/features/resnet/train/good/147.npy",
+      "seconds": 0.09696530000019266
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/148.png",
+      "feature": "outputs/features/resnet/train/good/148.npy",
+      "seconds": 0.09052840000003926
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/149.png",
+      "feature": "outputs/features/resnet/train/good/149.npy",
+      "seconds": 0.08166429999982938
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/150.png",
+      "feature": "outputs/features/resnet/train/good/150.npy",
+      "seconds": 0.09853240000029473
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/151.png",
+      "feature": "outputs/features/resnet/train/good/151.npy",
+      "seconds": 0.09333299999980227
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/152.png",
+      "feature": "outputs/features/resnet/train/good/152.npy",
+      "seconds": 0.09668489999967278
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/153.png",
+      "feature": "outputs/features/resnet/train/good/153.npy",
+      "seconds": 0.10892250000051718
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/154.png",
+      "feature": "outputs/features/resnet/train/good/154.npy",
+      "seconds": 0.08801969999967696
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/155.png",
+      "feature": "outputs/features/resnet/train/good/155.npy",
+      "seconds": 0.09574229999998352
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/156.png",
+      "feature": "outputs/features/resnet/train/good/156.npy",
+      "seconds": 0.0840979000004154
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/157.png",
+      "feature": "outputs/features/resnet/train/good/157.npy",
+      "seconds": 0.07980589999988297
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/158.png",
+      "feature": "outputs/features/resnet/train/good/158.npy",
+      "seconds": 0.09252029999970546
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/159.png",
+      "feature": "outputs/features/resnet/train/good/159.npy",
+      "seconds": 0.09495059999972
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/160.png",
+      "feature": "outputs/features/resnet/train/good/160.npy",
+      "seconds": 0.09650479999982053
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/161.png",
+      "feature": "outputs/features/resnet/train/good/161.npy",
+      "seconds": 0.09101240000018151
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/162.png",
+      "feature": "outputs/features/resnet/train/good/162.npy",
+      "seconds": 0.09964169999966543
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/163.png",
+      "feature": "outputs/features/resnet/train/good/163.npy",
+      "seconds": 0.10183530000085739
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/164.png",
+      "feature": "outputs/features/resnet/train/good/164.npy",
+      "seconds": 0.0904011000002356
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/165.png",
+      "feature": "outputs/features/resnet/train/good/165.npy",
+      "seconds": 0.09365129999969213
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/166.png",
+      "feature": "outputs/features/resnet/train/good/166.npy",
+      "seconds": 0.09090399999968213
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/167.png",
+      "feature": "outputs/features/resnet/train/good/167.npy",
+      "seconds": 0.09021189999930357
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/168.png",
+      "feature": "outputs/features/resnet/train/good/168.npy",
+      "seconds": 0.09788380000009056
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/169.png",
+      "feature": "outputs/features/resnet/train/good/169.npy",
+      "seconds": 0.09402979999958916
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/170.png",
+      "feature": "outputs/features/resnet/train/good/170.npy",
+      "seconds": 0.08846340000036435
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/171.png",
+      "feature": "outputs/features/resnet/train/good/171.npy",
+      "seconds": 0.09028910000051837
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/172.png",
+      "feature": "outputs/features/resnet/train/good/172.npy",
+      "seconds": 0.09006529999987833
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/173.png",
+      "feature": "outputs/features/resnet/train/good/173.npy",
+      "seconds": 0.09248620000016672
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/174.png",
+      "feature": "outputs/features/resnet/train/good/174.npy",
+      "seconds": 0.0814860000000408
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/175.png",
+      "feature": "outputs/features/resnet/train/good/175.npy",
+      "seconds": 0.09088039999915054
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/176.png",
+      "feature": "outputs/features/resnet/train/good/176.npy",
+      "seconds": 0.08777310000004945
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/177.png",
+      "feature": "outputs/features/resnet/train/good/177.npy",
+      "seconds": 0.09977810000054887
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/178.png",
+      "feature": "outputs/features/resnet/train/good/178.npy",
+      "seconds": 0.0962878999998793
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/179.png",
+      "feature": "outputs/features/resnet/train/good/179.npy",
+      "seconds": 0.0940296999997372
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/180.png",
+      "feature": "outputs/features/resnet/train/good/180.npy",
+      "seconds": 0.08989849999943544
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/181.png",
+      "feature": "outputs/features/resnet/train/good/181.npy",
+      "seconds": 0.09007720000045083
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/182.png",
+      "feature": "outputs/features/resnet/train/good/182.npy",
+      "seconds": 0.0876142000006439
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/183.png",
+      "feature": "outputs/features/resnet/train/good/183.npy",
+      "seconds": 0.0966614999997546
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/184.png",
+      "feature": "outputs/features/resnet/train/good/184.npy",
+      "seconds": 0.08999120000044059
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/185.png",
+      "feature": "outputs/features/resnet/train/good/185.npy",
+      "seconds": 0.09000250000008236
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/186.png",
+      "feature": "outputs/features/resnet/train/good/186.npy",
+      "seconds": 0.09835060000023077
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/187.png",
+      "feature": "outputs/features/resnet/train/good/187.npy",
+      "seconds": 0.08815190000041184
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/188.png",
+      "feature": "outputs/features/resnet/train/good/188.npy",
+      "seconds": 0.09434590000000753
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/189.png",
+      "feature": "outputs/features/resnet/train/good/189.npy",
+      "seconds": 0.08762269999988348
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/190.png",
+      "feature": "outputs/features/resnet/train/good/190.npy",
+      "seconds": 0.08645879999949102
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/191.png",
+      "feature": "outputs/features/resnet/train/good/191.npy",
+      "seconds": 0.08240849999947386
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/192.png",
+      "feature": "outputs/features/resnet/train/good/192.npy",
+      "seconds": 0.12304050000057032
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/193.png",
+      "feature": "outputs/features/resnet/train/good/193.npy",
+      "seconds": 0.11697930000082124
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/194.png",
+      "feature": "outputs/features/resnet/train/good/194.npy",
+      "seconds": 0.08972679999988031
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/195.png",
+      "feature": "outputs/features/resnet/train/good/195.npy",
+      "seconds": 0.09406650000073569
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/196.png",
+      "feature": "outputs/features/resnet/train/good/196.npy",
+      "seconds": 0.09306319999996049
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/197.png",
+      "feature": "outputs/features/resnet/train/good/197.npy",
+      "seconds": 0.09086370000022725
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/198.png",
+      "feature": "outputs/features/resnet/train/good/198.npy",
+      "seconds": 0.08856439999999566
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/199.png",
+      "feature": "outputs/features/resnet/train/good/199.npy",
+      "seconds": 0.08717510000042239
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/200.png",
+      "feature": "outputs/features/resnet/train/good/200.npy",
+      "seconds": 0.09273979999943549
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/201.png",
+      "feature": "outputs/features/resnet/train/good/201.npy",
+      "seconds": 0.08126280000033148
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/202.png",
+      "feature": "outputs/features/resnet/train/good/202.npy",
+      "seconds": 0.08543659999941156
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/203.png",
+      "feature": "outputs/features/resnet/train/good/203.npy",
+      "seconds": 0.08376900000075693
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/204.png",
+      "feature": "outputs/features/resnet/train/good/204.npy",
+      "seconds": 0.08752900000035879
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/205.png",
+      "feature": "outputs/features/resnet/train/good/205.npy",
+      "seconds": 0.09779390000039712
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/206.png",
+      "feature": "outputs/features/resnet/train/good/206.npy",
+      "seconds": 0.09711779999997816
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/207.png",
+      "feature": "outputs/features/resnet/train/good/207.npy",
+      "seconds": 0.08521319999999832
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/208.png",
+      "feature": "outputs/features/resnet/train/good/208.npy",
+      "seconds": 0.09222290000070643
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/209.png",
+      "feature": "outputs/features/resnet/train/good/209.npy",
+      "seconds": 0.08982550000018819
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/210.png",
+      "feature": "outputs/features/resnet/train/good/210.npy",
+      "seconds": 0.08651900000040769
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/211.png",
+      "feature": "outputs/features/resnet/train/good/211.npy",
+      "seconds": 0.08698959999946965
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/212.png",
+      "feature": "outputs/features/resnet/train/good/212.npy",
+      "seconds": 0.08917579999979353
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/213.png",
+      "feature": "outputs/features/resnet/train/good/213.npy",
+      "seconds": 0.08789059999980964
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/214.png",
+      "feature": "outputs/features/resnet/train/good/214.npy",
+      "seconds": 0.0922989000000598
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/215.png",
+      "feature": "outputs/features/resnet/train/good/215.npy",
+      "seconds": 0.09217360000002373
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/216.png",
+      "feature": "outputs/features/resnet/train/good/216.npy",
+      "seconds": 0.09017579999999725
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/217.png",
+      "feature": "outputs/features/resnet/train/good/217.npy",
+      "seconds": 0.08510070000011183
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/218.png",
+      "feature": "outputs/features/resnet/train/good/218.npy",
+      "seconds": 0.09490199999981996
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/219.png",
+      "feature": "outputs/features/resnet/train/good/219.npy",
+      "seconds": 0.09327999999914027
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/220.png",
+      "feature": "outputs/features/resnet/train/good/220.npy",
+      "seconds": 0.08662269999967975
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/221.png",
+      "feature": "outputs/features/resnet/train/good/221.npy",
+      "seconds": 0.09009339999920485
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/222.png",
+      "feature": "outputs/features/resnet/train/good/222.npy",
+      "seconds": 0.09017479999965872
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/223.png",
+      "feature": "outputs/features/resnet/train/good/223.npy",
+      "seconds": 0.09033499999986816
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/224.png",
+      "feature": "outputs/features/resnet/train/good/224.npy",
+      "seconds": 0.08943589999944379
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/225.png",
+      "feature": "outputs/features/resnet/train/good/225.npy",
+      "seconds": 0.08814260000053764
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/226.png",
+      "feature": "outputs/features/resnet/train/good/226.npy",
+      "seconds": 0.08957290000034845
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/227.png",
+      "feature": "outputs/features/resnet/train/good/227.npy",
+      "seconds": 0.09284529999968072
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/228.png",
+      "feature": "outputs/features/resnet/train/good/228.npy",
+      "seconds": 0.10054749999926571
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/229.png",
+      "feature": "outputs/features/resnet/train/good/229.npy",
+      "seconds": 0.08592870000029507
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/230.png",
+      "feature": "outputs/features/resnet/train/good/230.npy",
+      "seconds": 0.08628870000029565
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/231.png",
+      "feature": "outputs/features/resnet/train/good/231.npy",
+      "seconds": 0.09365370000068651
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/232.png",
+      "feature": "outputs/features/resnet/train/good/232.npy",
+      "seconds": 0.08945630000016536
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/233.png",
+      "feature": "outputs/features/resnet/train/good/233.npy",
+      "seconds": 0.10015850000036153
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/234.png",
+      "feature": "outputs/features/resnet/train/good/234.npy",
+      "seconds": 0.08959539999978006
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/235.png",
+      "feature": "outputs/features/resnet/train/good/235.npy",
+      "seconds": 0.09736979999979667
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/236.png",
+      "feature": "outputs/features/resnet/train/good/236.npy",
+      "seconds": 0.09265890000006038
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/237.png",
+      "feature": "outputs/features/resnet/train/good/237.npy",
+      "seconds": 0.0961594000000332
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/238.png",
+      "feature": "outputs/features/resnet/train/good/238.npy",
+      "seconds": 0.09615780000058294
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/239.png",
+      "feature": "outputs/features/resnet/train/good/239.npy",
+      "seconds": 0.08766089999971882
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/240.png",
+      "feature": "outputs/features/resnet/train/good/240.npy",
+      "seconds": 0.08966240000063408
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/241.png",
+      "feature": "outputs/features/resnet/train/good/241.npy",
+      "seconds": 0.0866267000001244
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/242.png",
+      "feature": "outputs/features/resnet/train/good/242.npy",
+      "seconds": 0.08178850000058446
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/243.png",
+      "feature": "outputs/features/resnet/train/good/243.npy",
+      "seconds": 0.09099839999998949
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/244.png",
+      "feature": "outputs/features/resnet/train/good/244.npy",
+      "seconds": 0.09191170000030979
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/245.png",
+      "feature": "outputs/features/resnet/train/good/245.npy",
+      "seconds": 0.09269150000000081
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/246.png",
+      "feature": "outputs/features/resnet/train/good/246.npy",
+      "seconds": 0.09215509999921778
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/247.png",
+      "feature": "outputs/features/resnet/train/good/247.npy",
+      "seconds": 0.08954530000028171
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/248.png",
+      "feature": "outputs/features/resnet/train/good/248.npy",
+      "seconds": 0.09039430000029824
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/249.png",
+      "feature": "outputs/features/resnet/train/good/249.npy",
+      "seconds": 0.09753030000047147
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/250.png",
+      "feature": "outputs/features/resnet/train/good/250.npy",
+      "seconds": 0.09322769999926095
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/251.png",
+      "feature": "outputs/features/resnet/train/good/251.npy",
+      "seconds": 0.09641230000033829
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/252.png",
+      "feature": "outputs/features/resnet/train/good/252.npy",
+      "seconds": 0.10155430000031629
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/253.png",
+      "feature": "outputs/features/resnet/train/good/253.npy",
+      "seconds": 0.09355179999965912
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/254.png",
+      "feature": "outputs/features/resnet/train/good/254.npy",
+      "seconds": 0.09266100000058941
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/255.png",
+      "feature": "outputs/features/resnet/train/good/255.npy",
+      "seconds": 0.09178419999989273
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/256.png",
+      "feature": "outputs/features/resnet/train/good/256.npy",
+      "seconds": 0.09314180000001215
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/257.png",
+      "feature": "outputs/features/resnet/train/good/257.npy",
+      "seconds": 0.09759439999925235
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/258.png",
+      "feature": "outputs/features/resnet/train/good/258.npy",
+      "seconds": 0.08872580000024755
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/259.png",
+      "feature": "outputs/features/resnet/train/good/259.npy",
+      "seconds": 0.09391129999949044
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/260.png",
+      "feature": "outputs/features/resnet/train/good/260.npy",
+      "seconds": 0.09585120000065217
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/261.png",
+      "feature": "outputs/features/resnet/train/good/261.npy",
+      "seconds": 0.10243290000016714
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/262.png",
+      "feature": "outputs/features/resnet/train/good/262.npy",
+      "seconds": 0.09422320000066975
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/263.png",
+      "feature": "outputs/features/resnet/train/good/263.npy",
+      "seconds": 0.08985329999995884
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/264.png",
+      "feature": "outputs/features/resnet/train/good/264.npy",
+      "seconds": 0.09992899999997462
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/265.png",
+      "feature": "outputs/features/resnet/train/good/265.npy",
+      "seconds": 0.09827239999958692
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/266.png",
+      "feature": "outputs/features/resnet/train/good/266.npy",
+      "seconds": 0.1012987999993129
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/267.png",
+      "feature": "outputs/features/resnet/train/good/267.npy",
+      "seconds": 0.09453909999956522
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/268.png",
+      "feature": "outputs/features/resnet/train/good/268.npy",
+      "seconds": 0.09326429999964603
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/269.png",
+      "feature": "outputs/features/resnet/train/good/269.npy",
+      "seconds": 0.09255099999973027
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/270.png",
+      "feature": "outputs/features/resnet/train/good/270.npy",
+      "seconds": 0.09336709999934101
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/271.png",
+      "feature": "outputs/features/resnet/train/good/271.npy",
+      "seconds": 0.08830259999922419
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/272.png",
+      "feature": "outputs/features/resnet/train/good/272.npy",
+      "seconds": 0.0874284000001353
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/273.png",
+      "feature": "outputs/features/resnet/train/good/273.npy",
+      "seconds": 0.0831175000002986
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/274.png",
+      "feature": "outputs/features/resnet/train/good/274.npy",
+      "seconds": 0.09437590000015916
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/275.png",
+      "feature": "outputs/features/resnet/train/good/275.npy",
+      "seconds": 0.08825989999968442
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/276.png",
+      "feature": "outputs/features/resnet/train/good/276.npy",
+      "seconds": 0.09061800000017683
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/277.png",
+      "feature": "outputs/features/resnet/train/good/277.npy",
+      "seconds": 0.09761909999997442
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/278.png",
+      "feature": "outputs/features/resnet/train/good/278.npy",
+      "seconds": 0.0959936999997808
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/279.png",
+      "feature": "outputs/features/resnet/train/good/279.npy",
+      "seconds": 0.09694989999934478
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/280.png",
+      "feature": "outputs/features/resnet/train/good/280.npy",
+      "seconds": 0.09095580000030168
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/281.png",
+      "feature": "outputs/features/resnet/train/good/281.npy",
+      "seconds": 0.09319419999974343
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/282.png",
+      "feature": "outputs/features/resnet/train/good/282.npy",
+      "seconds": 0.09961130000010598
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/283.png",
+      "feature": "outputs/features/resnet/train/good/283.npy",
+      "seconds": 0.1043442000000141
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/284.png",
+      "feature": "outputs/features/resnet/train/good/284.npy",
+      "seconds": 0.09499529999993683
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/285.png",
+      "feature": "outputs/features/resnet/train/good/285.npy",
+      "seconds": 0.09940800000003946
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/286.png",
+      "feature": "outputs/features/resnet/train/good/286.npy",
+      "seconds": 0.11023690000001807
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/287.png",
+      "feature": "outputs/features/resnet/train/good/287.npy",
+      "seconds": 0.10445379999964644
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/288.png",
+      "feature": "outputs/features/resnet/train/good/288.npy",
+      "seconds": 0.1037493000003451
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/289.png",
+      "feature": "outputs/features/resnet/train/good/289.npy",
+      "seconds": 0.11093119999986811
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/290.png",
+      "feature": "outputs/features/resnet/train/good/290.npy",
+      "seconds": 0.1186535000006188
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/291.png",
+      "feature": "outputs/features/resnet/train/good/291.npy",
+      "seconds": 0.10509780000029423
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/292.png",
+      "feature": "outputs/features/resnet/train/good/292.npy",
+      "seconds": 0.1008308999998917
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/293.png",
+      "feature": "outputs/features/resnet/train/good/293.npy",
+      "seconds": 0.11088400000062393
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/294.png",
+      "feature": "outputs/features/resnet/train/good/294.npy",
+      "seconds": 0.10953729999982897
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/295.png",
+      "feature": "outputs/features/resnet/train/good/295.npy",
+      "seconds": 0.12047210000037012
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/296.png",
+      "feature": "outputs/features/resnet/train/good/296.npy",
+      "seconds": 0.11868709999998828
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/297.png",
+      "feature": "outputs/features/resnet/train/good/297.npy",
+      "seconds": 0.10334519999923941
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/298.png",
+      "feature": "outputs/features/resnet/train/good/298.npy",
+      "seconds": 0.09524729999975534
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/299.png",
+      "feature": "outputs/features/resnet/train/good/299.npy",
+      "seconds": 0.10376809999979741
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/300.png",
+      "feature": "outputs/features/resnet/train/good/300.npy",
+      "seconds": 0.10274529999969673
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/301.png",
+      "feature": "outputs/features/resnet/train/good/301.npy",
+      "seconds": 0.10457779999978811
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/302.png",
+      "feature": "outputs/features/resnet/train/good/302.npy",
+      "seconds": 0.10469050000028801
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/303.png",
+      "feature": "outputs/features/resnet/train/good/303.npy",
+      "seconds": 0.09531459999925573
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/304.png",
+      "feature": "outputs/features/resnet/train/good/304.npy",
+      "seconds": 0.09438779999982216
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/305.png",
+      "feature": "outputs/features/resnet/train/good/305.npy",
+      "seconds": 0.09474390000013955
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/306.png",
+      "feature": "outputs/features/resnet/train/good/306.npy",
+      "seconds": 0.09314519999952608
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/307.png",
+      "feature": "outputs/features/resnet/train/good/307.npy",
+      "seconds": 0.09032109999952809
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/308.png",
+      "feature": "outputs/features/resnet/train/good/308.npy",
+      "seconds": 0.08368109999992157
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/309.png",
+      "feature": "outputs/features/resnet/train/good/309.npy",
+      "seconds": 0.09023829999932786
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/310.png",
+      "feature": "outputs/features/resnet/train/good/310.npy",
+      "seconds": 0.09332410000024538
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/311.png",
+      "feature": "outputs/features/resnet/train/good/311.npy",
+      "seconds": 0.09687699999994948
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/312.png",
+      "feature": "outputs/features/resnet/train/good/312.npy",
+      "seconds": 0.10285599999951955
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/313.png",
+      "feature": "outputs/features/resnet/train/good/313.npy",
+      "seconds": 0.10028969999984838
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/314.png",
+      "feature": "outputs/features/resnet/train/good/314.npy",
+      "seconds": 0.10773609999978362
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/315.png",
+      "feature": "outputs/features/resnet/train/good/315.npy",
+      "seconds": 0.11704529999951774
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/316.png",
+      "feature": "outputs/features/resnet/train/good/316.npy",
+      "seconds": 0.0980280000003404
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/317.png",
+      "feature": "outputs/features/resnet/train/good/317.npy",
+      "seconds": 0.12477279999984603
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/318.png",
+      "feature": "outputs/features/resnet/train/good/318.npy",
+      "seconds": 0.1175757999999405
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/319.png",
+      "feature": "outputs/features/resnet/train/good/319.npy",
+      "seconds": 0.10769079999954556
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/320.png",
+      "feature": "outputs/features/resnet/train/good/320.npy",
+      "seconds": 0.10108829999990121
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/321.png",
+      "feature": "outputs/features/resnet/train/good/321.npy",
+      "seconds": 0.10174430000006396
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/322.png",
+      "feature": "outputs/features/resnet/train/good/322.npy",
+      "seconds": 0.10741579999921669
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/323.png",
+      "feature": "outputs/features/resnet/train/good/323.npy",
+      "seconds": 0.09724370000003546
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/324.png",
+      "feature": "outputs/features/resnet/train/good/324.npy",
+      "seconds": 0.10048689999985072
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/325.png",
+      "feature": "outputs/features/resnet/train/good/325.npy",
+      "seconds": 0.10577670000020589
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/326.png",
+      "feature": "outputs/features/resnet/train/good/326.npy",
+      "seconds": 0.11080690000017057
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/327.png",
+      "feature": "outputs/features/resnet/train/good/327.npy",
+      "seconds": 0.10351040000023204
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/328.png",
+      "feature": "outputs/features/resnet/train/good/328.npy",
+      "seconds": 0.09733609999966575
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/329.png",
+      "feature": "outputs/features/resnet/train/good/329.npy",
+      "seconds": 0.10187909999967815
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/330.png",
+      "feature": "outputs/features/resnet/train/good/330.npy",
+      "seconds": 0.10717530000056286
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/331.png",
+      "feature": "outputs/features/resnet/train/good/331.npy",
+      "seconds": 0.09473230000003241
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/332.png",
+      "feature": "outputs/features/resnet/train/good/332.npy",
+      "seconds": 0.10572330000013608
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/333.png",
+      "feature": "outputs/features/resnet/train/good/333.npy",
+      "seconds": 0.10620680000010907
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/334.png",
+      "feature": "outputs/features/resnet/train/good/334.npy",
+      "seconds": 0.10857880000003206
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/335.png",
+      "feature": "outputs/features/resnet/train/good/335.npy",
+      "seconds": 0.116576399999758
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/336.png",
+      "feature": "outputs/features/resnet/train/good/336.npy",
+      "seconds": 0.0865553000003274
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/337.png",
+      "feature": "outputs/features/resnet/train/good/337.npy",
+      "seconds": 0.09814890000052401
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/338.png",
+      "feature": "outputs/features/resnet/train/good/338.npy",
+      "seconds": 0.10727029999998194
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/339.png",
+      "feature": "outputs/features/resnet/train/good/339.npy",
+      "seconds": 0.10406370000055176
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/340.png",
+      "feature": "outputs/features/resnet/train/good/340.npy",
+      "seconds": 0.10767279999981838
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/341.png",
+      "feature": "outputs/features/resnet/train/good/341.npy",
+      "seconds": 0.11224440000023606
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/342.png",
+      "feature": "outputs/features/resnet/train/good/342.npy",
+      "seconds": 0.09651989999929356
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/343.png",
+      "feature": "outputs/features/resnet/train/good/343.npy",
+      "seconds": 0.10714390000066487
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/344.png",
+      "feature": "outputs/features/resnet/train/good/344.npy",
+      "seconds": 0.10683950000020559
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/345.png",
+      "feature": "outputs/features/resnet/train/good/345.npy",
+      "seconds": 0.10786590000043361
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/346.png",
+      "feature": "outputs/features/resnet/train/good/346.npy",
+      "seconds": 0.10275939999974071
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/347.png",
+      "feature": "outputs/features/resnet/train/good/347.npy",
+      "seconds": 0.11091359999954875
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/348.png",
+      "feature": "outputs/features/resnet/train/good/348.npy",
+      "seconds": 0.09101420000024518
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/349.png",
+      "feature": "outputs/features/resnet/train/good/349.npy",
+      "seconds": 0.10510040000008303
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/350.png",
+      "feature": "outputs/features/resnet/train/good/350.npy",
+      "seconds": 0.09815170000001672
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/351.png",
+      "feature": "outputs/features/resnet/train/good/351.npy",
+      "seconds": 0.09240289999979723
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/352.png",
+      "feature": "outputs/features/resnet/train/good/352.npy",
+      "seconds": 0.09661529999993945
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/353.png",
+      "feature": "outputs/features/resnet/train/good/353.npy",
+      "seconds": 0.08587509999961185
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/354.png",
+      "feature": "outputs/features/resnet/train/good/354.npy",
+      "seconds": 0.08506980000038311
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/355.png",
+      "feature": "outputs/features/resnet/train/good/355.npy",
+      "seconds": 0.09329829999933281
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/356.png",
+      "feature": "outputs/features/resnet/train/good/356.npy",
+      "seconds": 0.09824230000049283
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/357.png",
+      "feature": "outputs/features/resnet/train/good/357.npy",
+      "seconds": 0.09675620000052731
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/358.png",
+      "feature": "outputs/features/resnet/train/good/358.npy",
+      "seconds": 0.10189840000020922
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/359.png",
+      "feature": "outputs/features/resnet/train/good/359.npy",
+      "seconds": 0.09980479999921954
+    }
+  ]
+}

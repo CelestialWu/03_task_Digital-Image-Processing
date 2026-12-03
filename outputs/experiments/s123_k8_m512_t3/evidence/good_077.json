@@ -1,0 +1,102 @@
+{
+  "traditional": {
+    "A1": {
+      "reference_index": 347,
+      "observations": {
+        "left_levers": 3.0,
+        "right_levers": 3.0,
+        "left_orange_area": 0.02347564697265625,
+        "right_orange_area": 0.02433013916015625,
+        "red_wire_fraction": 0.0,
+        "yellow_wire_fraction": 0.0,
+        "blue_wire_fraction": 1.0,
+        "wire_area": 0.0122528076171875,
+        "left_entry_relative_y": 0.06666667014360428,
+        "right_entry_relative_y": 0.15584415197372437,
+        "wire_components": 1.0,
+        "wire_x_coverage": 1.0
+      },
+      "evidence": [
+        {
+          "feature": "wire_area",
+          "observed": 0.0122528076171875,
+          "reference": 0.012298583984375,
+          "standardized_difference": 0.0152587890625
+        },
+        {
+          "feature": "left_orange_area",
+          "observed": 0.02347564697265625,
+          "reference": 0.02346038818359375,
+          "standardized_difference": 0.0014248798953395104
+        },
+        {
+          "feature": "right_orange_area",
+          "observed": 0.02433013916015625,
+          "reference": 0.024322509765625,
+          "standardized_difference": 0.0006784843758929333
+        }
+      ]
+    },
+    "A2": {
+      "reference_index": 15,
+      "observations": {
+        "left_levers": 3.0,
+        "right_levers": 3.0,
+        "left_orange_area": 0.02347564697265625,
+        "right_orange_area": 0.02433013916015625,
+        "red_wire_fraction": 0.0,
+        "yellow_wire_fraction": 0.0,
+        "blue_wire_fraction": 1.0,
+        "wire_area": 0.0122528076171875,
+        "left_entry_relative_y": 0.06666667014360428,
+        "right_entry_relative_y": 0.15584415197372437,
+        "wire_components": 1.0,
+        "wire_x_coverage": 1.0
+      },
+      "evidence": [
+        {
+          "feature": "left_entry_relative_y",
+          "observed": 0.06666667014360428,
+          "reference": 0.1184210553765297,
+          "standardized_difference": 0.21076603001960334
+        },
+        {
+          "feature": "left_orange_area",
+          "observed": 0.02347564697265625,
+          "reference": 0.024200439453125,
+          "standardized_difference": 0.06768179502862674
+        },
+        {
+          "feature": "wire_area",
+          "observed": 0.0122528076171875,
+          "reference": 0.01235198974609375,
+          "standardized_difference": 0.033060709635416664
+        }
+      ]
+    }
+  },
+  "deep": {
+    "reference_index": 353,
+    "cluster_area_fractions": [
+      0.103515625,
+      0.134765625,
+      0.125,
+      0.16796875,
+      0.0859375,
+      0.138671875,
+      0.15625,
+      0.087890625
+    ],
+    "reference_cluster_area_fractions": [
+      0.1015625,
+      0.138671875,
+      0.12890625,
+      0.171875,
+      0.083984375,
+      0.1328125,
+      0.150390625,
+      0.091796875
+    ],
+    "note": "Cluster occupancy and centroid relations are observed feature statistics; they are not physical instance counts."
+  }
+}

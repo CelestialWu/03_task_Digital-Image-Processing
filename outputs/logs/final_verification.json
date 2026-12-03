@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "data_audit": "pass",
+  "images": 732,
+  "masks": 193,
+  "source_manifest_canonical_sha256": "c91355598fbc7dcbd256c3030b7454acb7143dadcec4d3ac79da1d75759001ac",
+  "test_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "core_tests": {
+    "passed": 5,
+    "observed_command": "python -m pytest tests -q",
+    "observed_seconds": 9.89
+  },
+  "online_checks": {
+    "status": "pass",
+    "case_method_comparisons": 12,
+    "max_absolute_score_difference": 2.220446049250313e-16,
+    "invalid_image_http_status": 400
+  },
+  "current_code_hashes": {
+    "src/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/common.py": "bc4fe65f90662c4eceaa3e828961d38438dac4dd8ba48701d5f3bc4c1f679f26",
+    "src/deep.py": "5ed36f13bb0eb788a78c33e77b7987f654d4447381922bb695dfe1e9a86fd5f2",
+    "src/metrics.py": "c967bd2db9e201522f4e8638b88a4b0fb1f364b7468924cc007a9c00354c64a0",
+    "src/pipeline.py": "521c3e97fc0defcaf75ad0afb3006305ac09c18a700af77479e7daa1cad5de69",
+    "src/traditional.py": "c41ab44adf3cbdbfedcfd92bc2e76257d39a189b1a53b2159d53317ad88be15e"
+  },
+  "note": "Original pre-test lock retained; later online feature quantization aligned FP16 cache precision, with unchanged offline checkpoints/thresholds/results. Plot/report changes affect presentation only.",
+  "documents": [
+    {
+      "path": "deliverables/report/实验四_工业逻辑异常检测报告.docx",
+      "sha256": "eb3eda19cab45bc4c849652f9dbaee50bff8f30b8e13bd250080068f062f2f37",
+      "bytes": 26014339
+    },
+    {
+      "path": "deliverables/report/实验四_工业逻辑异常检测报告.pdf",
+      "sha256": "0ea72e0adfb0e7efa0be318a2825a20c99087a075256481800eadebac43a36e6",
+      "bytes": 5364850
+    },
+    {
+      "path": "deliverables/report/局限与后续验证清单.docx",
+      "sha256": "511ba085f1a0c541e7c02aa2f7e8f0e65e0f6d6f01df72c72ff1d80dd3733ec5",
+      "bytes": 39310
+    },
+    {
+      "path": "deliverables/report/局限与后续验证清单.pdf",
+      "sha256": "dc4eab83b9cfc3325ba9eb6d2a9e0a2ab6c4bc3f01d00892d9a47eda4835ca67",
+      "bytes": 131092
+    },
+    {
+      "path": "deliverables/presentation/实验四_工业逻辑异常检测汇报.pdf",
+      "sha256": "b8544735c099c6b77bd3cf39a8f5017917a46006527d52a1bf19aabfd20e1b26",
+      "bytes": 5184099
+    },
+    {
+      "path": "deliverables/presentation/实验四_工业逻辑异常检测汇报.pptx",
+      "sha256": "32cc069df19dd284481550009fee65fc80825da0ba25fd1bc98e998281e58529",
+      "bytes": 17502129
+    }
+  ]
+}

@@ -1,0 +1,1875 @@
+{
+  "kind": "dino",
+  "input_size": [
+    448,
+    224
+  ],
+  "patch_grid": [
+    32,
+    16
+  ],
+  "frozen": true,
+  "seconds": 146.1473028999999,
+  "rows": [
+    {
+      "path": "data/raw/splicing_connectors/validation/good/000.png",
+      "feature": "outputs/features/dino/validation/good/000.npy",
+      "seconds": 0.3454580999996324
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/001.png",
+      "feature": "outputs/features/dino/validation/good/001.npy",
+      "seconds": 0.22749320000002626
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/002.png",
+      "feature": "outputs/features/dino/validation/good/002.npy",
+      "seconds": 0.19715559999986
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/003.png",
+      "feature": "outputs/features/dino/validation/good/003.npy",
+      "seconds": 0.22058649999962654
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/004.png",
+      "feature": "outputs/features/dino/validation/good/004.npy",
+      "seconds": 0.1941988999997193
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/005.png",
+      "feature": "outputs/features/dino/validation/good/005.npy",
+      "seconds": 0.20053830000051676
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/006.png",
+      "feature": "outputs/features/dino/validation/good/006.npy",
+      "seconds": 0.19364210000003368
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/007.png",
+      "feature": "outputs/features/dino/validation/good/007.npy",
+      "seconds": 0.18911339999976917
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/008.png",
+      "feature": "outputs/features/dino/validation/good/008.npy",
+      "seconds": 0.1903429000003598
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/009.png",
+      "feature": "outputs/features/dino/validation/good/009.npy",
+      "seconds": 0.1718220000002475
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/010.png",
+      "feature": "outputs/features/dino/validation/good/010.npy",
+      "seconds": 0.18262130000039178
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/011.png",
+      "feature": "outputs/features/dino/validation/good/011.npy",
+      "seconds": 0.17530790000000707
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/012.png",
+      "feature": "outputs/features/dino/validation/good/012.npy",
+      "seconds": 0.21663440000065748
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/013.png",
+      "feature": "outputs/features/dino/validation/good/013.npy",
+      "seconds": 0.188136000000668
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/014.png",
+      "feature": "outputs/features/dino/validation/good/014.npy",
+      "seconds": 0.19966220000060275
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/015.png",
+      "feature": "outputs/features/dino/validation/good/015.npy",
+      "seconds": 0.20401679999940825
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/016.png",
+      "feature": "outputs/features/dino/validation/good/016.npy",
+      "seconds": 0.20948930000031396
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/017.png",
+      "feature": "outputs/features/dino/validation/good/017.npy",
+      "seconds": 0.18344129999968573
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/018.png",
+      "feature": "outputs/features/dino/validation/good/018.npy",
+      "seconds": 0.19528510000054666
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/019.png",
+      "feature": "outputs/features/dino/validation/good/019.npy",
+      "seconds": 0.17617340000015247
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/020.png",
+      "feature": "outputs/features/dino/validation/good/020.npy",
+      "seconds": 0.20181109999975888
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/021.png",
+      "feature": "outputs/features/dino/validation/good/021.npy",
+      "seconds": 0.18288060000031692
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/022.png",
+      "feature": "outputs/features/dino/validation/good/022.npy",
+      "seconds": 0.19689680000010412
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/023.png",
+      "feature": "outputs/features/dino/validation/good/023.npy",
+      "seconds": 0.18479019999995216
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/024.png",
+      "feature": "outputs/features/dino/validation/good/024.npy",
+      "seconds": 0.18155190000015864
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/025.png",
+      "feature": "outputs/features/dino/validation/good/025.npy",
+      "seconds": 0.16124190000027738
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/026.png",
+      "feature": "outputs/features/dino/validation/good/026.npy",
+      "seconds": 0.1823210000002291
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/027.png",
+      "feature": "outputs/features/dino/validation/good/027.npy",
+      "seconds": 0.2029898000000685
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/028.png",
+      "feature": "outputs/features/dino/validation/good/028.npy",
+      "seconds": 0.18228590000035183
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/029.png",
+      "feature": "outputs/features/dino/validation/good/029.npy",
+      "seconds": 0.19208270000035554
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/030.png",
+      "feature": "outputs/features/dino/validation/good/030.npy",
+      "seconds": 0.2069934999999532
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/031.png",
+      "feature": "outputs/features/dino/validation/good/031.npy",
+      "seconds": 0.1950595999996949
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/032.png",
+      "feature": "outputs/features/dino/validation/good/032.npy",
+      "seconds": 0.20998399999916728
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/033.png",
+      "feature": "outputs/features/dino/validation/good/033.npy",
+      "seconds": 0.19781569999940984
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/034.png",
+      "feature": "outputs/features/dino/validation/good/034.npy",
+      "seconds": 0.19526220000079775
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/035.png",
+      "feature": "outputs/features/dino/validation/good/035.npy",
+      "seconds": 0.19488060000003316
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/036.png",
+      "feature": "outputs/features/dino/validation/good/036.npy",
+      "seconds": 0.19161060000078578
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/037.png",
+      "feature": "outputs/features/dino/validation/good/037.npy",
+      "seconds": 0.1832462000002124
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/038.png",
+      "feature": "outputs/features/dino/validation/good/038.npy",
+      "seconds": 0.2589170000001104
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/039.png",
+      "feature": "outputs/features/dino/validation/good/039.npy",
+      "seconds": 0.19262889999936306
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/040.png",
+      "feature": "outputs/features/dino/validation/good/040.npy",
+      "seconds": 0.22144179999941116
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/041.png",
+      "feature": "outputs/features/dino/validation/good/041.npy",
+      "seconds": 0.22798410000086733
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/042.png",
+      "feature": "outputs/features/dino/validation/good/042.npy",
+      "seconds": 0.20983539999997447
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/043.png",
+      "feature": "outputs/features/dino/validation/good/043.npy",
+      "seconds": 0.18024989999958052
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/044.png",
+      "feature": "outputs/features/dino/validation/good/044.npy",
+      "seconds": 0.1963831000002756
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/045.png",
+      "feature": "outputs/features/dino/validation/good/045.npy",
+      "seconds": 0.19322490000013204
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/046.png",
+      "feature": "outputs/features/dino/validation/good/046.npy",
+      "seconds": 0.212103500000012
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/047.png",
+      "feature": "outputs/features/dino/validation/good/047.npy",
+      "seconds": 0.19002830000044924
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/048.png",
+      "feature": "outputs/features/dino/validation/good/048.npy",
+      "seconds": 0.19907920000059676
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/049.png",
+      "feature": "outputs/features/dino/validation/good/049.npy",
+      "seconds": 0.18719809999947756
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/050.png",
+      "feature": "outputs/features/dino/validation/good/050.npy",
+      "seconds": 0.19066270000075747
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/051.png",
+      "feature": "outputs/features/dino/validation/good/051.npy",
+      "seconds": 0.19217229999958363
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/052.png",
+      "feature": "outputs/features/dino/validation/good/052.npy",
+      "seconds": 0.18982390000019222
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/053.png",
+      "feature": "outputs/features/dino/validation/good/053.npy",
+      "seconds": 0.2051338000001124
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/054.png",
+      "feature": "outputs/features/dino/validation/good/054.npy",
+      "seconds": 0.19935309999982564
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/055.png",
+      "feature": "outputs/features/dino/validation/good/055.npy",
+      "seconds": 0.21139489999950456
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/056.png",
+      "feature": "outputs/features/dino/validation/good/056.npy",
+      "seconds": 0.19102320000001782
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/057.png",
+      "feature": "outputs/features/dino/validation/good/057.npy",
+      "seconds": 0.2388506999996025
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/058.png",
+      "feature": "outputs/features/dino/validation/good/058.npy",
+      "seconds": 0.2095489000002999
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/059.png",
+      "feature": "outputs/features/dino/validation/good/059.npy",
+      "seconds": 0.17515939999975672
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/000.png",
+      "feature": "outputs/features/dino/test/good/000.npy",
+      "seconds": 0.17344760000014503
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/001.png",
+      "feature": "outputs/features/dino/test/good/001.npy",
+      "seconds": 0.2065790000006018
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/002.png",
+      "feature": "outputs/features/dino/test/good/002.npy",
+      "seconds": 0.1939113999997062
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/003.png",
+      "feature": "outputs/features/dino/test/good/003.npy",
+      "seconds": 0.1935566000001927
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/004.png",
+      "feature": "outputs/features/dino/test/good/004.npy",
+      "seconds": 0.2055105999997977
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/005.png",
+      "feature": "outputs/features/dino/test/good/005.npy",
+      "seconds": 0.18697729999985313
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/006.png",
+      "feature": "outputs/features/dino/test/good/006.npy",
+      "seconds": 0.1792503000006036
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/007.png",
+      "feature": "outputs/features/dino/test/good/007.npy",
+      "seconds": 0.20104480000009062
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/008.png",
+      "feature": "outputs/features/dino/test/good/008.npy",
+      "seconds": 0.19061599999986356
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/009.png",
+      "feature": "outputs/features/dino/test/good/009.npy",
+      "seconds": 0.1966985000008208
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/010.png",
+      "feature": "outputs/features/dino/test/good/010.npy",
+      "seconds": 0.1917422999995324
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/011.png",
+      "feature": "outputs/features/dino/test/good/011.npy",
+      "seconds": 0.19407999999930325
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/012.png",
+      "feature": "outputs/features/dino/test/good/012.npy",
+      "seconds": 0.22296240000014222
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/013.png",
+      "feature": "outputs/features/dino/test/good/013.npy",
+      "seconds": 0.23359110000001237
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/014.png",
+      "feature": "outputs/features/dino/test/good/014.npy",
+      "seconds": 0.19323359999998502
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/015.png",
+      "feature": "outputs/features/dino/test/good/015.npy",
+      "seconds": 0.20101989999966463
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/016.png",
+      "feature": "outputs/features/dino/test/good/016.npy",
+      "seconds": 0.2067453999998179
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/017.png",
+      "feature": "outputs/features/dino/test/good/017.npy",
+      "seconds": 0.21358760000020993
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/018.png",
+      "feature": "outputs/features/dino/test/good/018.npy",
+      "seconds": 0.20535349999954633
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/019.png",
+      "feature": "outputs/features/dino/test/good/019.npy",
+      "seconds": 0.1904541000003519
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/020.png",
+      "feature": "outputs/features/dino/test/good/020.npy",
+      "seconds": 0.20207870000012917
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/021.png",
+      "feature": "outputs/features/dino/test/good/021.npy",
+      "seconds": 0.15742339999997057
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/022.png",
+      "feature": "outputs/features/dino/test/good/022.npy",
+      "seconds": 0.19514340000023367
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/023.png",
+      "feature": "outputs/features/dino/test/good/023.npy",
+      "seconds": 0.20113360000050307
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/024.png",
+      "feature": "outputs/features/dino/test/good/024.npy",
+      "seconds": 0.19619460000012623
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/025.png",
+      "feature": "outputs/features/dino/test/good/025.npy",
+      "seconds": 0.17710369999986142
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/026.png",
+      "feature": "outputs/features/dino/test/good/026.npy",
+      "seconds": 0.1880053000004409
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/027.png",
+      "feature": "outputs/features/dino/test/good/027.npy",
+      "seconds": 0.17879830000038055
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/028.png",
+      "feature": "outputs/features/dino/test/good/028.npy",
+      "seconds": 0.17413329999999405
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/029.png",
+      "feature": "outputs/features/dino/test/good/029.npy",
+      "seconds": 0.1935189999994691
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/030.png",
+      "feature": "outputs/features/dino/test/good/030.npy",
+      "seconds": 0.18512579999969603
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/031.png",
+      "feature": "outputs/features/dino/test/good/031.npy",
+      "seconds": 0.19330010000066977
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/032.png",
+      "feature": "outputs/features/dino/test/good/032.npy",
+      "seconds": 0.19800730000042677
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/033.png",
+      "feature": "outputs/features/dino/test/good/033.npy",
+      "seconds": 0.21313109999937296
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/034.png",
+      "feature": "outputs/features/dino/test/good/034.npy",
+      "seconds": 0.1877519999998185
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/035.png",
+      "feature": "outputs/features/dino/test/good/035.npy",
+      "seconds": 0.19857189999947877
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/036.png",
+      "feature": "outputs/features/dino/test/good/036.npy",
+      "seconds": 0.17385290000038367
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/037.png",
+      "feature": "outputs/features/dino/test/good/037.npy",
+      "seconds": 0.15805120000004536
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/038.png",
+      "feature": "outputs/features/dino/test/good/038.npy",
+      "seconds": 0.18626559999938763
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/039.png",
+      "feature": "outputs/features/dino/test/good/039.npy",
+      "seconds": 0.21241819999977452
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/040.png",
+      "feature": "outputs/features/dino/test/good/040.npy",
+      "seconds": 0.18595989999994345
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/041.png",
+      "feature": "outputs/features/dino/test/good/041.npy",
+      "seconds": 0.22335230000044248
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/042.png",
+      "feature": "outputs/features/dino/test/good/042.npy",
+      "seconds": 0.1762895000001663
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/043.png",
+      "feature": "outputs/features/dino/test/good/043.npy",
+      "seconds": 0.17775179999989632
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/044.png",
+      "feature": "outputs/features/dino/test/good/044.npy",
+      "seconds": 0.19850510000014765
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/045.png",
+      "feature": "outputs/features/dino/test/good/045.npy",
+      "seconds": 0.17804900000010093
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/046.png",
+      "feature": "outputs/features/dino/test/good/046.npy",
+      "seconds": 0.18071120000058727
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/047.png",
+      "feature": "outputs/features/dino/test/good/047.npy",
+      "seconds": 0.1946047000001272
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/048.png",
+      "feature": "outputs/features/dino/test/good/048.npy",
+      "seconds": 0.1869816999997056
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/049.png",
+      "feature": "outputs/features/dino/test/good/049.npy",
+      "seconds": 0.17562269999962155
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/050.png",
+      "feature": "outputs/features/dino/test/good/050.npy",
+      "seconds": 0.2133817000003546
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/051.png",
+      "feature": "outputs/features/dino/test/good/051.npy",
+      "seconds": 0.2086675999998988
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/052.png",
+      "feature": "outputs/features/dino/test/good/052.npy",
+      "seconds": 0.1973054999998567
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/053.png",
+      "feature": "outputs/features/dino/test/good/053.npy",
+      "seconds": 0.20493380000061734
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/054.png",
+      "feature": "outputs/features/dino/test/good/054.npy",
+      "seconds": 0.19083249999948748
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/055.png",
+      "feature": "outputs/features/dino/test/good/055.npy",
+      "seconds": 0.1953878000003897
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/056.png",
+      "feature": "outputs/features/dino/test/good/056.npy",
+      "seconds": 0.17865149999943242
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/057.png",
+      "feature": "outputs/features/dino/test/good/057.npy",
+      "seconds": 0.20478860000002896
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/058.png",
+      "feature": "outputs/features/dino/test/good/058.npy",
+      "seconds": 0.21048510000036913
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/059.png",
+      "feature": "outputs/features/dino/test/good/059.npy",
+      "seconds": 0.1984191000001374
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/060.png",
+      "feature": "outputs/features/dino/test/good/060.npy",
+      "seconds": 0.216804200000297
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/061.png",
+      "feature": "outputs/features/dino/test/good/061.npy",
+      "seconds": 0.1867099999999482
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/062.png",
+      "feature": "outputs/features/dino/test/good/062.npy",
+      "seconds": 0.1918193000001338
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/063.png",
+      "feature": "outputs/features/dino/test/good/063.npy",
+      "seconds": 0.18307089999962045
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/064.png",
+      "feature": "outputs/features/dino/test/good/064.npy",
+      "seconds": 0.18291250000038417
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/065.png",
+      "feature": "outputs/features/dino/test/good/065.npy",
+      "seconds": 0.17655250000007072
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/066.png",
+      "feature": "outputs/features/dino/test/good/066.npy",
+      "seconds": 0.20393019999937678
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/067.png",
+      "feature": "outputs/features/dino/test/good/067.npy",
+      "seconds": 0.22535460000017338
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/068.png",
+      "feature": "outputs/features/dino/test/good/068.npy",
+      "seconds": 0.21398130000034143
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/069.png",
+      "feature": "outputs/features/dino/test/good/069.npy",
+      "seconds": 0.21245160000034957
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/070.png",
+      "feature": "outputs/features/dino/test/good/070.npy",
+      "seconds": 0.18683649999911722
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/071.png",
+      "feature": "outputs/features/dino/test/good/071.npy",
+      "seconds": 0.1953590000002805
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/072.png",
+      "feature": "outputs/features/dino/test/good/072.npy",
+      "seconds": 0.19270779999988008
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/073.png",
+      "feature": "outputs/features/dino/test/good/073.npy",
+      "seconds": 0.20542339999974502
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/074.png",
+      "feature": "outputs/features/dino/test/good/074.npy",
+      "seconds": 0.20414849999997386
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/075.png",
+      "feature": "outputs/features/dino/test/good/075.npy",
+      "seconds": 0.2636739999998099
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/076.png",
+      "feature": "outputs/features/dino/test/good/076.npy",
+      "seconds": 0.19514280000021245
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/077.png",
+      "feature": "outputs/features/dino/test/good/077.npy",
+      "seconds": 0.3069241000002876
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/078.png",
+      "feature": "outputs/features/dino/test/good/078.npy",
+      "seconds": 0.21164750000025379
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/079.png",
+      "feature": "outputs/features/dino/test/good/079.npy",
+      "seconds": 0.20266480000009324
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/080.png",
+      "feature": "outputs/features/dino/test/good/080.npy",
+      "seconds": 0.19194320000042353
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/081.png",
+      "feature": "outputs/features/dino/test/good/081.npy",
+      "seconds": 0.19348720000016328
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/082.png",
+      "feature": "outputs/features/dino/test/good/082.npy",
+      "seconds": 0.21549140000024636
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/083.png",
+      "feature": "outputs/features/dino/test/good/083.npy",
+      "seconds": 0.19177639999998064
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/084.png",
+      "feature": "outputs/features/dino/test/good/084.npy",
+      "seconds": 0.20652659999996104
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/085.png",
+      "feature": "outputs/features/dino/test/good/085.npy",
+      "seconds": 0.21432829999957903
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/086.png",
+      "feature": "outputs/features/dino/test/good/086.npy",
+      "seconds": 0.21954679999998916
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/087.png",
+      "feature": "outputs/features/dino/test/good/087.npy",
+      "seconds": 0.2165411000005406
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/088.png",
+      "feature": "outputs/features/dino/test/good/088.npy",
+      "seconds": 0.2126482000003307
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/089.png",
+      "feature": "outputs/features/dino/test/good/089.npy",
+      "seconds": 0.2211979000003339
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/090.png",
+      "feature": "outputs/features/dino/test/good/090.npy",
+      "seconds": 0.20185810000020865
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/091.png",
+      "feature": "outputs/features/dino/test/good/091.npy",
+      "seconds": 0.5014824999998382
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/092.png",
+      "feature": "outputs/features/dino/test/good/092.npy",
+      "seconds": 0.26207569999951374
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/093.png",
+      "feature": "outputs/features/dino/test/good/093.npy",
+      "seconds": 0.6096950000001016
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/094.png",
+      "feature": "outputs/features/dino/test/good/094.npy",
+      "seconds": 0.5978912000000491
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/095.png",
+      "feature": "outputs/features/dino/test/good/095.npy",
+      "seconds": 0.21417639999981475
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/096.png",
+      "feature": "outputs/features/dino/test/good/096.npy",
+      "seconds": 0.2150288000002547
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/097.png",
+      "feature": "outputs/features/dino/test/good/097.npy",
+      "seconds": 0.34626269999989745
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/098.png",
+      "feature": "outputs/features/dino/test/good/098.npy",
+      "seconds": 0.8091164999996181
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/099.png",
+      "feature": "outputs/features/dino/test/good/099.npy",
+      "seconds": 0.25329169999986334
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/100.png",
+      "feature": "outputs/features/dino/test/good/100.npy",
+      "seconds": 0.8692343000002438
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/101.png",
+      "feature": "outputs/features/dino/test/good/101.npy",
+      "seconds": 0.2769488000003548
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/102.png",
+      "feature": "outputs/features/dino/test/good/102.npy",
+      "seconds": 0.8700129999997444
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/103.png",
+      "feature": "outputs/features/dino/test/good/103.npy",
+      "seconds": 0.21951590000026044
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/104.png",
+      "feature": "outputs/features/dino/test/good/104.npy",
+      "seconds": 0.31156060000012076
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/105.png",
+      "feature": "outputs/features/dino/test/good/105.npy",
+      "seconds": 0.4500372000002244
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/106.png",
+      "feature": "outputs/features/dino/test/good/106.npy",
+      "seconds": 0.4264485000003333
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/107.png",
+      "feature": "outputs/features/dino/test/good/107.npy",
+      "seconds": 0.4214937999995527
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/108.png",
+      "feature": "outputs/features/dino/test/good/108.npy",
+      "seconds": 0.3841819999997824
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/109.png",
+      "feature": "outputs/features/dino/test/good/109.npy",
+      "seconds": 0.3989449999999124
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/110.png",
+      "feature": "outputs/features/dino/test/good/110.npy",
+      "seconds": 0.3250366000002032
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/111.png",
+      "feature": "outputs/features/dino/test/good/111.npy",
+      "seconds": 0.4127682999996978
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/112.png",
+      "feature": "outputs/features/dino/test/good/112.npy",
+      "seconds": 0.3644491000004564
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/113.png",
+      "feature": "outputs/features/dino/test/good/113.npy",
+      "seconds": 0.2911688999993203
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/114.png",
+      "feature": "outputs/features/dino/test/good/114.npy",
+      "seconds": 0.407116400000632
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/115.png",
+      "feature": "outputs/features/dino/test/good/115.npy",
+      "seconds": 0.4493382999999085
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/116.png",
+      "feature": "outputs/features/dino/test/good/116.npy",
+      "seconds": 0.9716711000000942
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/117.png",
+      "feature": "outputs/features/dino/test/good/117.npy",
+      "seconds": 0.5294221000003745
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/118.png",
+      "feature": "outputs/features/dino/test/good/118.npy",
+      "seconds": 0.33038870000018505
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/000.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/000.npy",
+      "seconds": 0.9218639999999141
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/001.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/001.npy",
+      "seconds": 0.33703569999943284
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/002.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/002.npy",
+      "seconds": 0.7129704999997557
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/003.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/003.npy",
+      "seconds": 0.6354141000001619
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/004.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/004.npy",
+      "seconds": 0.38980979999996634
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/005.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/005.npy",
+      "seconds": 0.3673874000005526
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/006.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/006.npy",
+      "seconds": 0.3097702000004574
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/007.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/007.npy",
+      "seconds": 0.3565557000001718
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/008.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/008.npy",
+      "seconds": 0.3408192999995663
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/009.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/009.npy",
+      "seconds": 0.28757929999937915
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/010.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/010.npy",
+      "seconds": 0.45704470000055153
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/011.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/011.npy",
+      "seconds": 0.3109580999998798
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/012.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/012.npy",
+      "seconds": 0.33424660000036965
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/013.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/013.npy",
+      "seconds": 0.27989769999931013
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/014.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/014.npy",
+      "seconds": 0.35831080000025395
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/015.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/015.npy",
+      "seconds": 0.2916320000003907
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/016.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/016.npy",
+      "seconds": 0.3632358999993812
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/017.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/017.npy",
+      "seconds": 0.3408959999997023
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/018.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/018.npy",
+      "seconds": 0.7485532000000603
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/019.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/019.npy",
+      "seconds": 0.794833999999355
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/020.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/020.npy",
+      "seconds": 0.39779449999969074
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/021.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/021.npy",
+      "seconds": 0.8029111999994711
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/022.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/022.npy",
+      "seconds": 0.9143630000007761
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/023.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/023.npy",
+      "seconds": 0.8011513000001287
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/024.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/024.npy",
+      "seconds": 0.8147751000005883
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/025.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/025.npy",
+      "seconds": 0.2559919000004811
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/026.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/026.npy",
+      "seconds": 0.34031299999969633
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/027.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/027.npy",
+      "seconds": 0.3935531999995874
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/028.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/028.npy",
+      "seconds": 0.4095665000004374
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/029.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/029.npy",
+      "seconds": 0.44462339999972755
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/030.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/030.npy",
+      "seconds": 0.4285601999999926
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/031.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/031.npy",
+      "seconds": 0.37571570000000065
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/032.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/032.npy",
+      "seconds": 0.34180560000004334
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/033.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/033.npy",
+      "seconds": 0.3046879000003173
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/034.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/034.npy",
+      "seconds": 0.47064509999927395
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/035.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/035.npy",
+      "seconds": 0.24406630000066798
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/036.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/036.npy",
+      "seconds": 0.35682510000060574
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/037.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/037.npy",
+      "seconds": 0.4217134000000442
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/038.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/038.npy",
+      "seconds": 0.6593400000001566
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/039.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/039.npy",
+      "seconds": 0.8293742000005295
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/040.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/040.npy",
+      "seconds": 0.5905339000000822
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/041.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/041.npy",
+      "seconds": 0.43636269999933575
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/042.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/042.npy",
+      "seconds": 0.7325088999996296
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/043.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/043.npy",
+      "seconds": 0.5432578999998441
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/044.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/044.npy",
+      "seconds": 0.9840149000001475
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/045.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/045.npy",
+      "seconds": 0.3687813000005917
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/046.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/046.npy",
+      "seconds": 0.39058960000056686
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/047.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/047.npy",
+      "seconds": 0.24742500000047585
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/048.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/048.npy",
+      "seconds": 0.3925547999997434
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/049.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/049.npy",
+      "seconds": 0.38367900000048394
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/050.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/050.npy",
+      "seconds": 0.31370930000048247
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/051.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/051.npy",
+      "seconds": 0.41079960000024585
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/052.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/052.npy",
+      "seconds": 0.4072925000000396
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/053.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/053.npy",
+      "seconds": 0.44107870000061666
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/054.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/054.npy",
+      "seconds": 0.32476500000029773
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/055.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/055.npy",
+      "seconds": 0.3720692000006238
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/056.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/056.npy",
+      "seconds": 0.3047315999992861
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/057.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/057.npy",
+      "seconds": 0.36665629999970406
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/058.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/058.npy",
+      "seconds": 0.80816059999961
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/059.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/059.npy",
+      "seconds": 0.8514173999992636
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/060.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/060.npy",
+      "seconds": 0.77361479999945
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/061.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/061.npy",
+      "seconds": 0.7170289000005141
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/062.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/062.npy",
+      "seconds": 1.1865701999995508
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/063.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/063.npy",
+      "seconds": 0.8752016999997068
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/064.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/064.npy",
+      "seconds": 0.40843089999998483
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/065.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/065.npy",
+      "seconds": 0.4564557000003333
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/066.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/066.npy",
+      "seconds": 0.21696090000023105
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/067.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/067.npy",
+      "seconds": 0.38583569999991596
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/068.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/068.npy",
+      "seconds": 1.1949098000004597
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/069.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/069.npy",
+      "seconds": 0.508101300000817
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/070.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/070.npy",
+      "seconds": 1.7002828999993653
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/071.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/071.npy",
+      "seconds": 0.5014885999999024
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/072.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/072.npy",
+      "seconds": 0.8287086999998792
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/073.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/073.npy",
+      "seconds": 0.5324541999998473
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/074.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/074.npy",
+      "seconds": 0.21915179999996326
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/075.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/075.npy",
+      "seconds": 0.24170520000006945
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/076.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/076.npy",
+      "seconds": 0.6762628000005861
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/077.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/077.npy",
+      "seconds": 0.6431376999998974
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/078.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/078.npy",
+      "seconds": 0.9580408000001626
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/079.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/079.npy",
+      "seconds": 0.4965089999996053
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/080.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/080.npy",
+      "seconds": 0.5984447000000728
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/081.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/081.npy",
+      "seconds": 0.6655644000002212
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/082.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/082.npy",
+      "seconds": 0.21472169999924517
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/083.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/083.npy",
+      "seconds": 0.22655759999997827
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/084.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/084.npy",
+      "seconds": 1.086565900000096
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/085.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/085.npy",
+      "seconds": 0.27584359999946173
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/086.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/086.npy",
+      "seconds": 0.7292220000008456
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/087.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/087.npy",
+      "seconds": 0.5546672000000399
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/088.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/088.npy",
+      "seconds": 0.9857366999995065
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/089.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/089.npy",
+      "seconds": 0.23877540000012232
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/090.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/090.npy",
+      "seconds": 0.2254941000001054
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/091.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/091.npy",
+      "seconds": 0.8145500000000538
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/092.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/092.npy",
+      "seconds": 0.7720109000001685
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/093.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/093.npy",
+      "seconds": 0.6333676999993259
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/094.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/094.npy",
+      "seconds": 0.6871341999994911
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/095.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/095.npy",
+      "seconds": 0.7359170999998241
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/096.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/096.npy",
+      "seconds": 0.6953905000000304
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/097.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/097.npy",
+      "seconds": 0.24102719999973488
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/098.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/098.npy",
+      "seconds": 0.3339743999995335
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/099.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/099.npy",
+      "seconds": 1.0649495000006937
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/100.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/100.npy",
+      "seconds": 0.3371177999997599
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/101.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/101.npy",
+      "seconds": 1.1278534000002765
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/102.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/102.npy",
+      "seconds": 1.1950114000001122
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/103.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/103.npy",
+      "seconds": 0.3473844000000099
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/104.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/104.npy",
+      "seconds": 0.23537080000005517
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/105.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/105.npy",
+      "seconds": 0.5336365999992267
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/106.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/106.npy",
+      "seconds": 0.9990746999992552
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/107.png",
+      "feature": "outputs/features/dino/test/logical_anomalies/107.npy",
+      "seconds": 1.2819851000003837
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/000.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/000.npy",
+      "seconds": 0.6719536000000517
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/001.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/001.npy",
+      "seconds": 0.7627538999995522
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/002.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/002.npy",
+      "seconds": 0.24311880000004749
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/003.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/003.npy",
+      "seconds": 0.24463680000008026
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/004.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/004.npy",
+      "seconds": 0.24695470000006026
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/005.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/005.npy",
+      "seconds": 1.1828107000001182
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/006.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/006.npy",
+      "seconds": 0.4434622999997373
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/007.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/007.npy",
+      "seconds": 1.0813908999998603
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/008.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/008.npy",
+      "seconds": 0.8415224999998827
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/009.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/009.npy",
+      "seconds": 0.7438614000002417
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/010.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/010.npy",
+      "seconds": 0.2292936000003465
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/011.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/011.npy",
+      "seconds": 0.23230580000017653
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/012.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/012.npy",
+      "seconds": 0.22167580000041198
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/013.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/013.npy",
+      "seconds": 0.237469499999861
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/014.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/014.npy",
+      "seconds": 1.182409799999732
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/015.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/015.npy",
+      "seconds": 0.3415674999996554
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/016.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/016.npy",
+      "seconds": 1.1835615999998481
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/017.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/017.npy",
+      "seconds": 1.41907590000028
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/018.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/018.npy",
+      "seconds": 0.2098589000006541
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/019.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/019.npy",
+      "seconds": 0.2279422000001432
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/020.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/020.npy",
+      "seconds": 0.23792859999957727
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/021.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/021.npy",
+      "seconds": 0.22615110000060668
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/022.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/022.npy",
+      "seconds": 0.24244670000007318
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/023.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/023.npy",
+      "seconds": 0.9806743999997707
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/024.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/024.npy",
+      "seconds": 0.4014209999995728
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/025.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/025.npy",
+      "seconds": 1.3040132000005542
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/026.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/026.npy",
+      "seconds": 0.7367600999996284
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/027.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/027.npy",
+      "seconds": 0.6188425000000279
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/028.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/028.npy",
+      "seconds": 0.2322264999993422
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/029.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/029.npy",
+      "seconds": 0.23520559999997204
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/030.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/030.npy",
+      "seconds": 0.22998420000021724
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/031.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/031.npy",
+      "seconds": 0.23132540000005974
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/032.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/032.npy",
+      "seconds": 0.7852976999993189
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/033.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/033.npy",
+      "seconds": 0.6711088000001837
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/034.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/034.npy",
+      "seconds": 1.1306249999997817
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/035.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/035.npy",
+      "seconds": 0.6994257000005746
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/036.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/036.npy",
+      "seconds": 0.7066210000002684
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/037.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/037.npy",
+      "seconds": 0.2178193999998257
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/038.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/038.npy",
+      "seconds": 0.23415320000003703
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/039.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/039.npy",
+      "seconds": 0.23554340000009688
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/040.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/040.npy",
+      "seconds": 0.22887249999985215
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/041.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/041.npy",
+      "seconds": 0.684290800000781
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/042.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/042.npy",
+      "seconds": 0.7981671999996252
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/043.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/043.npy",
+      "seconds": 0.595490200000313
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/044.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/044.npy",
+      "seconds": 0.8685593000000154
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/045.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/045.npy",
+      "seconds": 1.2045482000003176
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/046.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/046.npy",
+      "seconds": 0.21568130000014207
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/047.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/047.npy",
+      "seconds": 0.21399310000015248
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/048.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/048.npy",
+      "seconds": 0.23294150000037916
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/049.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/049.npy",
+      "seconds": 0.22116300000016054
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/050.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/050.npy",
+      "seconds": 0.21958689999974013
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/051.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/051.npy",
+      "seconds": 0.7189527999998973
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/052.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/052.npy",
+      "seconds": 0.6273154000000432
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/053.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/053.npy",
+      "seconds": 1.2371588000005431
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/054.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/054.npy",
+      "seconds": 1.008079600000201
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/055.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/055.npy",
+      "seconds": 0.4446548999994775
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/056.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/056.npy",
+      "seconds": 0.22451170000022103
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/057.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/057.npy",
+      "seconds": 0.2219531000000643
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/058.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/058.npy",
+      "seconds": 0.2223482999997941
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/059.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/059.npy",
+      "seconds": 0.22279840000010154
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/060.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/060.npy",
+      "seconds": 0.2185444999995525
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/061.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/061.npy",
+      "seconds": 0.7769686999999976
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/062.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/062.npy",
+      "seconds": 0.6290660000004209
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/063.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/063.npy",
+      "seconds": 0.7730327999997826
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/064.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/064.npy",
+      "seconds": 0.6426080999999613
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/065.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/065.npy",
+      "seconds": 0.34903469999972003
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/066.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/066.npy",
+      "seconds": 0.46339589999934105
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/067.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/067.npy",
+      "seconds": 0.5908728000003975
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/068.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/068.npy",
+      "seconds": 0.22053210000012768
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/069.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/069.npy",
+      "seconds": 0.2174752000000808
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/070.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/070.npy",
+      "seconds": 0.24095929999930377
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/071.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/071.npy",
+      "seconds": 0.2184925999999905
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/072.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/072.npy",
+      "seconds": 0.22917789999974048
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/073.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/073.npy",
+      "seconds": 0.6801631999996971
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/074.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/074.npy",
+      "seconds": 0.6145495999999184
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/075.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/075.npy",
+      "seconds": 0.45861640000021
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/076.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/076.npy",
+      "seconds": 0.7478851000005307
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/077.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/077.npy",
+      "seconds": 0.30811240000002726
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/078.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/078.npy",
+      "seconds": 0.7192537999999331
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/079.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/079.npy",
+      "seconds": 0.5456586000000243
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/080.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/080.npy",
+      "seconds": 0.21080330000040703
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/081.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/081.npy",
+      "seconds": 0.21375009999974282
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/082.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/082.npy",
+      "seconds": 0.21629750000010972
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/083.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/083.npy",
+      "seconds": 0.22846839999965596
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/084.png",
+      "feature": "outputs/features/dino/test/structural_anomalies/084.npy",
+      "seconds": 0.23696389999986422
+    }
+  ]
+}

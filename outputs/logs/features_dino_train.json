@@ -1,0 +1,1815 @@
+{
+  "kind": "dino",
+  "input_size": [
+    448,
+    224
+  ],
+  "patch_grid": [
+    32,
+    16
+  ],
+  "frozen": true,
+  "seconds": 77.12050419999923,
+  "rows": [
+    {
+      "path": "data/raw/splicing_connectors/train/good/000.png",
+      "feature": "outputs/features/dino/train/good/000.npy",
+      "seconds": 0.3817220000000816
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/001.png",
+      "feature": "outputs/features/dino/train/good/001.npy",
+      "seconds": 0.23810559999947145
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/002.png",
+      "feature": "outputs/features/dino/train/good/002.npy",
+      "seconds": 0.20758159999968484
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/003.png",
+      "feature": "outputs/features/dino/train/good/003.npy",
+      "seconds": 0.20038190000013856
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/004.png",
+      "feature": "outputs/features/dino/train/good/004.npy",
+      "seconds": 0.20469479999974283
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/005.png",
+      "feature": "outputs/features/dino/train/good/005.npy",
+      "seconds": 0.20615550000002258
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/006.png",
+      "feature": "outputs/features/dino/train/good/006.npy",
+      "seconds": 0.1797858999998425
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/007.png",
+      "feature": "outputs/features/dino/train/good/007.npy",
+      "seconds": 0.2072611000003235
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/008.png",
+      "feature": "outputs/features/dino/train/good/008.npy",
+      "seconds": 0.20045180000033724
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/009.png",
+      "feature": "outputs/features/dino/train/good/009.npy",
+      "seconds": 0.20354809999935242
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/010.png",
+      "feature": "outputs/features/dino/train/good/010.npy",
+      "seconds": 0.20307339999999385
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/011.png",
+      "feature": "outputs/features/dino/train/good/011.npy",
+      "seconds": 0.18880970000009256
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/012.png",
+      "feature": "outputs/features/dino/train/good/012.npy",
+      "seconds": 0.1838220999998157
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/013.png",
+      "feature": "outputs/features/dino/train/good/013.npy",
+      "seconds": 0.1940565000004426
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/014.png",
+      "feature": "outputs/features/dino/train/good/014.npy",
+      "seconds": 0.19884769999953278
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/015.png",
+      "feature": "outputs/features/dino/train/good/015.npy",
+      "seconds": 0.22029310000016267
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/016.png",
+      "feature": "outputs/features/dino/train/good/016.npy",
+      "seconds": 0.19687440000052447
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/017.png",
+      "feature": "outputs/features/dino/train/good/017.npy",
+      "seconds": 0.19052060000012716
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/018.png",
+      "feature": "outputs/features/dino/train/good/018.npy",
+      "seconds": 0.20449350000035338
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/019.png",
+      "feature": "outputs/features/dino/train/good/019.npy",
+      "seconds": 0.1912492999999813
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/020.png",
+      "feature": "outputs/features/dino/train/good/020.npy",
+      "seconds": 0.1895331999994596
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/021.png",
+      "feature": "outputs/features/dino/train/good/021.npy",
+      "seconds": 0.18281019999994896
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/022.png",
+      "feature": "outputs/features/dino/train/good/022.npy",
+      "seconds": 0.21420149999994464
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/023.png",
+      "feature": "outputs/features/dino/train/good/023.npy",
+      "seconds": 0.1868227000004481
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/024.png",
+      "feature": "outputs/features/dino/train/good/024.npy",
+      "seconds": 0.2140772000002471
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/025.png",
+      "feature": "outputs/features/dino/train/good/025.npy",
+      "seconds": 0.2006688999999824
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/026.png",
+      "feature": "outputs/features/dino/train/good/026.npy",
+      "seconds": 0.18829989999994723
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/027.png",
+      "feature": "outputs/features/dino/train/good/027.npy",
+      "seconds": 0.19821150000007037
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/028.png",
+      "feature": "outputs/features/dino/train/good/028.npy",
+      "seconds": 0.2046796999993603
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/029.png",
+      "feature": "outputs/features/dino/train/good/029.npy",
+      "seconds": 0.18649339999956283
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/030.png",
+      "feature": "outputs/features/dino/train/good/030.npy",
+      "seconds": 0.18651339999996708
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/031.png",
+      "feature": "outputs/features/dino/train/good/031.npy",
+      "seconds": 0.2125335000000632
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/032.png",
+      "feature": "outputs/features/dino/train/good/032.npy",
+      "seconds": 0.2178929000001517
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/033.png",
+      "feature": "outputs/features/dino/train/good/033.npy",
+      "seconds": 0.21844310000051337
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/034.png",
+      "feature": "outputs/features/dino/train/good/034.npy",
+      "seconds": 0.20511140000053274
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/035.png",
+      "feature": "outputs/features/dino/train/good/035.npy",
+      "seconds": 0.20204269999976532
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/036.png",
+      "feature": "outputs/features/dino/train/good/036.npy",
+      "seconds": 0.18929470000057336
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/037.png",
+      "feature": "outputs/features/dino/train/good/037.npy",
+      "seconds": 0.18486030000076425
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/038.png",
+      "feature": "outputs/features/dino/train/good/038.npy",
+      "seconds": 0.17924439999933384
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/039.png",
+      "feature": "outputs/features/dino/train/good/039.npy",
+      "seconds": 0.17973910000000615
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/040.png",
+      "feature": "outputs/features/dino/train/good/040.npy",
+      "seconds": 0.18042700000023615
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/041.png",
+      "feature": "outputs/features/dino/train/good/041.npy",
+      "seconds": 0.19091500000013184
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/042.png",
+      "feature": "outputs/features/dino/train/good/042.npy",
+      "seconds": 0.18115450000004785
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/043.png",
+      "feature": "outputs/features/dino/train/good/043.npy",
+      "seconds": 0.19391509999968548
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/044.png",
+      "feature": "outputs/features/dino/train/good/044.npy",
+      "seconds": 0.18342519999987417
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/045.png",
+      "feature": "outputs/features/dino/train/good/045.npy",
+      "seconds": 0.19092230000023847
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/046.png",
+      "feature": "outputs/features/dino/train/good/046.npy",
+      "seconds": 0.20779400000083115
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/047.png",
+      "feature": "outputs/features/dino/train/good/047.npy",
+      "seconds": 0.2204678000007334
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/048.png",
+      "feature": "outputs/features/dino/train/good/048.npy",
+      "seconds": 0.20403350000015053
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/049.png",
+      "feature": "outputs/features/dino/train/good/049.npy",
+      "seconds": 0.20165319999978237
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/050.png",
+      "feature": "outputs/features/dino/train/good/050.npy",
+      "seconds": 0.1942453999999998
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/051.png",
+      "feature": "outputs/features/dino/train/good/051.npy",
+      "seconds": 0.22086620000027324
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/052.png",
+      "feature": "outputs/features/dino/train/good/052.npy",
+      "seconds": 0.20644090000041615
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/053.png",
+      "feature": "outputs/features/dino/train/good/053.npy",
+      "seconds": 0.18242040000041015
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/054.png",
+      "feature": "outputs/features/dino/train/good/054.npy",
+      "seconds": 0.18348130000049423
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/055.png",
+      "feature": "outputs/features/dino/train/good/055.npy",
+      "seconds": 0.20900220000021363
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/056.png",
+      "feature": "outputs/features/dino/train/good/056.npy",
+      "seconds": 0.1720828999996229
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/057.png",
+      "feature": "outputs/features/dino/train/good/057.npy",
+      "seconds": 0.18780150000020512
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/058.png",
+      "feature": "outputs/features/dino/train/good/058.npy",
+      "seconds": 0.18341400000008434
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/059.png",
+      "feature": "outputs/features/dino/train/good/059.npy",
+      "seconds": 0.19971590000022843
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/060.png",
+      "feature": "outputs/features/dino/train/good/060.npy",
+      "seconds": 0.19353880000016943
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/061.png",
+      "feature": "outputs/features/dino/train/good/061.npy",
+      "seconds": 0.19824340000013763
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/062.png",
+      "feature": "outputs/features/dino/train/good/062.npy",
+      "seconds": 0.20858920000046055
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/063.png",
+      "feature": "outputs/features/dino/train/good/063.npy",
+      "seconds": 0.19379600000047503
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/064.png",
+      "feature": "outputs/features/dino/train/good/064.npy",
+      "seconds": 0.18773760000021866
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/065.png",
+      "feature": "outputs/features/dino/train/good/065.npy",
+      "seconds": 0.20401650000076188
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/066.png",
+      "feature": "outputs/features/dino/train/good/066.npy",
+      "seconds": 0.20682769999984885
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/067.png",
+      "feature": "outputs/features/dino/train/good/067.npy",
+      "seconds": 0.21389300000009825
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/068.png",
+      "feature": "outputs/features/dino/train/good/068.npy",
+      "seconds": 0.19229170000016893
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/069.png",
+      "feature": "outputs/features/dino/train/good/069.npy",
+      "seconds": 0.20296920000055252
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/070.png",
+      "feature": "outputs/features/dino/train/good/070.npy",
+      "seconds": 0.21314849999998842
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/071.png",
+      "feature": "outputs/features/dino/train/good/071.npy",
+      "seconds": 0.18930490000002465
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/072.png",
+      "feature": "outputs/features/dino/train/good/072.npy",
+      "seconds": 0.21810869999990246
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/073.png",
+      "feature": "outputs/features/dino/train/good/073.npy",
+      "seconds": 0.22065830000065034
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/074.png",
+      "feature": "outputs/features/dino/train/good/074.npy",
+      "seconds": 0.21162710000044171
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/075.png",
+      "feature": "outputs/features/dino/train/good/075.npy",
+      "seconds": 0.20110400000066875
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/076.png",
+      "feature": "outputs/features/dino/train/good/076.npy",
+      "seconds": 0.22178859999985434
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/077.png",
+      "feature": "outputs/features/dino/train/good/077.npy",
+      "seconds": 0.21297299999969255
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/078.png",
+      "feature": "outputs/features/dino/train/good/078.npy",
+      "seconds": 0.23436619999938557
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/079.png",
+      "feature": "outputs/features/dino/train/good/079.npy",
+      "seconds": 0.22842930000024353
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/080.png",
+      "feature": "outputs/features/dino/train/good/080.npy",
+      "seconds": 0.2068515999999363
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/081.png",
+      "feature": "outputs/features/dino/train/good/081.npy",
+      "seconds": 0.21665690000008908
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/082.png",
+      "feature": "outputs/features/dino/train/good/082.npy",
+      "seconds": 0.2243428000001586
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/083.png",
+      "feature": "outputs/features/dino/train/good/083.npy",
+      "seconds": 0.2093523000003188
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/084.png",
+      "feature": "outputs/features/dino/train/good/084.npy",
+      "seconds": 0.19810419999976148
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/085.png",
+      "feature": "outputs/features/dino/train/good/085.npy",
+      "seconds": 0.23665780000010272
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/086.png",
+      "feature": "outputs/features/dino/train/good/086.npy",
+      "seconds": 0.20523039999989123
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/087.png",
+      "feature": "outputs/features/dino/train/good/087.npy",
+      "seconds": 0.22989250000046013
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/088.png",
+      "feature": "outputs/features/dino/train/good/088.npy",
+      "seconds": 0.242280500000561
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/089.png",
+      "feature": "outputs/features/dino/train/good/089.npy",
+      "seconds": 0.2012974999997823
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/090.png",
+      "feature": "outputs/features/dino/train/good/090.npy",
+      "seconds": 0.21080949999941367
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/091.png",
+      "feature": "outputs/features/dino/train/good/091.npy",
+      "seconds": 0.1978884999998627
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/092.png",
+      "feature": "outputs/features/dino/train/good/092.npy",
+      "seconds": 0.193999399999484
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/093.png",
+      "feature": "outputs/features/dino/train/good/093.npy",
+      "seconds": 0.2038818999999421
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/094.png",
+      "feature": "outputs/features/dino/train/good/094.npy",
+      "seconds": 0.1925546000002214
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/095.png",
+      "feature": "outputs/features/dino/train/good/095.npy",
+      "seconds": 0.17707090000021708
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/096.png",
+      "feature": "outputs/features/dino/train/good/096.npy",
+      "seconds": 0.19867009999961738
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/097.png",
+      "feature": "outputs/features/dino/train/good/097.npy",
+      "seconds": 0.2071894999999131
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/098.png",
+      "feature": "outputs/features/dino/train/good/098.npy",
+      "seconds": 0.2171051000004809
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/099.png",
+      "feature": "outputs/features/dino/train/good/099.npy",
+      "seconds": 0.22519370000009076
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/100.png",
+      "feature": "outputs/features/dino/train/good/100.npy",
+      "seconds": 0.2216965000006894
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/101.png",
+      "feature": "outputs/features/dino/train/good/101.npy",
+      "seconds": 0.21181720000004134
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/102.png",
+      "feature": "outputs/features/dino/train/good/102.npy",
+      "seconds": 0.20944630000030884
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/103.png",
+      "feature": "outputs/features/dino/train/good/103.npy",
+      "seconds": 0.21428889999970124
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/104.png",
+      "feature": "outputs/features/dino/train/good/104.npy",
+      "seconds": 0.2186907000004794
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/105.png",
+      "feature": "outputs/features/dino/train/good/105.npy",
+      "seconds": 0.22482769999987795
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/106.png",
+      "feature": "outputs/features/dino/train/good/106.npy",
+      "seconds": 0.20595619999949122
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/107.png",
+      "feature": "outputs/features/dino/train/good/107.npy",
+      "seconds": 0.2013387999995757
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/108.png",
+      "feature": "outputs/features/dino/train/good/108.npy",
+      "seconds": 0.19007409999994707
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/109.png",
+      "feature": "outputs/features/dino/train/good/109.npy",
+      "seconds": 0.20066770000084944
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/110.png",
+      "feature": "outputs/features/dino/train/good/110.npy",
+      "seconds": 0.19930099999965023
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/111.png",
+      "feature": "outputs/features/dino/train/good/111.npy",
+      "seconds": 0.22025730000041222
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/112.png",
+      "feature": "outputs/features/dino/train/good/112.npy",
+      "seconds": 0.21797979999973904
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/113.png",
+      "feature": "outputs/features/dino/train/good/113.npy",
+      "seconds": 0.24631440000030125
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/114.png",
+      "feature": "outputs/features/dino/train/good/114.npy",
+      "seconds": 0.2122178999998141
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/115.png",
+      "feature": "outputs/features/dino/train/good/115.npy",
+      "seconds": 0.22031429999969987
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/116.png",
+      "feature": "outputs/features/dino/train/good/116.npy",
+      "seconds": 0.2289310000005571
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/117.png",
+      "feature": "outputs/features/dino/train/good/117.npy",
+      "seconds": 0.21461869999984629
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/118.png",
+      "feature": "outputs/features/dino/train/good/118.npy",
+      "seconds": 0.20189680000021326
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/119.png",
+      "feature": "outputs/features/dino/train/good/119.npy",
+      "seconds": 0.21054319999984727
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/120.png",
+      "feature": "outputs/features/dino/train/good/120.npy",
+      "seconds": 0.18365449999964767
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/121.png",
+      "feature": "outputs/features/dino/train/good/121.npy",
+      "seconds": 0.21293419999983598
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/122.png",
+      "feature": "outputs/features/dino/train/good/122.npy",
+      "seconds": 0.1850146999995559
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/123.png",
+      "feature": "outputs/features/dino/train/good/123.npy",
+      "seconds": 0.21438729999954376
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/124.png",
+      "feature": "outputs/features/dino/train/good/124.npy",
+      "seconds": 0.19147049999992305
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/125.png",
+      "feature": "outputs/features/dino/train/good/125.npy",
+      "seconds": 0.21777170000041224
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/126.png",
+      "feature": "outputs/features/dino/train/good/126.npy",
+      "seconds": 0.2163021000005756
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/127.png",
+      "feature": "outputs/features/dino/train/good/127.npy",
+      "seconds": 0.21933480000006966
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/128.png",
+      "feature": "outputs/features/dino/train/good/128.npy",
+      "seconds": 0.22300610000002052
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/129.png",
+      "feature": "outputs/features/dino/train/good/129.npy",
+      "seconds": 0.2109178000000611
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/130.png",
+      "feature": "outputs/features/dino/train/good/130.npy",
+      "seconds": 0.2147835000005216
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/131.png",
+      "feature": "outputs/features/dino/train/good/131.npy",
+      "seconds": 0.2298469000006662
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/132.png",
+      "feature": "outputs/features/dino/train/good/132.npy",
+      "seconds": 0.2133139999996274
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/133.png",
+      "feature": "outputs/features/dino/train/good/133.npy",
+      "seconds": 0.2175913999999466
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/134.png",
+      "feature": "outputs/features/dino/train/good/134.npy",
+      "seconds": 0.21748229999957402
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/135.png",
+      "feature": "outputs/features/dino/train/good/135.npy",
+      "seconds": 0.20889859999988403
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/136.png",
+      "feature": "outputs/features/dino/train/good/136.npy",
+      "seconds": 0.22776559999965684
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/137.png",
+      "feature": "outputs/features/dino/train/good/137.npy",
+      "seconds": 0.2300574000000779
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/138.png",
+      "feature": "outputs/features/dino/train/good/138.npy",
+      "seconds": 0.20880750000014814
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/139.png",
+      "feature": "outputs/features/dino/train/good/139.npy",
+      "seconds": 0.20334970000021713
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/140.png",
+      "feature": "outputs/features/dino/train/good/140.npy",
+      "seconds": 0.21712740000020858
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/141.png",
+      "feature": "outputs/features/dino/train/good/141.npy",
+      "seconds": 0.20188009999947099
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/142.png",
+      "feature": "outputs/features/dino/train/good/142.npy",
+      "seconds": 0.2110564999993585
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/143.png",
+      "feature": "outputs/features/dino/train/good/143.npy",
+      "seconds": 0.22005720000015572
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/144.png",
+      "feature": "outputs/features/dino/train/good/144.npy",
+      "seconds": 0.22547450000001845
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/145.png",
+      "feature": "outputs/features/dino/train/good/145.npy",
+      "seconds": 0.22843699999975797
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/146.png",
+      "feature": "outputs/features/dino/train/good/146.npy",
+      "seconds": 0.21883060000072874
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/147.png",
+      "feature": "outputs/features/dino/train/good/147.npy",
+      "seconds": 0.23146079999969515
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/148.png",
+      "feature": "outputs/features/dino/train/good/148.npy",
+      "seconds": 0.21941309999965597
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/149.png",
+      "feature": "outputs/features/dino/train/good/149.npy",
+      "seconds": 0.2091329000004407
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/150.png",
+      "feature": "outputs/features/dino/train/good/150.npy",
+      "seconds": 0.21664229999987583
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/151.png",
+      "feature": "outputs/features/dino/train/good/151.npy",
+      "seconds": 0.20955099999991944
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/152.png",
+      "feature": "outputs/features/dino/train/good/152.npy",
+      "seconds": 0.21788960000048974
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/153.png",
+      "feature": "outputs/features/dino/train/good/153.npy",
+      "seconds": 0.21565129999999044
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/154.png",
+      "feature": "outputs/features/dino/train/good/154.npy",
+      "seconds": 0.21729250000043976
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/155.png",
+      "feature": "outputs/features/dino/train/good/155.npy",
+      "seconds": 0.20936429999983375
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/156.png",
+      "feature": "outputs/features/dino/train/good/156.npy",
+      "seconds": 0.19185769999967306
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/157.png",
+      "feature": "outputs/features/dino/train/good/157.npy",
+      "seconds": 0.20523060000050464
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/158.png",
+      "feature": "outputs/features/dino/train/good/158.npy",
+      "seconds": 0.22595860000001267
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/159.png",
+      "feature": "outputs/features/dino/train/good/159.npy",
+      "seconds": 0.23697360000005574
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/160.png",
+      "feature": "outputs/features/dino/train/good/160.npy",
+      "seconds": 0.22156309999991208
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/161.png",
+      "feature": "outputs/features/dino/train/good/161.npy",
+      "seconds": 0.2262049000000843
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/162.png",
+      "feature": "outputs/features/dino/train/good/162.npy",
+      "seconds": 0.22485330000017711
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/163.png",
+      "feature": "outputs/features/dino/train/good/163.npy",
+      "seconds": 0.22768290000021807
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/164.png",
+      "feature": "outputs/features/dino/train/good/164.npy",
+      "seconds": 0.2754672000000937
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/165.png",
+      "feature": "outputs/features/dino/train/good/165.npy",
+      "seconds": 0.2510607999993226
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/166.png",
+      "feature": "outputs/features/dino/train/good/166.npy",
+      "seconds": 0.22443860000021232
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/167.png",
+      "feature": "outputs/features/dino/train/good/167.npy",
+      "seconds": 0.22346459999971557
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/168.png",
+      "feature": "outputs/features/dino/train/good/168.npy",
+      "seconds": 0.2117920000000595
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/169.png",
+      "feature": "outputs/features/dino/train/good/169.npy",
+      "seconds": 0.202646900000218
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/170.png",
+      "feature": "outputs/features/dino/train/good/170.npy",
+      "seconds": 0.21655329999975947
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/171.png",
+      "feature": "outputs/features/dino/train/good/171.npy",
+      "seconds": 0.21996170000056736
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/172.png",
+      "feature": "outputs/features/dino/train/good/172.npy",
+      "seconds": 0.20896739999989222
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/173.png",
+      "feature": "outputs/features/dino/train/good/173.npy",
+      "seconds": 0.21760619999986375
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/174.png",
+      "feature": "outputs/features/dino/train/good/174.npy",
+      "seconds": 0.21408680000058666
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/175.png",
+      "feature": "outputs/features/dino/train/good/175.npy",
+      "seconds": 0.2019694000000527
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/176.png",
+      "feature": "outputs/features/dino/train/good/176.npy",
+      "seconds": 0.21218520000002172
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/177.png",
+      "feature": "outputs/features/dino/train/good/177.npy",
+      "seconds": 0.22361050000017713
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/178.png",
+      "feature": "outputs/features/dino/train/good/178.npy",
+      "seconds": 0.20282980000047246
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/179.png",
+      "feature": "outputs/features/dino/train/good/179.npy",
+      "seconds": 0.19820049999998446
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/180.png",
+      "feature": "outputs/features/dino/train/good/180.npy",
+      "seconds": 0.21859910000057425
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/181.png",
+      "feature": "outputs/features/dino/train/good/181.npy",
+      "seconds": 0.20761990000028163
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/182.png",
+      "feature": "outputs/features/dino/train/good/182.npy",
+      "seconds": 0.2232994999994844
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/183.png",
+      "feature": "outputs/features/dino/train/good/183.npy",
+      "seconds": 0.19722430000001623
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/184.png",
+      "feature": "outputs/features/dino/train/good/184.npy",
+      "seconds": 0.21045690000028117
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/185.png",
+      "feature": "outputs/features/dino/train/good/185.npy",
+      "seconds": 0.22287099999994098
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/186.png",
+      "feature": "outputs/features/dino/train/good/186.npy",
+      "seconds": 0.21038359999965905
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/187.png",
+      "feature": "outputs/features/dino/train/good/187.npy",
+      "seconds": 0.19010910000088188
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/188.png",
+      "feature": "outputs/features/dino/train/good/188.npy",
+      "seconds": 0.2012869000000137
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/189.png",
+      "feature": "outputs/features/dino/train/good/189.npy",
+      "seconds": 0.19634580000001733
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/190.png",
+      "feature": "outputs/features/dino/train/good/190.npy",
+      "seconds": 0.19059259999994538
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/191.png",
+      "feature": "outputs/features/dino/train/good/191.npy",
+      "seconds": 0.19649870000012015
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/192.png",
+      "feature": "outputs/features/dino/train/good/192.npy",
+      "seconds": 0.21558989999994083
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/193.png",
+      "feature": "outputs/features/dino/train/good/193.npy",
+      "seconds": 0.18876650000038353
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/194.png",
+      "feature": "outputs/features/dino/train/good/194.npy",
+      "seconds": 0.2103597000004811
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/195.png",
+      "feature": "outputs/features/dino/train/good/195.npy",
+      "seconds": 0.20667170000069746
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/196.png",
+      "feature": "outputs/features/dino/train/good/196.npy",
+      "seconds": 0.20553050000035
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/197.png",
+      "feature": "outputs/features/dino/train/good/197.npy",
+      "seconds": 0.18737359999977343
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/198.png",
+      "feature": "outputs/features/dino/train/good/198.npy",
+      "seconds": 0.1916508000003887
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/199.png",
+      "feature": "outputs/features/dino/train/good/199.npy",
+      "seconds": 0.21173610000005283
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/200.png",
+      "feature": "outputs/features/dino/train/good/200.npy",
+      "seconds": 0.20902250000017375
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/201.png",
+      "feature": "outputs/features/dino/train/good/201.npy",
+      "seconds": 0.20182000000022526
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/202.png",
+      "feature": "outputs/features/dino/train/good/202.npy",
+      "seconds": 0.20364560000052734
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/203.png",
+      "feature": "outputs/features/dino/train/good/203.npy",
+      "seconds": 0.21485370000027615
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/204.png",
+      "feature": "outputs/features/dino/train/good/204.npy",
+      "seconds": 0.205278499999622
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/205.png",
+      "feature": "outputs/features/dino/train/good/205.npy",
+      "seconds": 0.21701029999985622
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/206.png",
+      "feature": "outputs/features/dino/train/good/206.npy",
+      "seconds": 0.19563500000003842
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/207.png",
+      "feature": "outputs/features/dino/train/good/207.npy",
+      "seconds": 0.21410869999999704
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/208.png",
+      "feature": "outputs/features/dino/train/good/208.npy",
+      "seconds": 0.20194919999994454
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/209.png",
+      "feature": "outputs/features/dino/train/good/209.npy",
+      "seconds": 0.2135195000000749
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/210.png",
+      "feature": "outputs/features/dino/train/good/210.npy",
+      "seconds": 0.248342999999295
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/211.png",
+      "feature": "outputs/features/dino/train/good/211.npy",
+      "seconds": 0.22950240000045596
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/212.png",
+      "feature": "outputs/features/dino/train/good/212.npy",
+      "seconds": 0.21936839999943913
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/213.png",
+      "feature": "outputs/features/dino/train/good/213.npy",
+      "seconds": 0.20141789999979665
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/214.png",
+      "feature": "outputs/features/dino/train/good/214.npy",
+      "seconds": 0.21064819999992324
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/215.png",
+      "feature": "outputs/features/dino/train/good/215.npy",
+      "seconds": 0.23256539999965753
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/216.png",
+      "feature": "outputs/features/dino/train/good/216.npy",
+      "seconds": 0.23167860000012297
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/217.png",
+      "feature": "outputs/features/dino/train/good/217.npy",
+      "seconds": 0.19974509999974543
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/218.png",
+      "feature": "outputs/features/dino/train/good/218.npy",
+      "seconds": 0.22484700000040903
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/219.png",
+      "feature": "outputs/features/dino/train/good/219.npy",
+      "seconds": 0.21694300000035582
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/220.png",
+      "feature": "outputs/features/dino/train/good/220.npy",
+      "seconds": 0.2152702000003046
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/221.png",
+      "feature": "outputs/features/dino/train/good/221.npy",
+      "seconds": 0.21953279999979713
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/222.png",
+      "feature": "outputs/features/dino/train/good/222.npy",
+      "seconds": 0.22899969999980385
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/223.png",
+      "feature": "outputs/features/dino/train/good/223.npy",
+      "seconds": 0.212637800000266
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/224.png",
+      "feature": "outputs/features/dino/train/good/224.npy",
+      "seconds": 0.22120129999984783
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/225.png",
+      "feature": "outputs/features/dino/train/good/225.npy",
+      "seconds": 0.2212454999998954
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/226.png",
+      "feature": "outputs/features/dino/train/good/226.npy",
+      "seconds": 0.21678269999938493
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/227.png",
+      "feature": "outputs/features/dino/train/good/227.npy",
+      "seconds": 0.20842219999940426
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/228.png",
+      "feature": "outputs/features/dino/train/good/228.npy",
+      "seconds": 0.22146040000006906
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/229.png",
+      "feature": "outputs/features/dino/train/good/229.npy",
+      "seconds": 0.22258739999961108
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/230.png",
+      "feature": "outputs/features/dino/train/good/230.npy",
+      "seconds": 0.21936709999954473
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/231.png",
+      "feature": "outputs/features/dino/train/good/231.npy",
+      "seconds": 0.2197788000003129
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/232.png",
+      "feature": "outputs/features/dino/train/good/232.npy",
+      "seconds": 0.21475220000047557
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/233.png",
+      "feature": "outputs/features/dino/train/good/233.npy",
+      "seconds": 0.2203509999999369
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/234.png",
+      "feature": "outputs/features/dino/train/good/234.npy",
+      "seconds": 0.21341170000050624
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/235.png",
+      "feature": "outputs/features/dino/train/good/235.npy",
+      "seconds": 0.22237070000028325
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/236.png",
+      "feature": "outputs/features/dino/train/good/236.npy",
+      "seconds": 0.22130350000043109
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/237.png",
+      "feature": "outputs/features/dino/train/good/237.npy",
+      "seconds": 0.2088764000000083
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/238.png",
+      "feature": "outputs/features/dino/train/good/238.npy",
+      "seconds": 0.2172139000003881
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/239.png",
+      "feature": "outputs/features/dino/train/good/239.npy",
+      "seconds": 0.20965930000056687
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/240.png",
+      "feature": "outputs/features/dino/train/good/240.npy",
+      "seconds": 0.22425380000004225
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/241.png",
+      "feature": "outputs/features/dino/train/good/241.npy",
+      "seconds": 0.23072439999941707
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/242.png",
+      "feature": "outputs/features/dino/train/good/242.npy",
+      "seconds": 0.22028490000047896
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/243.png",
+      "feature": "outputs/features/dino/train/good/243.npy",
+      "seconds": 0.22777189999942493
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/244.png",
+      "feature": "outputs/features/dino/train/good/244.npy",
+      "seconds": 0.23145560000011756
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/245.png",
+      "feature": "outputs/features/dino/train/good/245.npy",
+      "seconds": 0.21488250000038533
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/246.png",
+      "feature": "outputs/features/dino/train/good/246.npy",
+      "seconds": 0.23075210000024526
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/247.png",
+      "feature": "outputs/features/dino/train/good/247.npy",
+      "seconds": 0.22770689999924798
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/248.png",
+      "feature": "outputs/features/dino/train/good/248.npy",
+      "seconds": 0.24363919999996142
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/249.png",
+      "feature": "outputs/features/dino/train/good/249.npy",
+      "seconds": 0.29480469999998604
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/250.png",
+      "feature": "outputs/features/dino/train/good/250.npy",
+      "seconds": 0.21043360000021494
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/251.png",
+      "feature": "outputs/features/dino/train/good/251.npy",
+      "seconds": 0.21541729999989911
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/252.png",
+      "feature": "outputs/features/dino/train/good/252.npy",
+      "seconds": 0.23821010000028764
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/253.png",
+      "feature": "outputs/features/dino/train/good/253.npy",
+      "seconds": 0.22330779999992956
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/254.png",
+      "feature": "outputs/features/dino/train/good/254.npy",
+      "seconds": 0.20276399999966088
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/255.png",
+      "feature": "outputs/features/dino/train/good/255.npy",
+      "seconds": 0.20931669999936275
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/256.png",
+      "feature": "outputs/features/dino/train/good/256.npy",
+      "seconds": 0.22464490000038495
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/257.png",
+      "feature": "outputs/features/dino/train/good/257.npy",
+      "seconds": 0.2264538999997967
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/258.png",
+      "feature": "outputs/features/dino/train/good/258.npy",
+      "seconds": 0.2314611000001605
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/259.png",
+      "feature": "outputs/features/dino/train/good/259.npy",
+      "seconds": 0.21492990000024292
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/260.png",
+      "feature": "outputs/features/dino/train/good/260.npy",
+      "seconds": 0.2332010000000082
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/261.png",
+      "feature": "outputs/features/dino/train/good/261.npy",
+      "seconds": 0.23161500000060187
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/262.png",
+      "feature": "outputs/features/dino/train/good/262.npy",
+      "seconds": 0.2179747000000134
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/263.png",
+      "feature": "outputs/features/dino/train/good/263.npy",
+      "seconds": 0.21850960000028863
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/264.png",
+      "feature": "outputs/features/dino/train/good/264.npy",
+      "seconds": 0.2310622000004514
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/265.png",
+      "feature": "outputs/features/dino/train/good/265.npy",
+      "seconds": 0.2439091999995071
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/266.png",
+      "feature": "outputs/features/dino/train/good/266.npy",
+      "seconds": 0.24148259999947186
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/267.png",
+      "feature": "outputs/features/dino/train/good/267.npy",
+      "seconds": 0.25327959999958694
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/268.png",
+      "feature": "outputs/features/dino/train/good/268.npy",
+      "seconds": 0.2506199999997989
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/269.png",
+      "feature": "outputs/features/dino/train/good/269.npy",
+      "seconds": 0.2229802000001655
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/270.png",
+      "feature": "outputs/features/dino/train/good/270.npy",
+      "seconds": 0.25421490000007907
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/271.png",
+      "feature": "outputs/features/dino/train/good/271.npy",
+      "seconds": 0.2304587000007814
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/272.png",
+      "feature": "outputs/features/dino/train/good/272.npy",
+      "seconds": 0.20664440000018658
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/273.png",
+      "feature": "outputs/features/dino/train/good/273.npy",
+      "seconds": 0.23173029999998107
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/274.png",
+      "feature": "outputs/features/dino/train/good/274.npy",
+      "seconds": 0.23772599999938393
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/275.png",
+      "feature": "outputs/features/dino/train/good/275.npy",
+      "seconds": 0.2552776000002268
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/276.png",
+      "feature": "outputs/features/dino/train/good/276.npy",
+      "seconds": 0.27588809999997466
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/277.png",
+      "feature": "outputs/features/dino/train/good/277.npy",
+      "seconds": 0.26880609999989247
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/278.png",
+      "feature": "outputs/features/dino/train/good/278.npy",
+      "seconds": 0.26497790000030363
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/279.png",
+      "feature": "outputs/features/dino/train/good/279.npy",
+      "seconds": 0.24872380000033445
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/280.png",
+      "feature": "outputs/features/dino/train/good/280.npy",
+      "seconds": 0.26721790000010515
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/281.png",
+      "feature": "outputs/features/dino/train/good/281.npy",
+      "seconds": 0.22801720000006753
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/282.png",
+      "feature": "outputs/features/dino/train/good/282.npy",
+      "seconds": 0.2408263999996052
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/283.png",
+      "feature": "outputs/features/dino/train/good/283.npy",
+      "seconds": 0.2283659999993688
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/284.png",
+      "feature": "outputs/features/dino/train/good/284.npy",
+      "seconds": 0.24152500000036525
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/285.png",
+      "feature": "outputs/features/dino/train/good/285.npy",
+      "seconds": 0.24217090000001917
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/286.png",
+      "feature": "outputs/features/dino/train/good/286.npy",
+      "seconds": 0.23600399999941146
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/287.png",
+      "feature": "outputs/features/dino/train/good/287.npy",
+      "seconds": 0.24608189999980823
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/288.png",
+      "feature": "outputs/features/dino/train/good/288.npy",
+      "seconds": 0.23982619999969756
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/289.png",
+      "feature": "outputs/features/dino/train/good/289.npy",
+      "seconds": 0.23870530000021972
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/290.png",
+      "feature": "outputs/features/dino/train/good/290.npy",
+      "seconds": 0.20941860000039014
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/291.png",
+      "feature": "outputs/features/dino/train/good/291.npy",
+      "seconds": 0.2321764999996958
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/292.png",
+      "feature": "outputs/features/dino/train/good/292.npy",
+      "seconds": 0.21203629999945406
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/293.png",
+      "feature": "outputs/features/dino/train/good/293.npy",
+      "seconds": 0.2103994999997667
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/294.png",
+      "feature": "outputs/features/dino/train/good/294.npy",
+      "seconds": 0.2335230999997293
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/295.png",
+      "feature": "outputs/features/dino/train/good/295.npy",
+      "seconds": 0.24103500000001077
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/296.png",
+      "feature": "outputs/features/dino/train/good/296.npy",
+      "seconds": 0.24304310000024998
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/297.png",
+      "feature": "outputs/features/dino/train/good/297.npy",
+      "seconds": 0.21427899999980582
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/298.png",
+      "feature": "outputs/features/dino/train/good/298.npy",
+      "seconds": 0.20707819999915955
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/299.png",
+      "feature": "outputs/features/dino/train/good/299.npy",
+      "seconds": 0.21719559999928606
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/300.png",
+      "feature": "outputs/features/dino/train/good/300.npy",
+      "seconds": 0.2067389000003459
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/301.png",
+      "feature": "outputs/features/dino/train/good/301.npy",
+      "seconds": 0.19570939999994152
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/302.png",
+      "feature": "outputs/features/dino/train/good/302.npy",
+      "seconds": 0.20278270000017073
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/303.png",
+      "feature": "outputs/features/dino/train/good/303.npy",
+      "seconds": 0.20707480000055511
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/304.png",
+      "feature": "outputs/features/dino/train/good/304.npy",
+      "seconds": 0.20791150000059133
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/305.png",
+      "feature": "outputs/features/dino/train/good/305.npy",
+      "seconds": 0.19451440000011644
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/306.png",
+      "feature": "outputs/features/dino/train/good/306.npy",
+      "seconds": 0.20829709999998158
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/307.png",
+      "feature": "outputs/features/dino/train/good/307.npy",
+      "seconds": 0.20115530000020954
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/308.png",
+      "feature": "outputs/features/dino/train/good/308.npy",
+      "seconds": 0.20673549999992247
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/309.png",
+      "feature": "outputs/features/dino/train/good/309.npy",
+      "seconds": 0.2198106000005282
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/310.png",
+      "feature": "outputs/features/dino/train/good/310.npy",
+      "seconds": 0.21182279999993625
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/311.png",
+      "feature": "outputs/features/dino/train/good/311.npy",
+      "seconds": 0.2025564999994458
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/312.png",
+      "feature": "outputs/features/dino/train/good/312.npy",
+      "seconds": 0.20224049999978888
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/313.png",
+      "feature": "outputs/features/dino/train/good/313.npy",
+      "seconds": 0.21157469999980094
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/314.png",
+      "feature": "outputs/features/dino/train/good/314.npy",
+      "seconds": 0.20223630000054982
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/315.png",
+      "feature": "outputs/features/dino/train/good/315.npy",
+      "seconds": 0.21324709999953484
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/316.png",
+      "feature": "outputs/features/dino/train/good/316.npy",
+      "seconds": 0.2047335999995994
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/317.png",
+      "feature": "outputs/features/dino/train/good/317.npy",
+      "seconds": 0.1954969999997047
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/318.png",
+      "feature": "outputs/features/dino/train/good/318.npy",
+      "seconds": 0.17478219999975408
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/319.png",
+      "feature": "outputs/features/dino/train/good/319.npy",
+      "seconds": 0.2118916999997964
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/320.png",
+      "feature": "outputs/features/dino/train/good/320.npy",
+      "seconds": 0.2237118000002738
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/321.png",
+      "feature": "outputs/features/dino/train/good/321.npy",
+      "seconds": 0.22286009999970702
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/322.png",
+      "feature": "outputs/features/dino/train/good/322.npy",
+      "seconds": 0.22329890000037267
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/323.png",
+      "feature": "outputs/features/dino/train/good/323.npy",
+      "seconds": 0.22390159999940806
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/324.png",
+      "feature": "outputs/features/dino/train/good/324.npy",
+      "seconds": 0.22191299999940384
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/325.png",
+      "feature": "outputs/features/dino/train/good/325.npy",
+      "seconds": 0.22157500000048458
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/326.png",
+      "feature": "outputs/features/dino/train/good/326.npy",
+      "seconds": 0.22951190000003407
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/327.png",
+      "feature": "outputs/features/dino/train/good/327.npy",
+      "seconds": 0.22260720000031142
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/328.png",
+      "feature": "outputs/features/dino/train/good/328.npy",
+      "seconds": 0.2216827000002013
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/329.png",
+      "feature": "outputs/features/dino/train/good/329.npy",
+      "seconds": 0.22614570000041567
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/330.png",
+      "feature": "outputs/features/dino/train/good/330.npy",
+      "seconds": 0.21820730000035837
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/331.png",
+      "feature": "outputs/features/dino/train/good/331.npy",
+      "seconds": 0.22030180000001565
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/332.png",
+      "feature": "outputs/features/dino/train/good/332.npy",
+      "seconds": 0.22620610000012675
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/333.png",
+      "feature": "outputs/features/dino/train/good/333.npy",
+      "seconds": 0.2033817999999883
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/334.png",
+      "feature": "outputs/features/dino/train/good/334.npy",
+      "seconds": 0.2158132000004116
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/335.png",
+      "feature": "outputs/features/dino/train/good/335.npy",
+      "seconds": 0.21398390000013023
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/336.png",
+      "feature": "outputs/features/dino/train/good/336.npy",
+      "seconds": 0.21169199999985722
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/337.png",
+      "feature": "outputs/features/dino/train/good/337.npy",
+      "seconds": 0.2187047999996139
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/338.png",
+      "feature": "outputs/features/dino/train/good/338.npy",
+      "seconds": 0.2056351999999606
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/339.png",
+      "feature": "outputs/features/dino/train/good/339.npy",
+      "seconds": 0.21342419999928097
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/340.png",
+      "feature": "outputs/features/dino/train/good/340.npy",
+      "seconds": 0.19585279999955674
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/341.png",
+      "feature": "outputs/features/dino/train/good/341.npy",
+      "seconds": 0.2056493000000046
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/342.png",
+      "feature": "outputs/features/dino/train/good/342.npy",
+      "seconds": 0.2052045000000362
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/343.png",
+      "feature": "outputs/features/dino/train/good/343.npy",
+      "seconds": 0.21302100000048085
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/344.png",
+      "feature": "outputs/features/dino/train/good/344.npy",
+      "seconds": 0.23133130000042001
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/345.png",
+      "feature": "outputs/features/dino/train/good/345.npy",
+      "seconds": 0.21878430000015214
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/346.png",
+      "feature": "outputs/features/dino/train/good/346.npy",
+      "seconds": 0.21198849999927916
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/347.png",
+      "feature": "outputs/features/dino/train/good/347.npy",
+      "seconds": 0.22283170000082464
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/348.png",
+      "feature": "outputs/features/dino/train/good/348.npy",
+      "seconds": 0.20104840000021795
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/349.png",
+      "feature": "outputs/features/dino/train/good/349.npy",
+      "seconds": 0.21038820000012493
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/350.png",
+      "feature": "outputs/features/dino/train/good/350.npy",
+      "seconds": 0.21636510000007547
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/351.png",
+      "feature": "outputs/features/dino/train/good/351.npy",
+      "seconds": 0.2248842999997578
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/352.png",
+      "feature": "outputs/features/dino/train/good/352.npy",
+      "seconds": 0.208211800000754
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/353.png",
+      "feature": "outputs/features/dino/train/good/353.npy",
+      "seconds": 0.20666309999978694
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/354.png",
+      "feature": "outputs/features/dino/train/good/354.npy",
+      "seconds": 0.21048460000019986
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/355.png",
+      "feature": "outputs/features/dino/train/good/355.npy",
+      "seconds": 0.19793309999931807
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/356.png",
+      "feature": "outputs/features/dino/train/good/356.npy",
+      "seconds": 0.20140189999983704
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/357.png",
+      "feature": "outputs/features/dino/train/good/357.npy",
+      "seconds": 0.21095700000023498
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/358.png",
+      "feature": "outputs/features/dino/train/good/358.npy",
+      "seconds": 0.2132459000004019
+    },
+    {
+      "path": "data/raw/splicing_connectors/train/good/359.png",
+      "feature": "outputs/features/dino/train/good/359.npy",
+      "seconds": 0.1914544000001115
+    }
+  ]
+}

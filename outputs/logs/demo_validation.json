@@ -1,0 +1,79 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "label": "good",
+      "method": "A2",
+      "absolute_score_difference": 5.551115123125783e-17,
+      "prediction_matches": true
+    },
+    {
+      "label": "good",
+      "method": "B0",
+      "absolute_score_difference": 5.551115123125783e-17,
+      "prediction_matches": true
+    },
+    {
+      "label": "good",
+      "method": "B1",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    },
+    {
+      "label": "good",
+      "method": "B2",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    },
+    {
+      "label": "logical_anomalies",
+      "method": "A2",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    },
+    {
+      "label": "logical_anomalies",
+      "method": "B0",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    },
+    {
+      "label": "logical_anomalies",
+      "method": "B1",
+      "absolute_score_difference": 2.220446049250313e-16,
+      "prediction_matches": true
+    },
+    {
+      "label": "logical_anomalies",
+      "method": "B2",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    },
+    {
+      "label": "structural_anomalies",
+      "method": "A2",
+      "absolute_score_difference": 9.020562075079397e-17,
+      "prediction_matches": true
+    },
+    {
+      "label": "structural_anomalies",
+      "method": "B0",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    },
+    {
+      "label": "structural_anomalies",
+      "method": "B1",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    },
+    {
+      "label": "structural_anomalies",
+      "method": "B2",
+      "absolute_score_difference": 0.0,
+      "prediction_matches": true
+    }
+  ],
+  "invalid_image_status": 400,
+  "precision": "Online features quantized to the same FP16 cache precision; scores restored/computed in FP32"
+}

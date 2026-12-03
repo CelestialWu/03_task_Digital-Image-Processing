@@ -1,0 +1,247 @@
+{
+  "device": "CPU",
+  "torch_threads": 6,
+  "warmup": 2,
+  "measured_images": 30,
+  "includes_model_loading": false,
+  "A2_scope": "Shared traditional extraction and A0/A1/A2 scoring",
+  "B2_scope": "RGB preprocessing + DINO + codebook/structure/local scoring",
+  "parameter_counts": {
+    "dino": 22056576,
+    "resnet": 11689512
+  },
+  "summary": {
+    "read_seconds": {
+      "mean_ms": 96.35481000001771,
+      "median_ms": 84.55770000000484,
+      "p95_ms": 157.4052099999789
+    },
+    "A2_seconds": {
+      "mean_ms": 39.464070000030915,
+      "median_ms": 36.72725000024002,
+      "p95_ms": 65.43660500028636
+    },
+    "B2_seconds": {
+      "mean_ms": 603.8901166667529,
+      "median_ms": 567.7588500002457,
+      "p95_ms": 1131.1695399997907
+    },
+    "B0_seconds": {
+      "mean_ms": 154.39237333336376,
+      "median_ms": 132.08734999989247,
+      "p95_ms": 327.440325000316
+    }
+  },
+  "rows": [
+    {
+      "path": "data/raw/splicing_connectors/validation/good/002.png",
+      "read_seconds": 0.06805530000019644,
+      "A2_seconds": 0.029244800000014948,
+      "B2_seconds": 0.3556146000000808,
+      "B0_seconds": 0.07145140000011452
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/003.png",
+      "read_seconds": 0.09499950000008539,
+      "A2_seconds": 0.04162010000072769,
+      "B2_seconds": 0.44032659999993484,
+      "B0_seconds": 0.09796649999952933
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/004.png",
+      "read_seconds": 0.07222689999980503,
+      "A2_seconds": 0.029152900000553927,
+      "B2_seconds": 0.3319833999994444,
+      "B0_seconds": 0.07994959999996354
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/005.png",
+      "read_seconds": 0.06854399999974703,
+      "A2_seconds": 0.027133800000228803,
+      "B2_seconds": 0.28751420000025973,
+      "B0_seconds": 0.08140659999935451
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/006.png",
+      "read_seconds": 0.0729788999997254,
+      "A2_seconds": 0.032376499999372754,
+      "B2_seconds": 0.41987000000062835,
+      "B0_seconds": 0.07533289999992121
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/007.png",
+      "read_seconds": 0.07078889999957028,
+      "A2_seconds": 0.036449700000048324,
+      "B2_seconds": 0.36495340000055876,
+      "B0_seconds": 0.0762088000001313
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/008.png",
+      "read_seconds": 0.070883600000343,
+      "A2_seconds": 0.034427799999320996,
+      "B2_seconds": 0.370716800000082,
+      "B0_seconds": 0.07437740000023041
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/009.png",
+      "read_seconds": 0.07132720000026893,
+      "A2_seconds": 0.029367300000558316,
+      "B2_seconds": 0.3533711999998559,
+      "B0_seconds": 0.07657420000032289
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/010.png",
+      "read_seconds": 0.06795469999997295,
+      "A2_seconds": 0.031825999999455235,
+      "B2_seconds": 0.284599700000399,
+      "B0_seconds": 0.06614960000024439
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/011.png",
+      "read_seconds": 0.07106419999945501,
+      "A2_seconds": 0.03328750000036962,
+      "B2_seconds": 0.30232189999969705,
+      "B0_seconds": 0.06628550000004907
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/012.png",
+      "read_seconds": 0.06334249999963504,
+      "A2_seconds": 0.028254800000468094,
+      "B2_seconds": 0.28133749999960855,
+      "B0_seconds": 0.06324450000010984
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/013.png",
+      "read_seconds": 0.06526120000035007,
+      "A2_seconds": 0.030463000000054308,
+      "B2_seconds": 0.3154738000002908,
+      "B0_seconds": 0.08100219999960245
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/014.png",
+      "read_seconds": 0.07017150000046968,
+      "A2_seconds": 0.035991200000353274,
+      "B2_seconds": 0.6164236000004166,
+      "B0_seconds": 0.14368500000000495
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/015.png",
+      "read_seconds": 0.08496560000003228,
+      "A2_seconds": 0.045300899999347166,
+      "B2_seconds": 0.48728940000000875,
+      "B0_seconds": 0.1758969000002253
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/016.png",
+      "read_seconds": 0.07321969999975408,
+      "A2_seconds": 0.029150299999855633,
+      "B2_seconds": 0.7069464999995034,
+      "B0_seconds": 0.085843400000158
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/017.png",
+      "read_seconds": 0.08357950000026904,
+      "A2_seconds": 0.03795399999944493,
+      "B2_seconds": 0.48993200000040815,
+      "B0_seconds": 0.17039149999982328
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/018.png",
+      "read_seconds": 0.09334970000054454,
+      "A2_seconds": 0.044311499999821535,
+      "B2_seconds": 0.8462821000002805,
+      "B0_seconds": 0.26094260000081704
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/019.png",
+      "read_seconds": 0.12048950000007608,
+      "A2_seconds": 0.027737400000660273,
+      "B2_seconds": 0.7703734999995504,
+      "B0_seconds": 0.22683909999977914
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/020.png",
+      "read_seconds": 0.17236330000014277,
+      "A2_seconds": 0.06628220000038709,
+      "B2_seconds": 0.8817892000006395,
+      "B0_seconds": 0.38638989999981277
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/021.png",
+      "read_seconds": 0.0841497999999774,
+      "A2_seconds": 0.06805989999975282,
+      "B2_seconds": 0.8238238000003548,
+      "B0_seconds": 0.15781520000018645
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/022.png",
+      "read_seconds": 0.11638189999939641,
+      "A2_seconds": 0.031974300000001676,
+      "B2_seconds": 0.6779560000004494,
+      "B0_seconds": 0.13442889999987528
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/023.png",
+      "read_seconds": 0.1188929999998436,
+      "A2_seconds": 0.06440310000016325,
+      "B2_seconds": 0.8314667000004192,
+      "B0_seconds": 0.3414252000002307
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/024.png",
+      "read_seconds": 0.2490495000001829,
+      "A2_seconds": 0.04367400000046473,
+      "B2_seconds": 1.492403999999624,
+      "B0_seconds": 0.2724183999998786
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/025.png",
+      "read_seconds": 0.1391230999997788,
+      "A2_seconds": 0.04399149999971996,
+      "B2_seconds": 0.5652232000002186,
+      "B0_seconds": 0.14168289999997796
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/026.png",
+      "read_seconds": 0.09810190000007424,
+      "A2_seconds": 0.037004800000431715,
+      "B2_seconds": 0.7632148000002417,
+      "B0_seconds": 0.1980532999996285
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/027.png",
+      "read_seconds": 0.10368280000056984,
+      "A2_seconds": 0.04427249999935157,
+      "B2_seconds": 0.615932900000189,
+      "B0_seconds": 0.12974579999990965
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/028.png",
+      "read_seconds": 0.10264819999974861,
+      "A2_seconds": 0.04407769999943412,
+      "B2_seconds": 0.95071629999984,
+      "B0_seconds": 0.23766539999996894
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/029.png",
+      "read_seconds": 0.10594589999982418,
+      "A2_seconds": 0.037746400000287395,
+      "B2_seconds": 1.278813099999752,
+      "B0_seconds": 0.31034770000042045
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/030.png",
+      "read_seconds": 0.10160850000011123,
+      "A2_seconds": 0.04928890000064712,
+      "B2_seconds": 0.6397387999995772,
+      "B0_seconds": 0.23535330000049726
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/031.png",
+      "read_seconds": 0.11549400000058085,
+      "A2_seconds": 0.049097299999630195,
+      "B2_seconds": 0.5702945000002728,
+      "B0_seconds": 0.11289750000014465
+    }
+  ]
+}

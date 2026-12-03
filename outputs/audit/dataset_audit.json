@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "image_count": 732,
+  "mask_count": 193,
+  "dimensions": {
+    "1700x850:RGB": 732
+  },
+  "counts": {
+    "train/good": 360,
+    "validation/good": 60,
+    "test/good": 119,
+    "test/logical_anomalies": 108,
+    "test/structural_anomalies": 85
+  },
+  "duplicate_groups": [],
+  "cross_split_duplicates": [],
+  "multi_mask_images": [],
+  "errors": [],
+  "missing_source_files": [],
+  "paper_counts": {
+    "train_good": 354,
+    "validation_good": 59,
+    "test_good": 119,
+    "test_logical": 108,
+    "test_structural": 85
+  },
+  "source_manifest_sha256": "81ae5421b1912066ae5cda6aecf2c31d5f63489d0c18aa58a0a2463c90388865"
+}

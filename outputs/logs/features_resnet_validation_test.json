@@ -1,0 +1,1875 @@
+{
+  "kind": "resnet",
+  "input_size": [
+    448,
+    224
+  ],
+  "patch_grid": [
+    32,
+    16
+  ],
+  "frozen": true,
+  "seconds": 49.664280199999666,
+  "rows": [
+    {
+      "path": "data/raw/splicing_connectors/validation/good/000.png",
+      "feature": "outputs/features/resnet/validation/good/000.npy",
+      "seconds": 0.12262120000013965
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/001.png",
+      "feature": "outputs/features/resnet/validation/good/001.npy",
+      "seconds": 0.1126137999999628
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/002.png",
+      "feature": "outputs/features/resnet/validation/good/002.npy",
+      "seconds": 0.10680159999992611
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/003.png",
+      "feature": "outputs/features/resnet/validation/good/003.npy",
+      "seconds": 0.44468719999986206
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/004.png",
+      "feature": "outputs/features/resnet/validation/good/004.npy",
+      "seconds": 0.3642062999997506
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/005.png",
+      "feature": "outputs/features/resnet/validation/good/005.npy",
+      "seconds": 0.5816365999999107
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/006.png",
+      "feature": "outputs/features/resnet/validation/good/006.npy",
+      "seconds": 0.10058339999977761
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/007.png",
+      "feature": "outputs/features/resnet/validation/good/007.npy",
+      "seconds": 0.8292375999999422
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/008.png",
+      "feature": "outputs/features/resnet/validation/good/008.npy",
+      "seconds": 0.44584820000000036
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/009.png",
+      "feature": "outputs/features/resnet/validation/good/009.npy",
+      "seconds": 0.15331740000056016
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/010.png",
+      "feature": "outputs/features/resnet/validation/good/010.npy",
+      "seconds": 0.23255520000020624
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/011.png",
+      "feature": "outputs/features/resnet/validation/good/011.npy",
+      "seconds": 0.288343199999872
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/012.png",
+      "feature": "outputs/features/resnet/validation/good/012.npy",
+      "seconds": 0.3032383999998274
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/013.png",
+      "feature": "outputs/features/resnet/validation/good/013.npy",
+      "seconds": 0.4139908999995896
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/014.png",
+      "feature": "outputs/features/resnet/validation/good/014.npy",
+      "seconds": 0.1005206999998336
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/015.png",
+      "feature": "outputs/features/resnet/validation/good/015.npy",
+      "seconds": 0.11508189999949536
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/016.png",
+      "feature": "outputs/features/resnet/validation/good/016.npy",
+      "seconds": 0.10422960000050807
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/017.png",
+      "feature": "outputs/features/resnet/validation/good/017.npy",
+      "seconds": 0.10685240000020713
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/018.png",
+      "feature": "outputs/features/resnet/validation/good/018.npy",
+      "seconds": 0.10285029999977269
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/019.png",
+      "feature": "outputs/features/resnet/validation/good/019.npy",
+      "seconds": 0.11100979999991978
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/020.png",
+      "feature": "outputs/features/resnet/validation/good/020.npy",
+      "seconds": 0.10967800000071293
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/021.png",
+      "feature": "outputs/features/resnet/validation/good/021.npy",
+      "seconds": 0.11047340000004624
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/022.png",
+      "feature": "outputs/features/resnet/validation/good/022.npy",
+      "seconds": 0.38057190000017727
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/023.png",
+      "feature": "outputs/features/resnet/validation/good/023.npy",
+      "seconds": 0.40753289999975095
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/024.png",
+      "feature": "outputs/features/resnet/validation/good/024.npy",
+      "seconds": 0.5212750000000597
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/025.png",
+      "feature": "outputs/features/resnet/validation/good/025.npy",
+      "seconds": 0.1811717000000499
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/026.png",
+      "feature": "outputs/features/resnet/validation/good/026.npy",
+      "seconds": 0.49869240000043646
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/027.png",
+      "feature": "outputs/features/resnet/validation/good/027.npy",
+      "seconds": 0.39043150000088644
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/028.png",
+      "feature": "outputs/features/resnet/validation/good/028.npy",
+      "seconds": 0.42875350000031176
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/029.png",
+      "feature": "outputs/features/resnet/validation/good/029.npy",
+      "seconds": 0.10467770000013843
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/030.png",
+      "feature": "outputs/features/resnet/validation/good/030.npy",
+      "seconds": 0.2906576999994286
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/031.png",
+      "feature": "outputs/features/resnet/validation/good/031.npy",
+      "seconds": 0.315824899999825
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/032.png",
+      "feature": "outputs/features/resnet/validation/good/032.npy",
+      "seconds": 0.42439890000059677
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/033.png",
+      "feature": "outputs/features/resnet/validation/good/033.npy",
+      "seconds": 0.35421540000061214
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/034.png",
+      "feature": "outputs/features/resnet/validation/good/034.npy",
+      "seconds": 0.09477379999952973
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/035.png",
+      "feature": "outputs/features/resnet/validation/good/035.npy",
+      "seconds": 0.11274440000033792
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/036.png",
+      "feature": "outputs/features/resnet/validation/good/036.npy",
+      "seconds": 0.11330629999974917
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/037.png",
+      "feature": "outputs/features/resnet/validation/good/037.npy",
+      "seconds": 0.2184014999993451
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/038.png",
+      "feature": "outputs/features/resnet/validation/good/038.npy",
+      "seconds": 0.6111226000002716
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/039.png",
+      "feature": "outputs/features/resnet/validation/good/039.npy",
+      "seconds": 0.3304021999992983
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/040.png",
+      "feature": "outputs/features/resnet/validation/good/040.npy",
+      "seconds": 0.13467949999994744
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/041.png",
+      "feature": "outputs/features/resnet/validation/good/041.npy",
+      "seconds": 0.11722710000049119
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/042.png",
+      "feature": "outputs/features/resnet/validation/good/042.npy",
+      "seconds": 0.5782681000000593
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/043.png",
+      "feature": "outputs/features/resnet/validation/good/043.npy",
+      "seconds": 0.35397569999986445
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/044.png",
+      "feature": "outputs/features/resnet/validation/good/044.npy",
+      "seconds": 0.4858862000000954
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/045.png",
+      "feature": "outputs/features/resnet/validation/good/045.npy",
+      "seconds": 0.0916756999995414
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/046.png",
+      "feature": "outputs/features/resnet/validation/good/046.npy",
+      "seconds": 0.49587479999991046
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/047.png",
+      "feature": "outputs/features/resnet/validation/good/047.npy",
+      "seconds": 0.31277399999999034
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/048.png",
+      "feature": "outputs/features/resnet/validation/good/048.npy",
+      "seconds": 0.3552025999997568
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/049.png",
+      "feature": "outputs/features/resnet/validation/good/049.npy",
+      "seconds": 0.09019470000021101
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/050.png",
+      "feature": "outputs/features/resnet/validation/good/050.npy",
+      "seconds": 0.09504180000021734
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/051.png",
+      "feature": "outputs/features/resnet/validation/good/051.npy",
+      "seconds": 0.097933699999885
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/052.png",
+      "feature": "outputs/features/resnet/validation/good/052.npy",
+      "seconds": 0.09418279999954393
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/053.png",
+      "feature": "outputs/features/resnet/validation/good/053.npy",
+      "seconds": 0.09512739999991027
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/054.png",
+      "feature": "outputs/features/resnet/validation/good/054.npy",
+      "seconds": 0.12090879999959725
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/055.png",
+      "feature": "outputs/features/resnet/validation/good/055.npy",
+      "seconds": 0.11018420000073093
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/056.png",
+      "feature": "outputs/features/resnet/validation/good/056.npy",
+      "seconds": 0.11398359999930108
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/057.png",
+      "feature": "outputs/features/resnet/validation/good/057.npy",
+      "seconds": 0.11709160000009433
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/058.png",
+      "feature": "outputs/features/resnet/validation/good/058.npy",
+      "seconds": 0.10309679999954824
+    },
+    {
+      "path": "data/raw/splicing_connectors/validation/good/059.png",
+      "feature": "outputs/features/resnet/validation/good/059.npy",
+      "seconds": 0.09927630000038334
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/000.png",
+      "feature": "outputs/features/resnet/test/good/000.npy",
+      "seconds": 0.12084549999963201
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/001.png",
+      "feature": "outputs/features/resnet/test/good/001.npy",
+      "seconds": 0.10723199999938515
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/002.png",
+      "feature": "outputs/features/resnet/test/good/002.npy",
+      "seconds": 0.09937549999995099
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/003.png",
+      "feature": "outputs/features/resnet/test/good/003.npy",
+      "seconds": 0.09878690000005008
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/004.png",
+      "feature": "outputs/features/resnet/test/good/004.npy",
+      "seconds": 0.09015420000014274
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/005.png",
+      "feature": "outputs/features/resnet/test/good/005.npy",
+      "seconds": 0.09359179999955813
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/006.png",
+      "feature": "outputs/features/resnet/test/good/006.npy",
+      "seconds": 0.10272619999977906
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/007.png",
+      "feature": "outputs/features/resnet/test/good/007.npy",
+      "seconds": 0.09601919999931852
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/008.png",
+      "feature": "outputs/features/resnet/test/good/008.npy",
+      "seconds": 0.08761330000015732
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/009.png",
+      "feature": "outputs/features/resnet/test/good/009.npy",
+      "seconds": 0.10279919999993581
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/010.png",
+      "feature": "outputs/features/resnet/test/good/010.npy",
+      "seconds": 0.10983899999973801
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/011.png",
+      "feature": "outputs/features/resnet/test/good/011.npy",
+      "seconds": 0.11496819999956642
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/012.png",
+      "feature": "outputs/features/resnet/test/good/012.npy",
+      "seconds": 0.12602779999997438
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/013.png",
+      "feature": "outputs/features/resnet/test/good/013.npy",
+      "seconds": 0.13287469999977475
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/014.png",
+      "feature": "outputs/features/resnet/test/good/014.npy",
+      "seconds": 0.13506369999959134
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/015.png",
+      "feature": "outputs/features/resnet/test/good/015.npy",
+      "seconds": 0.142733099999532
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/016.png",
+      "feature": "outputs/features/resnet/test/good/016.npy",
+      "seconds": 0.12993399999959365
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/017.png",
+      "feature": "outputs/features/resnet/test/good/017.npy",
+      "seconds": 0.12853670000004058
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/018.png",
+      "feature": "outputs/features/resnet/test/good/018.npy",
+      "seconds": 0.13686710000001767
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/019.png",
+      "feature": "outputs/features/resnet/test/good/019.npy",
+      "seconds": 0.12794149999990623
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/020.png",
+      "feature": "outputs/features/resnet/test/good/020.npy",
+      "seconds": 0.1225494999998773
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/021.png",
+      "feature": "outputs/features/resnet/test/good/021.npy",
+      "seconds": 0.1027263000005405
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/022.png",
+      "feature": "outputs/features/resnet/test/good/022.npy",
+      "seconds": 0.14058270000077755
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/023.png",
+      "feature": "outputs/features/resnet/test/good/023.npy",
+      "seconds": 0.1152260999997452
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/024.png",
+      "feature": "outputs/features/resnet/test/good/024.npy",
+      "seconds": 0.12701319999996485
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/025.png",
+      "feature": "outputs/features/resnet/test/good/025.npy",
+      "seconds": 0.13250049999987823
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/026.png",
+      "feature": "outputs/features/resnet/test/good/026.npy",
+      "seconds": 0.12811369999963063
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/027.png",
+      "feature": "outputs/features/resnet/test/good/027.npy",
+      "seconds": 0.13271379999969213
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/028.png",
+      "feature": "outputs/features/resnet/test/good/028.npy",
+      "seconds": 0.13339259999975184
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/029.png",
+      "feature": "outputs/features/resnet/test/good/029.npy",
+      "seconds": 0.13539270000001125
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/030.png",
+      "feature": "outputs/features/resnet/test/good/030.npy",
+      "seconds": 0.11597000000074331
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/031.png",
+      "feature": "outputs/features/resnet/test/good/031.npy",
+      "seconds": 0.13262749999921652
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/032.png",
+      "feature": "outputs/features/resnet/test/good/032.npy",
+      "seconds": 0.1213475999993534
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/033.png",
+      "feature": "outputs/features/resnet/test/good/033.npy",
+      "seconds": 0.12484609999955865
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/034.png",
+      "feature": "outputs/features/resnet/test/good/034.npy",
+      "seconds": 0.11798069999986183
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/035.png",
+      "feature": "outputs/features/resnet/test/good/035.npy",
+      "seconds": 0.1159272000004421
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/036.png",
+      "feature": "outputs/features/resnet/test/good/036.npy",
+      "seconds": 0.10641579999992246
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/037.png",
+      "feature": "outputs/features/resnet/test/good/037.npy",
+      "seconds": 0.10437199999978475
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/038.png",
+      "feature": "outputs/features/resnet/test/good/038.npy",
+      "seconds": 0.10215880000032485
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/039.png",
+      "feature": "outputs/features/resnet/test/good/039.npy",
+      "seconds": 0.10608249999950203
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/040.png",
+      "feature": "outputs/features/resnet/test/good/040.npy",
+      "seconds": 0.10498259999985748
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/041.png",
+      "feature": "outputs/features/resnet/test/good/041.npy",
+      "seconds": 0.11046059999989666
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/042.png",
+      "feature": "outputs/features/resnet/test/good/042.npy",
+      "seconds": 0.11049550000007002
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/043.png",
+      "feature": "outputs/features/resnet/test/good/043.npy",
+      "seconds": 0.1240920999998707
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/044.png",
+      "feature": "outputs/features/resnet/test/good/044.npy",
+      "seconds": 0.10793240000020887
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/045.png",
+      "feature": "outputs/features/resnet/test/good/045.npy",
+      "seconds": 0.10634860000027402
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/046.png",
+      "feature": "outputs/features/resnet/test/good/046.npy",
+      "seconds": 0.1074668000001111
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/047.png",
+      "feature": "outputs/features/resnet/test/good/047.npy",
+      "seconds": 0.11934449999989738
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/048.png",
+      "feature": "outputs/features/resnet/test/good/048.npy",
+      "seconds": 0.11618730000009236
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/049.png",
+      "feature": "outputs/features/resnet/test/good/049.npy",
+      "seconds": 0.11046009999972739
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/050.png",
+      "feature": "outputs/features/resnet/test/good/050.npy",
+      "seconds": 0.11747610000020359
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/051.png",
+      "feature": "outputs/features/resnet/test/good/051.npy",
+      "seconds": 0.0908010999992257
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/052.png",
+      "feature": "outputs/features/resnet/test/good/052.npy",
+      "seconds": 0.10393170000043028
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/053.png",
+      "feature": "outputs/features/resnet/test/good/053.npy",
+      "seconds": 0.1009356000004118
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/054.png",
+      "feature": "outputs/features/resnet/test/good/054.npy",
+      "seconds": 0.1014722999998412
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/055.png",
+      "feature": "outputs/features/resnet/test/good/055.npy",
+      "seconds": 0.11318889999984094
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/056.png",
+      "feature": "outputs/features/resnet/test/good/056.npy",
+      "seconds": 0.11164480000024923
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/057.png",
+      "feature": "outputs/features/resnet/test/good/057.npy",
+      "seconds": 0.1042779999997947
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/058.png",
+      "feature": "outputs/features/resnet/test/good/058.npy",
+      "seconds": 0.1155745999994906
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/059.png",
+      "feature": "outputs/features/resnet/test/good/059.npy",
+      "seconds": 0.10650259999965783
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/060.png",
+      "feature": "outputs/features/resnet/test/good/060.npy",
+      "seconds": 0.11503420000008191
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/061.png",
+      "feature": "outputs/features/resnet/test/good/061.npy",
+      "seconds": 0.10948399999961111
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/062.png",
+      "feature": "outputs/features/resnet/test/good/062.npy",
+      "seconds": 0.11989030000040657
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/063.png",
+      "feature": "outputs/features/resnet/test/good/063.npy",
+      "seconds": 0.1179095999996207
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/064.png",
+      "feature": "outputs/features/resnet/test/good/064.npy",
+      "seconds": 0.1152483999994729
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/065.png",
+      "feature": "outputs/features/resnet/test/good/065.npy",
+      "seconds": 0.11648309999964113
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/066.png",
+      "feature": "outputs/features/resnet/test/good/066.npy",
+      "seconds": 0.12114380000002711
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/067.png",
+      "feature": "outputs/features/resnet/test/good/067.npy",
+      "seconds": 0.09327680000023975
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/068.png",
+      "feature": "outputs/features/resnet/test/good/068.npy",
+      "seconds": 0.10615490000054706
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/069.png",
+      "feature": "outputs/features/resnet/test/good/069.npy",
+      "seconds": 0.10843620000014198
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/070.png",
+      "feature": "outputs/features/resnet/test/good/070.npy",
+      "seconds": 0.0938611999999921
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/071.png",
+      "feature": "outputs/features/resnet/test/good/071.npy",
+      "seconds": 0.0957828000000518
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/072.png",
+      "feature": "outputs/features/resnet/test/good/072.npy",
+      "seconds": 0.10785670000041137
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/073.png",
+      "feature": "outputs/features/resnet/test/good/073.npy",
+      "seconds": 0.10073219999958383
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/074.png",
+      "feature": "outputs/features/resnet/test/good/074.npy",
+      "seconds": 0.10760609999942972
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/075.png",
+      "feature": "outputs/features/resnet/test/good/075.npy",
+      "seconds": 0.10675069999979314
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/076.png",
+      "feature": "outputs/features/resnet/test/good/076.npy",
+      "seconds": 0.11041449999993347
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/077.png",
+      "feature": "outputs/features/resnet/test/good/077.npy",
+      "seconds": 0.09659649999957765
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/078.png",
+      "feature": "outputs/features/resnet/test/good/078.npy",
+      "seconds": 0.1034003999993729
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/079.png",
+      "feature": "outputs/features/resnet/test/good/079.npy",
+      "seconds": 0.11555940000016562
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/080.png",
+      "feature": "outputs/features/resnet/test/good/080.npy",
+      "seconds": 0.1071179000000484
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/081.png",
+      "feature": "outputs/features/resnet/test/good/081.npy",
+      "seconds": 0.10506450000048062
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/082.png",
+      "feature": "outputs/features/resnet/test/good/082.npy",
+      "seconds": 0.10340819999964879
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/083.png",
+      "feature": "outputs/features/resnet/test/good/083.npy",
+      "seconds": 0.09723719999965397
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/084.png",
+      "feature": "outputs/features/resnet/test/good/084.npy",
+      "seconds": 0.10176460000002407
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/085.png",
+      "feature": "outputs/features/resnet/test/good/085.npy",
+      "seconds": 0.12683259999994334
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/086.png",
+      "feature": "outputs/features/resnet/test/good/086.npy",
+      "seconds": 0.12315400000079535
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/087.png",
+      "feature": "outputs/features/resnet/test/good/087.npy",
+      "seconds": 0.12142880000010337
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/088.png",
+      "feature": "outputs/features/resnet/test/good/088.npy",
+      "seconds": 0.11267200000020239
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/089.png",
+      "feature": "outputs/features/resnet/test/good/089.npy",
+      "seconds": 0.1046368999996048
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/090.png",
+      "feature": "outputs/features/resnet/test/good/090.npy",
+      "seconds": 0.1039466000001994
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/091.png",
+      "feature": "outputs/features/resnet/test/good/091.npy",
+      "seconds": 0.1142995999998675
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/092.png",
+      "feature": "outputs/features/resnet/test/good/092.npy",
+      "seconds": 0.11173230000076728
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/093.png",
+      "feature": "outputs/features/resnet/test/good/093.npy",
+      "seconds": 0.09433439999975235
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/094.png",
+      "feature": "outputs/features/resnet/test/good/094.npy",
+      "seconds": 0.09656799999993382
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/095.png",
+      "feature": "outputs/features/resnet/test/good/095.npy",
+      "seconds": 0.10948700000062672
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/096.png",
+      "feature": "outputs/features/resnet/test/good/096.npy",
+      "seconds": 0.10297220000029483
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/097.png",
+      "feature": "outputs/features/resnet/test/good/097.npy",
+      "seconds": 0.1063893000000462
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/098.png",
+      "feature": "outputs/features/resnet/test/good/098.npy",
+      "seconds": 0.14078560000052676
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/099.png",
+      "feature": "outputs/features/resnet/test/good/099.npy",
+      "seconds": 0.13582949999999983
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/100.png",
+      "feature": "outputs/features/resnet/test/good/100.npy",
+      "seconds": 0.0941168999997899
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/101.png",
+      "feature": "outputs/features/resnet/test/good/101.npy",
+      "seconds": 0.10066170000027341
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/102.png",
+      "feature": "outputs/features/resnet/test/good/102.npy",
+      "seconds": 0.10728580000068177
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/103.png",
+      "feature": "outputs/features/resnet/test/good/103.npy",
+      "seconds": 0.10026279999965482
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/104.png",
+      "feature": "outputs/features/resnet/test/good/104.npy",
+      "seconds": 0.1215332000001581
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/105.png",
+      "feature": "outputs/features/resnet/test/good/105.npy",
+      "seconds": 0.12671860000045854
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/106.png",
+      "feature": "outputs/features/resnet/test/good/106.npy",
+      "seconds": 0.11321909999969648
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/107.png",
+      "feature": "outputs/features/resnet/test/good/107.npy",
+      "seconds": 0.1153838000000178
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/108.png",
+      "feature": "outputs/features/resnet/test/good/108.npy",
+      "seconds": 0.12476369999967574
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/109.png",
+      "feature": "outputs/features/resnet/test/good/109.npy",
+      "seconds": 0.12146670000038284
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/110.png",
+      "feature": "outputs/features/resnet/test/good/110.npy",
+      "seconds": 0.12246380000033241
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/111.png",
+      "feature": "outputs/features/resnet/test/good/111.npy",
+      "seconds": 0.10822379999990517
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/112.png",
+      "feature": "outputs/features/resnet/test/good/112.npy",
+      "seconds": 0.1412332999998398
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/113.png",
+      "feature": "outputs/features/resnet/test/good/113.npy",
+      "seconds": 0.1220939000004364
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/114.png",
+      "feature": "outputs/features/resnet/test/good/114.npy",
+      "seconds": 0.12547790000007808
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/115.png",
+      "feature": "outputs/features/resnet/test/good/115.npy",
+      "seconds": 0.14672689999952127
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/116.png",
+      "feature": "outputs/features/resnet/test/good/116.npy",
+      "seconds": 0.12798430000020744
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/117.png",
+      "feature": "outputs/features/resnet/test/good/117.npy",
+      "seconds": 0.11036909999984346
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/good/118.png",
+      "feature": "outputs/features/resnet/test/good/118.npy",
+      "seconds": 0.1255596000000878
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/000.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/000.npy",
+      "seconds": 0.12155789999997069
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/001.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/001.npy",
+      "seconds": 0.12236920000032114
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/002.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/002.npy",
+      "seconds": 0.12070419999963633
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/003.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/003.npy",
+      "seconds": 0.12959109999974316
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/004.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/004.npy",
+      "seconds": 0.1191555999994307
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/005.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/005.npy",
+      "seconds": 0.10908029999973223
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/006.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/006.npy",
+      "seconds": 0.11293500000010681
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/007.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/007.npy",
+      "seconds": 0.09995590000016819
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/008.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/008.npy",
+      "seconds": 0.10345440000037343
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/009.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/009.npy",
+      "seconds": 0.09685439999975642
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/010.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/010.npy",
+      "seconds": 0.10595670000020618
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/011.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/011.npy",
+      "seconds": 0.09891289999995934
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/012.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/012.npy",
+      "seconds": 0.10949219999929483
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/013.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/013.npy",
+      "seconds": 0.09664969999994355
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/014.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/014.npy",
+      "seconds": 0.10182669999994687
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/015.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/015.npy",
+      "seconds": 0.126464500000111
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/016.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/016.npy",
+      "seconds": 0.11581750000004831
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/017.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/017.npy",
+      "seconds": 0.09822299999996176
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/018.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/018.npy",
+      "seconds": 0.10359539999990375
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/019.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/019.npy",
+      "seconds": 0.09714819999953761
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/020.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/020.npy",
+      "seconds": 0.10472110000046086
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/021.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/021.npy",
+      "seconds": 0.103786300000138
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/022.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/022.npy",
+      "seconds": 0.10577990000001591
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/023.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/023.npy",
+      "seconds": 0.11688729999968928
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/024.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/024.npy",
+      "seconds": 0.10020590000021912
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/025.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/025.npy",
+      "seconds": 0.09155050000026677
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/026.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/026.npy",
+      "seconds": 0.11135519999970711
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/027.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/027.npy",
+      "seconds": 0.1133148999997502
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/028.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/028.npy",
+      "seconds": 0.09813710000071296
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/029.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/029.npy",
+      "seconds": 0.10854589999962627
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/030.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/030.npy",
+      "seconds": 0.09068960000058723
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/031.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/031.npy",
+      "seconds": 0.10109229999943636
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/032.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/032.npy",
+      "seconds": 0.09438539999973727
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/033.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/033.npy",
+      "seconds": 0.11416899999949237
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/034.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/034.npy",
+      "seconds": 0.12020089999987249
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/035.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/035.npy",
+      "seconds": 0.10037240000019665
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/036.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/036.npy",
+      "seconds": 0.12591799999972864
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/037.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/037.npy",
+      "seconds": 0.11323760000050243
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/038.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/038.npy",
+      "seconds": 0.11218389999976353
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/039.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/039.npy",
+      "seconds": 0.10027189999982511
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/040.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/040.npy",
+      "seconds": 0.0944896000000881
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/041.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/041.npy",
+      "seconds": 0.09573660000023665
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/042.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/042.npy",
+      "seconds": 0.10010630000033416
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/043.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/043.npy",
+      "seconds": 0.10411670000030426
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/044.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/044.npy",
+      "seconds": 0.09906639999917388
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/045.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/045.npy",
+      "seconds": 0.1040435000004436
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/046.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/046.npy",
+      "seconds": 0.10155380000014702
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/047.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/047.npy",
+      "seconds": 0.09878699999990204
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/048.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/048.npy",
+      "seconds": 0.10287569999945845
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/049.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/049.npy",
+      "seconds": 0.09705250000024535
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/050.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/050.npy",
+      "seconds": 0.10122099999989587
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/051.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/051.npy",
+      "seconds": 0.10883899999953428
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/052.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/052.npy",
+      "seconds": 0.1036417999994228
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/053.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/053.npy",
+      "seconds": 0.09599400000024616
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/054.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/054.npy",
+      "seconds": 0.09177869999984978
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/055.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/055.npy",
+      "seconds": 0.08756799999991927
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/056.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/056.npy",
+      "seconds": 0.11452540000027511
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/057.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/057.npy",
+      "seconds": 0.10416869999971823
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/058.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/058.npy",
+      "seconds": 0.10348460000022897
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/059.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/059.npy",
+      "seconds": 0.09835360000033688
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/060.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/060.npy",
+      "seconds": 0.10506770000029064
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/061.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/061.npy",
+      "seconds": 0.09172099999977945
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/062.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/062.npy",
+      "seconds": 0.10700980000001437
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/063.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/063.npy",
+      "seconds": 0.10291720000077476
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/064.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/064.npy",
+      "seconds": 0.099909800000205
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/065.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/065.npy",
+      "seconds": 0.10230969999975059
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/066.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/066.npy",
+      "seconds": 0.10142940000059752
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/067.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/067.npy",
+      "seconds": 0.09255690000009054
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/068.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/068.npy",
+      "seconds": 0.10478800000055344
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/069.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/069.npy",
+      "seconds": 0.1033276999996815
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/070.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/070.npy",
+      "seconds": 0.09711859999970329
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/071.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/071.npy",
+      "seconds": 0.09915960000034829
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/072.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/072.npy",
+      "seconds": 0.10046950000014476
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/073.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/073.npy",
+      "seconds": 0.11365959999966435
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/074.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/074.npy",
+      "seconds": 0.11723230000006879
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/075.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/075.npy",
+      "seconds": 0.09949330000017653
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/076.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/076.npy",
+      "seconds": 0.11426830000073096
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/077.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/077.npy",
+      "seconds": 0.1155945000000429
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/078.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/078.npy",
+      "seconds": 0.10967010000058508
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/079.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/079.npy",
+      "seconds": 0.09290409999994154
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/080.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/080.npy",
+      "seconds": 0.10428830000000744
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/081.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/081.npy",
+      "seconds": 0.11971189999985654
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/082.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/082.npy",
+      "seconds": 0.1160676000008607
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/083.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/083.npy",
+      "seconds": 0.10936000000037893
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/084.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/084.npy",
+      "seconds": 0.11942809999982273
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/085.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/085.npy",
+      "seconds": 0.11851440000009461
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/086.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/086.npy",
+      "seconds": 0.10215960000004998
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/087.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/087.npy",
+      "seconds": 0.09776460000011866
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/088.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/088.npy",
+      "seconds": 0.10207030000037776
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/089.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/089.npy",
+      "seconds": 0.12864560000070924
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/090.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/090.npy",
+      "seconds": 0.14091240000016114
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/091.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/091.npy",
+      "seconds": 0.10770400000001246
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/092.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/092.npy",
+      "seconds": 0.09941800000069634
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/093.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/093.npy",
+      "seconds": 0.0976965999998356
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/094.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/094.npy",
+      "seconds": 0.09707830000024842
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/095.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/095.npy",
+      "seconds": 0.10131470000033005
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/096.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/096.npy",
+      "seconds": 0.12459380000018427
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/097.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/097.npy",
+      "seconds": 0.09777539999959117
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/098.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/098.npy",
+      "seconds": 0.1060602999996263
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/099.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/099.npy",
+      "seconds": 0.10616380000010395
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/100.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/100.npy",
+      "seconds": 0.10491690000071685
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/101.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/101.npy",
+      "seconds": 0.1023005999995803
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/102.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/102.npy",
+      "seconds": 0.10929589999977907
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/103.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/103.npy",
+      "seconds": 0.10947849999956816
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/104.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/104.npy",
+      "seconds": 0.10494870000002265
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/105.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/105.npy",
+      "seconds": 0.10337100000015198
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/106.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/106.npy",
+      "seconds": 0.11115200000040204
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/logical_anomalies/107.png",
+      "feature": "outputs/features/resnet/test/logical_anomalies/107.npy",
+      "seconds": 0.11312269999962155
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/000.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/000.npy",
+      "seconds": 0.10389480000048934
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/001.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/001.npy",
+      "seconds": 0.13126540000030218
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/002.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/002.npy",
+      "seconds": 0.10549449999962235
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/003.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/003.npy",
+      "seconds": 0.10655060000044614
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/004.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/004.npy",
+      "seconds": 0.13414210000064486
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/005.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/005.npy",
+      "seconds": 0.11973330000000715
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/006.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/006.npy",
+      "seconds": 0.09834580000006099
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/007.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/007.npy",
+      "seconds": 0.10458440000002156
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/008.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/008.npy",
+      "seconds": 0.10493200000018987
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/009.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/009.npy",
+      "seconds": 0.10300590000042575
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/010.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/010.npy",
+      "seconds": 0.10074079999958485
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/011.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/011.npy",
+      "seconds": 0.10809689999950933
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/012.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/012.npy",
+      "seconds": 0.10348939999948925
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/013.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/013.npy",
+      "seconds": 0.10288799999943876
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/014.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/014.npy",
+      "seconds": 0.10590969999975641
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/015.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/015.npy",
+      "seconds": 0.11551779999990686
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/016.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/016.npy",
+      "seconds": 0.10702590000073542
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/017.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/017.npy",
+      "seconds": 0.10922730000038428
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/018.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/018.npy",
+      "seconds": 0.10005919999912294
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/019.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/019.npy",
+      "seconds": 0.10475589999987278
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/020.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/020.npy",
+      "seconds": 0.10884049999913259
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/021.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/021.npy",
+      "seconds": 0.10307389999979932
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/022.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/022.npy",
+      "seconds": 0.10752260000026581
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/023.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/023.npy",
+      "seconds": 0.09825000000000728
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/024.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/024.npy",
+      "seconds": 0.09833569999955216
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/025.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/025.npy",
+      "seconds": 0.09829660000013973
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/026.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/026.npy",
+      "seconds": 0.10286659999928816
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/027.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/027.npy",
+      "seconds": 0.10178349999932834
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/028.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/028.npy",
+      "seconds": 0.09874060000038298
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/029.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/029.npy",
+      "seconds": 0.09861689999979717
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/030.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/030.npy",
+      "seconds": 0.10248549999960233
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/031.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/031.npy",
+      "seconds": 0.105015000000094
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/032.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/032.npy",
+      "seconds": 0.10855019999962678
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/033.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/033.npy",
+      "seconds": 0.11110240000016347
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/034.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/034.npy",
+      "seconds": 0.10059929999988526
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/035.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/035.npy",
+      "seconds": 0.10036540000055538
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/036.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/036.npy",
+      "seconds": 0.09948430000076769
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/037.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/037.npy",
+      "seconds": 0.10164910000003147
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/038.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/038.npy",
+      "seconds": 0.09518969999953697
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/039.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/039.npy",
+      "seconds": 0.11074450000069191
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/040.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/040.npy",
+      "seconds": 0.10326330000043527
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/041.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/041.npy",
+      "seconds": 0.10837220000030356
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/042.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/042.npy",
+      "seconds": 0.10478969999985566
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/043.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/043.npy",
+      "seconds": 0.10448050000013609
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/044.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/044.npy",
+      "seconds": 0.10898239999914949
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/045.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/045.npy",
+      "seconds": 0.1158486999993329
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/046.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/046.npy",
+      "seconds": 0.10173109999959706
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/047.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/047.npy",
+      "seconds": 0.09947749999992084
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/048.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/048.npy",
+      "seconds": 0.09617379999963305
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/049.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/049.npy",
+      "seconds": 0.1015133999999307
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/050.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/050.npy",
+      "seconds": 0.10653460000048653
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/051.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/051.npy",
+      "seconds": 0.0998939999999493
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/052.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/052.npy",
+      "seconds": 0.10075049999977637
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/053.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/053.npy",
+      "seconds": 0.09786589999930584
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/054.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/054.npy",
+      "seconds": 0.11734290000003966
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/055.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/055.npy",
+      "seconds": 0.1391113999998197
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/056.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/056.npy",
+      "seconds": 0.14640309999958845
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/057.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/057.npy",
+      "seconds": 0.1034497000000556
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/058.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/058.npy",
+      "seconds": 0.09711349999997765
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/059.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/059.npy",
+      "seconds": 0.10062229999948613
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/060.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/060.npy",
+      "seconds": 0.10318170000027749
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/061.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/061.npy",
+      "seconds": 0.11400969999976951
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/062.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/062.npy",
+      "seconds": 0.11922820000017964
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/063.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/063.npy",
+      "seconds": 0.11766199999965465
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/064.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/064.npy",
+      "seconds": 0.12211960000058752
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/065.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/065.npy",
+      "seconds": 0.11450980000063282
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/066.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/066.npy",
+      "seconds": 0.11083569999937026
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/067.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/067.npy",
+      "seconds": 0.10991530000046623
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/068.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/068.npy",
+      "seconds": 0.12809510000079172
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/069.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/069.npy",
+      "seconds": 0.1148034000007101
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/070.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/070.npy",
+      "seconds": 0.11961220000011963
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/071.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/071.npy",
+      "seconds": 0.10646270000052027
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/072.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/072.npy",
+      "seconds": 0.11811799999941286
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/073.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/073.npy",
+      "seconds": 0.17349729999932606
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/074.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/074.npy",
+      "seconds": 0.12738119999994524
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/075.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/075.npy",
+      "seconds": 0.1587504999997691
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/076.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/076.npy",
+      "seconds": 0.12540199999966717
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/077.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/077.npy",
+      "seconds": 0.12701399999968999
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/078.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/078.npy",
+      "seconds": 0.12443369999982679
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/079.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/079.npy",
+      "seconds": 0.1225520999996661
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/080.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/080.npy",
+      "seconds": 0.10129839999990509
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/081.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/081.npy",
+      "seconds": 0.11023909999948955
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/082.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/082.npy",
+      "seconds": 0.11851170000045386
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/083.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/083.npy",
+      "seconds": 0.10823470000013913
+    },
+    {
+      "path": "data/raw/splicing_connectors/test/structural_anomalies/084.png",
+      "feature": "outputs/features/resnet/test/structural_anomalies/084.npy",
+      "seconds": 0.11136859999987792
+    }
+  ]
+}

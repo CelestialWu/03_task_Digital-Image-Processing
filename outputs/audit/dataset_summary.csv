@@ -1,0 +1,6 @@
+﻿split,label,count
+test,good,119
+test,logical_anomalies,108
+test,structural_anomalies,85
+train,good,360
+validation,good,60

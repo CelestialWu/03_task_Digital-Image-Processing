@@ -1,0 +1,102 @@
+{
+  "traditional": {
+    "A1": {
+      "reference_index": 223,
+      "observations": {
+        "left_levers": 5.0,
+        "right_levers": 5.0,
+        "left_orange_area": 0.04119110107421875,
+        "right_orange_area": 0.04306793212890625,
+        "red_wire_fraction": 0.9955604672431946,
+        "yellow_wire_fraction": 0.0,
+        "blue_wire_fraction": 0.004439511802047491,
+        "wire_area": 0.013885498046875,
+        "left_entry_relative_y": 0.3650793731212616,
+        "right_entry_relative_y": 0.328000009059906,
+        "wire_components": 1.0,
+        "wire_x_coverage": 1.0
+      },
+      "evidence": [
+        {
+          "feature": "left_orange_area",
+          "observed": 0.04119110107421875,
+          "reference": 0.04193878173828125,
+          "standardized_difference": 0.06981911487163601
+        },
+        {
+          "feature": "wire_area",
+          "observed": 0.013885498046875,
+          "reference": 0.013702392578125,
+          "standardized_difference": 0.06103515625
+        },
+        {
+          "feature": "right_orange_area",
+          "observed": 0.04306793212890625,
+          "reference": 0.04290771484375,
+          "standardized_difference": 0.0142481718937516
+        }
+      ]
+    },
+    "A2": {
+      "reference_index": 47,
+      "observations": {
+        "left_levers": 5.0,
+        "right_levers": 5.0,
+        "left_orange_area": 0.04119110107421875,
+        "right_orange_area": 0.04306793212890625,
+        "red_wire_fraction": 0.9955604672431946,
+        "yellow_wire_fraction": 0.0,
+        "blue_wire_fraction": 0.004439511802047491,
+        "wire_area": 0.013885498046875,
+        "left_entry_relative_y": 0.3650793731212616,
+        "right_entry_relative_y": 0.328000009059906,
+        "wire_components": 1.0,
+        "wire_x_coverage": 1.0
+      },
+      "evidence": [
+        {
+          "feature": "right_orange_area",
+          "observed": 0.04306793212890625,
+          "reference": 0.04529571533203125,
+          "standardized_difference": 0.19811743776073654
+        },
+        {
+          "feature": "wire_area",
+          "observed": 0.013885498046875,
+          "reference": 0.013580322265625,
+          "standardized_difference": 0.10172526041666667
+        },
+        {
+          "feature": "left_entry_relative_y",
+          "observed": 0.3650793731212616,
+          "reference": 0.3897637724876404,
+          "standardized_difference": 0.1005254498619805
+        }
+      ]
+    }
+  },
+  "deep": {
+    "reference_index": 46,
+    "cluster_area_fractions": [
+      0.08984375,
+      0.111328125,
+      0.203125,
+      0.185546875,
+      0.072265625,
+      0.134765625,
+      0.119140625,
+      0.083984375
+    ],
+    "reference_cluster_area_fractions": [
+      0.08203125,
+      0.109375,
+      0.201171875,
+      0.17578125,
+      0.08203125,
+      0.142578125,
+      0.125,
+      0.08203125
+    ],
+    "note": "Cluster occupancy and centroid relations are observed feature statistics; they are not physical instance counts."
+  }
+}

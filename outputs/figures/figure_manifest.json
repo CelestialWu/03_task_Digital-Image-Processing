@@ -1,0 +1,121 @@
+[
+  {
+    "figure": "main_comparison",
+    "purpose": "Grouped image-level comparison",
+    "data": "outputs/experiments/s42_k8_m512_t3/predictions.csv",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "roc_pr",
+    "purpose": "ROC and precision-recall by anomaly type",
+    "data": "outputs/experiments/s42_k8_m512_t3/predictions.csv",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "score_distributions",
+    "purpose": "Fixed validation thresholds and score distributions",
+    "data": "outputs/experiments/s42_k8_m512_t3/predictions.csv",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "deep_ablation",
+    "purpose": "Same-backbone ablation with random seed variation",
+    "data": "outputs/metrics/statistical_analysis.json",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "traditional_process",
+    "purpose": "Real normal and logical-anomaly intermediate images",
+    "data": "src/traditional.py",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "qualitative_comparison",
+    "purpose": "Fixed test cases, same normalization and matched images",
+    "data": "outputs/experiments/s42_k8_m512_t3/predictions.csv",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "deep_components",
+    "purpose": "Independent deep representation; clusters are not instance labels",
+    "data": "outputs/features/dino/train/good/001.npy",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "failure_cases",
+    "purpose": "Score-ranked false positives and false negatives",
+    "data": "outputs/experiments/s42_k8_m512_t3/predictions.csv",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "localization_comparison",
+    "purpose": "Localization evaluated separately from image detection",
+    "data": "outputs/experiments/s42_k8_m512_t3/localization_metrics.json",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "parameter_sensitivity",
+    "purpose": "Prespecified parameter grid; primary configuration unchanged",
+    "data": "outputs/extensions/sensitivity.json",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "robustness",
+    "purpose": "Controlled imaging stress; these are normal images",
+    "data": "outputs/extensions/robustness_predictions.csv",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "system_architecture",
+    "purpose": "Implemented two independent algorithm branches",
+    "data": "src/pipeline.py",
+    "script": "scripts/generate_figures.py",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "deep_architecture",
+    "data": "src/deep.py",
+    "script": "scripts/generate_extra_diagrams.py",
+    "purpose": "Implemented frozen-feature and structure branches",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "literature_map",
+    "data": "docs/literature_review.md",
+    "script": "scripts/generate_extra_diagrams.py",
+    "purpose": "Representation and relation comparison",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "confusion_matrices",
+    "data": "outputs/experiments/s42_k8_m512_t3/image_metrics.json",
+    "script": "scripts/generate_extra_diagrams.py",
+    "purpose": "Validation-threshold logical confusion counts",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "relation_visualization",
+    "data": "src/traditional.py",
+    "script": "scripts/generate_relation.py",
+    "purpose": "Observed endpoint relation and matrix",
+    "experiment": "s42_k8_m512_t3"
+  },
+  {
+    "figure": "demo_screenshot",
+    "data": "outputs/logs/demo_validation.json",
+    "script": "Browser live UI screenshot",
+    "purpose": "Observed actual live demo",
+    "experiment": "s42_k8_m512_t3"
+  }
+]

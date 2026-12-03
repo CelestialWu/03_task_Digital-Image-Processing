@@ -1,0 +1,94 @@
+[
+  {
+    "path": "data/raw/splicing_connectors/test/good/098.png",
+    "method": "A2",
+    "kind": "false_positive",
+    "score": 1.8908368018171864,
+    "threshold": 0.1223785040929948,
+    "official_defect_names": [],
+    "observed_features": [
+      2.0,
+      2.0,
+      0.01447296142578125,
+      0.01837921142578125,
+      0.015201586298644543,
+      0.9788499474525452,
+      0.005948446691036224,
+      0.01132965087890625,
+      -1.0,
+      0.7169811129570007,
+      1.0,
+      0.8663366436958313
+    ]
+  },
+  {
+    "path": "data/raw/splicing_connectors/test/structural_anomalies/014.png",
+    "method": "A2",
+    "kind": "false_negative",
+    "score": 0.0225254009771657,
+    "threshold": 0.1223785040929948,
+    "official_defect_names": [
+      "broken_connector"
+    ],
+    "observed_features": [
+      2.0,
+      2.0,
+      0.01770782470703125,
+      0.018035888671875,
+      0.0,
+      0.9936672449111938,
+      0.006332757417112589,
+      0.01320648193359375,
+      0.8113207817077637,
+      0.6470588445663452,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "path": "data/raw/splicing_connectors/test/good/045.png",
+    "method": "B2",
+    "kind": "false_positive",
+    "score": 2.307138682526585,
+    "threshold": 1.0235558985316964,
+    "official_defect_names": [],
+    "observed_features": [
+      5.0,
+      5.0,
+      0.04158782958984375,
+      0.0451202392578125,
+      0.9971878528594971,
+      0.0,
+      0.0028121485374867916,
+      0.0136871337890625,
+      0.13953489065170288,
+      0.0546875,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "path": "data/raw/splicing_connectors/test/logical_anomalies/106.png",
+    "method": "B2",
+    "kind": "false_negative",
+    "score": -1.0970576872127549,
+    "threshold": 1.0235558985316964,
+    "official_defect_names": [
+      "wrong_cable_location"
+    ],
+    "observed_features": [
+      3.0,
+      3.0,
+      0.0235137939453125,
+      0.024383544921875,
+      0.0011911852052435279,
+      0.0,
+      0.9988088011741638,
+      0.01277923583984375,
+      0.2800000011920929,
+      0.7142857313156128,
+      1.0,
+      1.0
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.ps1 text eol=lf
+*.png binary
+*.PNG binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+data/LICENSE_DATA.txt -whitespace
+docs/course_original_extract.txt -whitespace

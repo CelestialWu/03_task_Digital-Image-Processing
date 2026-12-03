@@ -1,0 +1,142 @@
+[
+  {
+    "perturbation": "brightness_0.8",
+    "method": "A2",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": 0.06130525044997168
+  },
+  {
+    "perturbation": "brightness_0.8",
+    "method": "B0",
+    "n": 20,
+    "normal_false_positive_rate": 0.1,
+    "median_score": 0.37975096702575684
+  },
+  {
+    "perturbation": "brightness_0.8",
+    "method": "B1",
+    "n": 20,
+    "normal_false_positive_rate": 0.1,
+    "median_score": -0.3496386565067309
+  },
+  {
+    "perturbation": "brightness_0.8",
+    "method": "B2",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": -0.26500128495654535
+  },
+  {
+    "perturbation": "brightness_1.2",
+    "method": "A2",
+    "n": 20,
+    "normal_false_positive_rate": 0.0,
+    "median_score": 0.04452282885034389
+  },
+  {
+    "perturbation": "brightness_1.2",
+    "method": "B0",
+    "n": 20,
+    "normal_false_positive_rate": 0.1,
+    "median_score": 0.3800792098045349
+  },
+  {
+    "perturbation": "brightness_1.2",
+    "method": "B1",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": 0.18105767097546674
+  },
+  {
+    "perturbation": "brightness_1.2",
+    "method": "B2",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": 0.09237280834148519
+  },
+  {
+    "perturbation": "clean",
+    "method": "A2",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": 0.05308806677223642
+  },
+  {
+    "perturbation": "clean",
+    "method": "B0",
+    "n": 20,
+    "normal_false_positive_rate": 0.1,
+    "median_score": 0.37465280294418335
+  },
+  {
+    "perturbation": "clean",
+    "method": "B1",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": -0.2597470720654165
+  },
+  {
+    "perturbation": "clean",
+    "method": "B2",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": -0.1920468387507665
+  },
+  {
+    "perturbation": "shift_-8",
+    "method": "A2",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": 0.04872223385475816
+  },
+  {
+    "perturbation": "shift_-8",
+    "method": "B0",
+    "n": 20,
+    "normal_false_positive_rate": 0.15,
+    "median_score": 0.37724557518959045
+  },
+  {
+    "perturbation": "shift_-8",
+    "method": "B1",
+    "n": 20,
+    "normal_false_positive_rate": 0.4,
+    "median_score": 0.6297077859041023
+  },
+  {
+    "perturbation": "shift_-8",
+    "method": "B2",
+    "n": 20,
+    "normal_false_positive_rate": 0.4,
+    "median_score": 0.5728927804996928
+  },
+  {
+    "perturbation": "shift_8",
+    "method": "A2",
+    "n": 20,
+    "normal_false_positive_rate": 0.05,
+    "median_score": 0.055626751610595764
+  },
+  {
+    "perturbation": "shift_8",
+    "method": "B0",
+    "n": 20,
+    "normal_false_positive_rate": 0.15,
+    "median_score": 0.378327339887619
+  },
+  {
+    "perturbation": "shift_8",
+    "method": "B1",
+    "n": 20,
+    "normal_false_positive_rate": 0.3,
+    "median_score": 0.37066459680865915
+  },
+  {
+    "perturbation": "shift_8",
+    "method": "B2",
+    "n": 20,
+    "normal_false_positive_rate": 0.25,
+    "median_score": 0.3881732351017556
+  }
+]

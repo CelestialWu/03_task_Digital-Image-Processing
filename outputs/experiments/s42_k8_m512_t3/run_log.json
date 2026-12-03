@@ -1,0 +1,9 @@
+{
+  "seed": 42,
+  "tag": "s42_k8_m512_t3",
+  "test_images": 312,
+  "seconds": 89.16418160000012,
+  "includes_feature_extraction": false,
+  "metric_status": "image metrics complete; localization evaluated separately",
+  "config_sha256": "94d70632b40257d175ff2b383d14b8f21105b8297aaaa3b876de2a2435ba5972"
+}
