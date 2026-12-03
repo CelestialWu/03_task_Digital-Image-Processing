@@ -61,5 +61,12 @@
       "sha256": "32cc069df19dd284481550009fee65fc80825da0ba25fd1bc98e998281e58529",
       "bytes": 17502129
     }
-  ]
+  ],
+  "visual_review": {
+    "report_pages": 21,
+    "limitations_pages": 2,
+    "slides": 19,
+    "renderer": "Native Windows Office document API",
+    "status": "Rendered and inspected; no clipping, overlap or missing glyphs observed"
+  }
 }
