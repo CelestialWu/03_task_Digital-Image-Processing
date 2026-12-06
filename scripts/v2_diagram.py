@@ -67,7 +67,7 @@ def architecture():
     for i, (x, y, t) in enumerate(v1):
         box(ax, x, y, 0.44, 0.12, t, '#e8f0fe')
         if i:
-            arrow(ax, x + 0.22, y + 0.145, x + 0.22, v1[i - 1][1] - 0.005)
+            arrow(ax, x + 0.22, v1[i - 1][1], x + 0.22, y + 0.125)
 
     v2 = [
         (0.53, 0.78, '原图'),
@@ -80,7 +80,7 @@ def architecture():
     for i, (x, y, t) in enumerate(v2):
         box(ax, x, y, 0.44, 0.11, t, '#e6f4ea')
         if i:
-            arrow(ax, x + 0.22, y + 0.125, x + 0.22, v2[i - 1][1] - 0.005)
+            arrow(ax, x + 0.22, v2[i - 1][1], x + 0.22, y + 0.115)
     fig.tight_layout()
     fig.savefig(OUT / 'fig_architecture.png', bbox_inches='tight')
     plt.close(fig)
