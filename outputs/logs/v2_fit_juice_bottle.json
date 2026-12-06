@@ -1,0 +1,16 @@
+{
+  "category": "juice_bottle",
+  "seed": 42,
+  "k": 8,
+  "proto": 24,
+  "bank": 512,
+  "superpixels": 160,
+  "train_images": 335,
+  "seconds": 129.16662429999997,
+  "checkpoints": {
+    "deep.joblib": "15e049217ce78291ddc7460d3e59172739ebf0eb4271786604af4288f9c43230",
+    "traditional.joblib": "f6c9dc77b4f2e0411b866112eee4efde22d4bc75dad5609297375d1c70de2149",
+    "v1_deep.joblib": "0a38e4b43b78e19b68a0b130420b30a17078a9691d80d1e1323ebda4ceb443b9",
+    "v1_resnet.joblib": "93f7a6cd39304f8faf3ec95f74484f77c1b1ecda71c281cb083fe5fa716f4b6b"
+  }
+}

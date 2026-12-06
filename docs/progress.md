@@ -1,4 +1,24 @@
 # 进度
+日期：2026-12-07（Asia/Shanghai）
+当前：V2 开发中。V1 结果保持不变，V2 在独立分支 `v2` 和 `outputs/v2/` 下进行。
+
+## V2 已完成
+- 接手审计：V1 三个代表性样本重算分数与 `predictions.csv` 一致（最大差 <1e-16）；V1 主指标 B2/A2 可从现有文件复核。
+- 建立 V2 分支与独立目录；新增 `src/v2_*.py`、`scripts/v2_*.py`、`demo/app_v2.py`。
+- 下载并审计 4 个 MVTec LOCO 类别：splicing_connectors、screw_bag、breakfast_box、juice_bottle；逐完整镜像哈希由 `scripts/v2_download.py` 核验。
+- 文献调研：核验 CSAD(BMVC2024)、SALAD(ICCV2025)、ComAD(2023)、LogiCo(ECCV2026)、GCAD/IJCV2022 等；写入 `docs/v2_literature_review.md`。
+- 模块一：前景提取 + 产品规范化；模块二：DINOv2 组成图 + 超像素凝聚合并 + 元件属性/关系 + kNN 正常库；模块三：传统与深度融合。
+- 真实调试修正 5 处（前景开运算删导线、背景超像素稀释、patch 坐标错误、原型平滑多峰、缺少分区直方图），记录在 `docs/v2_method_design.md`。
+- 4 类别 V2 模型拟合完成，实验评价运行中。
+- 演示系统 `demo/app_v2.py` 与 `demo/index_v2.html` 已实现多类别真实推理。
+- 学习指南 `docs/v2_learning_guide.md`。
+
+## V2 待完成
+- 4 类别图像/定位/鲁棒性结果汇总与图表。
+- 报告、PPT、讲稿更新。
+- 演示系统实际启动核验。
+
+## V1 历史状态（保持不变）
 日期：2026-12-03（Asia/Shanghai）
 当前：Phase 0–4完成；Phase 5完成成像扰动拓展；Phase 6报告、PPT及演示材料与最终检查完成。
 - 已克隆用户指定仓库，初始提交120c04e；项目位于课程实验目录/实验四。

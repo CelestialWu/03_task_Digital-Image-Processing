@@ -1,0 +1,17 @@
+{
+  "category": "juice_bottle",
+  "total": 719,
+  "new": 719,
+  "skipped": 0,
+  "seconds": 1839.423601100003,
+  "config": {
+    "working": [
+      448,
+      224
+    ],
+    "extractor": "dinov2-small",
+    "raw": "resnet18-layer23",
+    "precision": "float16->float32",
+    "version": "v2.0"
+  }
+}

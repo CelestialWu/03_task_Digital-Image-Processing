@@ -1,0 +1,16 @@
+{
+  "category": "screw_bag",
+  "seed": 42,
+  "k": 8,
+  "proto": 24,
+  "bank": 512,
+  "superpixels": 160,
+  "train_images": 360,
+  "seconds": 148.16797510000106,
+  "checkpoints": {
+    "deep.joblib": "79f9379e34a9f6ff363788390bf423235a0b11df01c1767edab9bba8749d25d6",
+    "traditional.joblib": "be84447f87c1dbc7101aad32aa3a061dd47231eea284c1dfa28b9cbb09087687",
+    "v1_deep.joblib": "e2263ba09f1a162d0d83542383e91246050258b10552e3276b2529325771bbc6",
+    "v1_resnet.joblib": "7bfb8e4f291b88a692c54572803426dd44d925ad07e1f655983a89fb2d77b235"
+  }
+}

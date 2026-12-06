@@ -1,0 +1,16 @@
+{
+  "category": "splicing_connectors",
+  "seed": 42,
+  "k": 8,
+  "proto": 24,
+  "bank": 512,
+  "superpixels": 160,
+  "train_images": 360,
+  "seconds": 176.83073259999946,
+  "checkpoints": {
+    "deep.joblib": "cc682e707b5fcde902ff9e4047f189615553f598104bbe7825401cf3ce5bdb43",
+    "traditional.joblib": "d7b2e9d0e5e507f7d79eaf98a485e8ab64555aa25ec1689b04e225b3dd1936ef",
+    "v1_deep.joblib": "1d335d4940cf57a46a6224e571901e1a885c9a07611672d4c9198a0610ff2097",
+    "v1_resnet.joblib": "d68de5b115026bd3856661499309c8ca480591f9c751da60ddadf6490a4aa2bc"
+  }
+}

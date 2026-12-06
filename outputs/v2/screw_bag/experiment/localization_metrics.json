@@ -1,0 +1,134 @@
+{
+  "protocol": "Original masks, independent regions; V2 maps warped from canonical 448x224; 4096-bin approximation; independent sPRO; NOT official output",
+  "bins": 4096,
+  "fpr_limit": 0.05,
+  "saturation_caps": [],
+  "results": {
+    "all": {
+      "T2": {
+        "pixel_auroc": 0.5090731559186475,
+        "pixel_ap": 0.07354811921903329,
+        "spro_auc05_reimplemented": 0.11459350938893322,
+        "iou": 0.012141846248799925,
+        "dice": 0.0239923806999978,
+        "regions": 243
+      },
+      "C0": {
+        "pixel_auroc": 0.525266379470108,
+        "pixel_ap": 0.08185244933790677,
+        "spro_auc05_reimplemented": 0.11094570897398046,
+        "iou": 0.019008184024125706,
+        "dice": 0.037307225441627415,
+        "regions": 243
+      },
+      "D0": {
+        "pixel_auroc": 0.6484488046243873,
+        "pixel_ap": 0.12459013136425527,
+        "spro_auc05_reimplemented": 0.39558405457808327,
+        "iou": 0.01575787695009131,
+        "dice": 0.031026836823369406,
+        "regions": 243
+      },
+      "B2": {
+        "pixel_auroc": 0.6764369908808773,
+        "pixel_ap": 0.13012052824653197,
+        "spro_auc05_reimplemented": 0.28071470552348404,
+        "iou": 0.021257571047398276,
+        "dice": 0.04163018546946307,
+        "regions": 243
+      },
+      "F_mean": {
+        "pixel_auroc": 0.5173733723432162,
+        "pixel_ap": 0.0777813954779272,
+        "spro_auc05_reimplemented": 0.12082081547343751,
+        "iou": 0.011353643007098808,
+        "dice": 0.02245236982256881,
+        "regions": 243
+      }
+    },
+    "logical": {
+      "T2": {
+        "pixel_auroc": 0.508853145039931,
+        "pixel_ap": 0.09492082560663156,
+        "spro_auc05_reimplemented": 0.14563650430703212,
+        "iou": 0.011617963757460029,
+        "dice": 0.022969073649715236,
+        "regions": 161
+      },
+      "C0": {
+        "pixel_auroc": 0.5258077273451092,
+        "pixel_ap": 0.10648584826534849,
+        "spro_auc05_reimplemented": 0.14636161960847888,
+        "iou": 0.019983536655549954,
+        "dice": 0.03918403765824394,
+        "regions": 161
+      },
+      "D0": {
+        "pixel_auroc": 0.6591868099661441,
+        "pixel_ap": 0.15508678533381004,
+        "spro_auc05_reimplemented": 0.31313947009573034,
+        "iou": 0.004048675689067998,
+        "dice": 0.00806470002321239,
+        "regions": 161
+      },
+      "B2": {
+        "pixel_auroc": 0.6853723361640663,
+        "pixel_ap": 0.16530018130366944,
+        "spro_auc05_reimplemented": 0.31687180932139436,
+        "iou": 0.016716926733048233,
+        "dice": 0.032884131843390604,
+        "regions": 161
+      },
+      "F_mean": {
+        "pixel_auroc": 0.5178648566231154,
+        "pixel_ap": 0.10118871599978276,
+        "spro_auc05_reimplemented": 0.16044734155151308,
+        "iou": 0.011186295647985092,
+        "dice": 0.022125093459295208,
+        "regions": 161
+      }
+    },
+    "structural": {
+      "T2": {
+        "pixel_auroc": 0.671925931063872,
+        "pixel_ap": 0.005900453280210374,
+        "spro_auc05_reimplemented": 0.0751049425859641,
+        "iou": 0.011556630020597482,
+        "dice": 0.02284920028720916,
+        "regions": 82
+      },
+      "C0": {
+        "pixel_auroc": 0.6625407584362834,
+        "pixel_ap": 0.004413619123836984,
+        "spro_auc05_reimplemented": 0.04888692170046759,
+        "iou": 0.0027615683547474925,
+        "dice": 0.005507926194815099,
+        "regions": 82
+      },
+      "D0": {
+        "pixel_auroc": 0.955897054128929,
+        "pixel_ap": 0.3338261300433984,
+        "spro_auc05_reimplemented": 0.5969490538290507,
+        "iou": 0.19872881113969443,
+        "dice": 0.3315659209871706,
+        "regions": 82
+      },
+      "B2": {
+        "pixel_auroc": 0.8904021788756115,
+        "pixel_ap": 0.1357656013277158,
+        "spro_auc05_reimplemented": 0.252363668065556,
+        "iou": 0.07496740880132405,
+        "dice": 0.13947847755667087,
+        "regions": 82
+      },
+      "F_mean": {
+        "pixel_auroc": 0.6713079856039731,
+        "pixel_ap": 0.005118583212133879,
+        "spro_auc05_reimplemented": 0.06080698324805349,
+        "iou": 0.008293157046213659,
+        "dice": 0.016449892550115867,
+        "regions": 82
+      }
+    }
+  }
+}

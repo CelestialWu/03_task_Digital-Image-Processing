@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>工业逻辑异常检测 V2 · 可解释定位演示</title>
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--line:#30363d;--fg:#e6edf3;--muted:#8b949e;
+        --accent:#58a6ff;--ok:#3fb950;--bad:#f85149;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:"Microsoft YaHei",system-ui,sans-serif}
+  header{padding:18px 24px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:16px}
+  header h1{font-size:19px;margin:0}
+  header span{color:var(--muted);font-size:13px}
+  main{padding:18px 24px;max-width:1500px;margin:0 auto}
+  .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .tab{padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);cursor:pointer;font-size:14px}
+  .tab.active{border-color:var(--accent);color:var(--accent)}
+  .tab.disabled{opacity:.35;cursor:not-allowed}
+  .btn{padding:8px 18px;border-radius:8px;border:1px solid var(--accent);background:#1f6feb;color:#fff;cursor:pointer;font-size:14px}
+  .btn:disabled{opacity:.4;cursor:not-allowed}
+  .samples{display:flex;gap:8px;flex-wrap:wrap}
+  .sample{border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--panel);cursor:pointer;font-size:13px}
+  .sample:hover{border-color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
+  .card h3{margin:0 0 8px;font-size:13px;color:var(--muted);font-weight:500}
+  .card img{width:100%;border-radius:6px;display:block;background:#000}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--muted);font-weight:500}
+  .bad{color:var(--bad);font-weight:600}
+  .ok{color:var(--ok)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .hint{color:var(--muted);font-size:13px;line-height:1.7}
+  #drop{border:1px dashed var(--line);border-radius:10px;padding:14px;text-align:center;color:var(--muted);margin-bottom:12px}
+  #drop.hover{border-color:var(--accent);color:var(--accent)}
+  .badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;margin-left:6px}
+</style>
+</head>
+<body>
+<header>
+  <h1>工业装配逻辑异常检测 · V2 可解释定位演示</h1>
+  <span>前景归一化 · 深度元件组成图 · 显式关系建模 · 传统/深度融合 · 真实推理</span>
+</header>
+<main>
+  <div class="row" id="tabs"></div>
+  <div class="hint" id="catHint"></div>
+
+  <div class="row" style="margin-top:12px">
+    <div class="samples" id="samples"></div>
+  </div>
+  <div id="drop">拖拽图像到此处，或
+    <input type="file" id="file" accept="image/*" style="margin-left:6px"/>
+  </div>
+  <div class="row">
+    <button class="btn" id="go" disabled>开始分析</button>
+    <span class="hint" id="status"></span>
+  </div>
+
+  <div id="result" style="display:none">
+    <div class="grid" id="images"></div>
+    <div class="two" style="margin-top:12px">
+      <div class="card"><h3>分支异常分数（阈值来自正常验证集 95% 分位）</h3><table id="scores"></table></div>
+      <div class="card"><h3>元件区域与属性</h3><table id="components"></table></div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <h3>异常原因（元件级描述子偏差 Top-8）</h3>
+      <table id="explain"></table>
+    </div>
+  </div>
+</main>
+<script>
+let CAT=null, CURRENT=null, FILE=null;
+const $=s=>document.querySelector(s);
+
+async function init(){
+  const cats=await (await fetch('/api/categories')).json();
+  const tabs=$('#tabs'); tabs.innerHTML='';
+  cats.forEach((c,i)=>{
+    const d=document.createElement('div');
+    d.className='tab'+(c.available?'':' disabled')+(i===0&&c.available?' active':'');
+    d.textContent=c.name+' ('+c.id+')';
+    d.onclick=()=>{ if(!c.available)return; document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active')); d.classList.add('active'); selectCat(c.id); };
+    tabs.appendChild(d);
+  });
+  const first=cats.find(c=>c.available); if(first) selectCat(first.id);
+}
+async function selectCat(id){
+  CAT=id; CURRENT=null; $('#result').style.display='none'; $('#status').textContent='';
+  const ss=await (await fetch('/api/samples/'+id)).json();
+  const box=$('#samples'); box.innerHTML='';
+  ss.forEach(s=>{
+    const b=document.createElement('div'); b.className='sample'; b.textContent=s.name;
+    b.onclick=()=>{ CURRENT=s; FILE=null; document.querySelectorAll('.sample').forEach(x=>x.style.borderColor='');
+      b.style.borderColor='var(--accent)'; $('#go').disabled=false; };
+    box.appendChild(b);
+  });
+  $('#catHint').textContent='已选择类别：'+id+'。可点击上方真实测试样本，或上传自己的图像。';
+}
+
+$('#drop').addEventListener('dragover',e=>{e.preventDefault();$('#drop').classList.add('hover')});
+$('#drop').addEventListener('dragleave',()=>$('#drop').classList.remove('hover'));
+$('#drop').addEventListener('drop',e=>{e.preventDefault();$('#drop').classList.remove('hover');
+  if(e.dataTransfer.files[0]) setFile(e.dataTransfer.files[0]);});
+$('#file').addEventListener('change',e=>{if(e.target.files[0]) setFile(e.target.files[0])});
+function setFile(f){ FILE=f; CURRENT=null; document.querySelectorAll('.sample').forEach(x=>x.style.borderColor=''); $('#go').disabled=false; $('#status').textContent='已选择本地图像：'+f.name; }
+
+$('#go').onclick=async()=>{
+  $('#go').disabled=true; $('#status').textContent='正在推理…'; const t0=performance.now();
+  try{
+    let url='/api/analyze?category='+encodeURIComponent(CAT);
+    let body=null; const headers={};
+    if(FILE){ body=FILE; headers['Content-Type']=FILE.type||'application/octet-stream'; }
+    else if(CURRENT){ url+='&split='+encodeURIComponent(CURRENT.split)+'&stem='+encodeURIComponent(CURRENT.stem); body=''; }
+    const res=await fetch(url,{method:'POST',headers,body});
+    if(!res.ok) throw new Error(await res.text());
+    render(await res.json()); $('#status').textContent='完成，用时 '+((performance.now()-t0)/1000).toFixed(2)+' s';
+  }catch(e){ $('#status').textContent='失败：'+e.message; }
+  $('#go').disabled=false;
+};
+
+function render(r){
+  $('#result').style.display='block';
+  const panels=[['输入图像',r.input],['前景/背景抑制',r.foreground],['规范化产品',r.canonical],
+    ['元件组成图',r.composition],['元件关系图',r.relations],['C0 元件组成热图',r.heat_c2],['B2 V1 基线热图',r.heat_b2]];
+  $('#images').innerHTML=panels.map(([t,src])=>`<div class="card"><h3>${t}</h3><img src="data:image/png;base64,${src}"/></div>`).join('');
+  const names={T0:'T0 传统模板',T1:'T1 传统组成',T2:'T2 传统关系',C0:'C0 元件组成',C1:'C1 元件几何',C2:'C2 元件关系',B2:'B2 V1深度关系',D0:'D0 局部深度',F_mean:'F 等权融合',F_max:'F 最大值融合'};
+  $('#scores').innerHTML='<tr><th>方法</th><th>分数</th><th>阈值</th><th>判定</th></tr>'+
+    Object.entries(r.scores).map(([k,v])=>`<tr><td>${names[k]||k}</td><td>${v.score.toFixed(4)}</td><td>${v.threshold!=null?v.threshold.toFixed(4):'-'}</td><td class="${v.abnormal?'bad':'ok'}">${v.abnormal?'异常':'正常'}</td></tr>`).join('');
+  $('#components').innerHTML='<tr><th>#</th><th>区域标签</th><th>面积占比</th><th>质心(x,y)</th></tr>'+
+    (r.components.length? r.components.map(c=>`<tr><td>${c.id}</td><td>${c.label}</td><td>${(c.area_frac*100).toFixed(2)}%</td><td>${c.cx}, ${c.cy}</td></tr>`).join('') : '<tr><td colspan="4">无元件</td></tr>');
+  $('#explain').innerHTML='<tr><th>描述子</th><th>观测(标准化)</th><th>正常参考</th><th>偏差</th></tr>'+
+    r.explanation.items.map(e=>`<tr><td>${e.feature}</td><td>${e.value.toFixed(2)}</td><td>${e.reference.toFixed(2)}</td><td class="bad">${e.deviation.toFixed(2)}</td></tr>`).join('');
+  $('#status').textContent=`完成：${r.category}，${r.seconds.toFixed(2)} s`;
+}
+init();
+</script>
+</body>
+</html>

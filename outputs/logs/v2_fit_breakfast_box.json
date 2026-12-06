@@ -1,0 +1,16 @@
+{
+  "category": "breakfast_box",
+  "seed": 42,
+  "k": 8,
+  "proto": 24,
+  "bank": 512,
+  "superpixels": 160,
+  "train_images": 351,
+  "seconds": 155.23641500000303,
+  "checkpoints": {
+    "deep.joblib": "e778019c27a5378f9d5adbff9748beb19e01d86a48c0d4d89e44952e6593c1e9",
+    "traditional.joblib": "4b18ca37a82df8728308737c0d0e3e750442595d5a5f06b95a38e4186c7369c5",
+    "v1_deep.joblib": "335cdff8d6d2f953abefef70b766fb15b98e79371d396c10c8f461ddc62bb79a",
+    "v1_resnet.joblib": "1f4327fd614af2e249d005a46715fcfac11bc34e913026803106f3316c91100e"
+  }
+}

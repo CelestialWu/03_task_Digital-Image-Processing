@@ -1,0 +1,26 @@
+{
+  "category": "breakfast_box",
+  "test_images": 275,
+  "seconds": 314.75427879999916,
+  "methods": [
+    "T0",
+    "T1",
+    "T2",
+    "C0",
+    "C1",
+    "C2",
+    "F_mean",
+    "F_max",
+    "F_w30",
+    "F_w70",
+    "F_all",
+    "F_deep",
+    "B0",
+    "B1",
+    "B2",
+    "D0",
+    "D1",
+    "D2"
+  ],
+  "statement": "Calibration used normal validation only; test labels/masks were used only for the final evaluation."
+}

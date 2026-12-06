@@ -11,6 +11,9 @@ outputs/checkpoints/
 outputs/features/
 outputs/anomaly_maps/
 outputs/experiments/*/maps/
+outputs/v2/*/features/
+outputs/v2/*/experiment/maps/
+outputs/v2/*/checkpoints/
 outputs/logs/environment_full.txt
 outputs/logs/demo_stdout.log
 outputs/logs/demo_stderr.log

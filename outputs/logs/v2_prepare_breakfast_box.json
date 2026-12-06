@@ -1,0 +1,17 @@
+{
+  "category": "breakfast_box",
+  "total": 688,
+  "new": 688,
+  "skipped": 0,
+  "seconds": 2012.5556348000027,
+  "config": {
+    "working": [
+      448,
+      224
+    ],
+    "extractor": "dinov2-small",
+    "raw": "resnet18-layer23",
+    "precision": "float16->float32",
+    "version": "v2.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "categories": [
+    "splicing_connectors",
+    "screw_bag",
+    "breakfast_box",
+    "juice_bottle"
+  ],
+  "audit": {
+    "splicing_connectors": {
+      "train": 360,
+      "validation": 60,
+      "test_good": 119,
+      "logical": 108,
+      "structural": 85,
+      "missing_masks": []
+    },
+    "screw_bag": {
+      "train": 360,
+      "validation": 60,
+      "test_good": 122,
+      "logical": 137,
+      "structural": 82,
+      "missing_masks": []
+    },
+    "breakfast_box": {
+      "train": 351,
+      "validation": 62,
+      "test_good": 102,
+      "logical": 83,
+      "structural": 90,
+      "missing_masks": []
+    },
+    "juice_bottle": {
+      "train": 335,
+      "validation": 54,
+      "test_good": 94,
+      "logical": 142,
+      "structural": 94,
+      "missing_masks": []
+    }
+  },
+  "n_rows": 216
+}

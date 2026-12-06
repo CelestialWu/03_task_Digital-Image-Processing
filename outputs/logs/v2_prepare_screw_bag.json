@@ -1,0 +1,17 @@
+{
+  "category": "screw_bag",
+  "total": 761,
+  "new": 761,
+  "skipped": 0,
+  "seconds": 2051.172623000002,
+  "config": {
+    "working": [
+      448,
+      224
+    ],
+    "extractor": "dinov2-small",
+    "raw": "resnet18-layer23",
+    "precision": "float16->float32",
+    "version": "v2.0"
+  }
+}

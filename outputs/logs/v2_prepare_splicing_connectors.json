@@ -1,0 +1,17 @@
+{
+  "category": "splicing_connectors",
+  "total": 732,
+  "new": 692,
+  "skipped": 40,
+  "seconds": 760.7247697999992,
+  "config": {
+    "working": [
+      448,
+      224
+    ],
+    "extractor": "dinov2-small",
+    "raw": "resnet18-layer23",
+    "precision": "float16->float32",
+    "version": "v2.0"
+  }
+}

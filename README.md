@@ -2,7 +2,40 @@
 
 北京交通大学《数字图像处理》实验四。两套独立算法、真实数据评价、可解释定位和本地实时演示。
 
-## 已完成结果
+## V2 升级（2026-12）
+
+V1 只完成接线连接器。V2 在保留 V1 的前提下：
+
+- 扩展到 MVTec LOCO AD 四个类别（接线连接器、螺丝袋、早餐盒、果汁瓶）；
+- 模块一：前景提取 + 产品规范化，修复 V1 "平移 8 像素误报 40%" 的成像敏感问题；
+- 模块二：借鉴 CSAD/SALAD，实现 DINOv2 组成图 + 超像素合并 + 元件属性/显式关系 + 正常样本库 kNN；
+- 模块三：传统与深度分数在正常验证集上标定后融合；
+- 更新交互演示、报告、PPT 与学习指南。
+
+V2 结论（详见 `docs/v2_experiment_results.md` 与报告）：
+
+- 模块一带来明确鲁棒性收益：接线连接器 −8 像素误报率 40% → 5%，旋转 3° 100% → 5–10%，尺度 0.95 95% → 10%。
+- 元件组成模型（C0）逻辑异常四类别平均 AUROC 0.711，低于 V1 视觉簇关系 B2 的 0.801；几何/关系描述子（C1/C2）进一步下降。这是一个如实报告的负向结果，原因在报告中逐条分析。
+- 通用传统方案 T1 逻辑平均 0.735，说明经典方法仍有跨场景价值。
+- 三分支融合 F_all 逻辑平均 0.805，与 B2 基本持平。
+
+V2 阅读顺序：
+
+1. `deliverables/report_v2/实验四_工业逻辑异常检测报告_V2.docx` / `.pdf`
+2. `deliverables/presentation_v2/实验四_工业逻辑异常检测汇报_V2.pptx`
+3. `docs/v2_learning_guide.md`：面向本科生的项目学习指南
+4. `docs/v2_literature_review.md`、`docs/v2_method_design.md`、`docs/v2_experiment_results.md`
+
+V2 演示：
+
+```powershell
+.\.venv\Scripts\python.exe scripts\run_demo_v2.py
+# 浏览器打开 http://127.0.0.1:8765
+```
+
+V2 复现：`scripts/v2_download.py` → `v2_prepare.py` → `v2_fit.py` → `v2_evaluate.py` → `v2_localize.py` → `v2_robustness.py` → `v2_tables.py` → `v2_figures.py`。均需 `--category` 参数（`v2_tables`/`v2_figures` 可选）。
+
+## V1 已完成结果
 
 固定镜像Splicing Connectors：360正常训练、60正常验证、312测试；193异常掩膜。逐文件哈希与目录审计通过，无损坏、跨划分重复或缺失掩膜。
 
