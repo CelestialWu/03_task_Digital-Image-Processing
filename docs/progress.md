@@ -13,6 +13,13 @@
 - 演示系统 `demo/app_v2.py` 与 `demo/index_v2.html` 已实现多类别真实推理。
 - 学习指南 `docs/v2_learning_guide.md`。
 
+## V2.1 补充（2026-12-10）
+- 实际克隆 CSAD 官方仓库（commit d46cf85，Apache-2.0），尝试下载 842MB 官方权重失败（Google Drive SSL/超时），改为实际运行官方 `FixedPatchClassDetector`（Patch Histogram 分支）；结果见 `outputs/v2/*/experiment/csad_ph.json`。
+- 模块二复核：合并阈值 τ=0/0.15/0.30 + 细粒度+元件双层特征；双层特征在早餐盒/果汁瓶逻辑上 +2.9/+4.0，合并程度影响小且随类别变化。
+- 模块一独立消融：同一模型只切换规范化，尺度 0.95 误报 1.00→0.10，旋转 3° 1.00/0.90→0.40/0.40，亮度问题仍在。
+- 四场景工业需求/案例、T1 课程知识图、演示 OK/NG 面板已加入报告/PPT/指南。
+- 清单与结果汇总：`docs/v2.1_update.md`、`docs/v2_experiment_results.md`。
+
 ## V2 待完成（仅本人动作）
 - 报告封面姓名/学号待填写；腾讯会议讲解视频待录制；GitHub push 待本人授权。
 - V2 的负向结果（元件模型未超过 V1 基线）已在报告与 `docs/v2_experiment_results.md` 中如实分析，不作为已验证贡献。

@@ -154,6 +154,32 @@ async def api_analyze(request: Request, category: str, split: str = 'test_good',
                        area_frac=round(float(c['area']) / max(int(raw['prepared']['mcan'].sum()), 1), 4),
                        cx=round(float(c['centroid'][0]) / can.shape[1], 3),
                        cy=round(float(c['centroid'][1]) / can.shape[0], 3)) for i, c in enumerate(comps)]
+    # --- industrial-style verdict (all values from real inference) ---
+    app_score = float(r['scores']['D0'])
+    app_ng = bool(r['decisions']['D0'])
+    logic_ng = bool(r['decisions']['C0'])
+    fused_ng = bool(r['decisions']['F_mean'])
+    label_score = raw['deep']['component_score']
+    suspect = None
+    if comps:
+        best_label = int(np.argmax(label_score))
+        cand = [c for c in comps if c['label'] == best_label]
+        if cand:
+            xs = [c['bbox'][0] for c in cand]
+            ys = [c['bbox'][1] for c in cand]
+            xe = [c['bbox'][0] + c['bbox'][2] for c in cand]
+            ye = [c['bbox'][1] + c['bbox'][3] for c in cand]
+            suspect = dict(label=best_label, bbox=[min(xs), min(ys), max(xe), max(ye)],
+                           components=len(cand),
+                           area_frac=round(sum(c['area'] for c in cand) /
+                                           max(int(raw['prepared']['mcan'].sum()), 1), 4))
+    verdict = dict(status='NG' if (fused_ng or app_ng or logic_ng) else 'OK',
+                   rule='外观/逻辑/综合任一分支超阈值即 NG',
+                   appearance_score=app_score, appearance_ng=app_ng,
+                   logic_score=float(r['scores']['C0']), logic_ng=logic_ng,
+                   fused_score=float(r['scores']['F_mean']), fused_ng=fused_ng,
+                   suspect=suspect,
+                   reasons=[x['feature'] for x in raw['deep']['explanation']['items'][:3]])
     return dict(
         category=category, seconds=time.perf_counter() - start,
         input=png(cv2.resize(rgb, (672, 336))),
@@ -164,6 +190,7 @@ async def api_analyze(request: Request, category: str, split: str = 'test_good',
         heat_c2=png(cv2.resize(heat_rgb(can, r['maps']['C0'], scale), (672, 336))),
         heat_b2=png(cv2.resize(heat_rgb(can, cv2.resize(r['maps']['B2'], (can.shape[1], can.shape[0])), v1scale), (672, 336))),
         scores=scores, components=comp_table,
+        verdict=verdict,
         explanation=raw['deep']['explanation'],
         traditional_explanation=raw['trad']['explanation'],
         note='分数为正常验证集标定后的原始分支分数；C2 为元件级关系模型，B2 为 V1 视觉簇关系基线。')

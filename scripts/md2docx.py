@@ -66,15 +66,17 @@ def main(md_path, out_path, root):
             for j, h in enumerate(header):
                 cell = table.rows[0].cells[j]
                 cell.text = ''
-                run = cell.paragraphs[0].add_run(h)
-                run.bold = True
-                run.font.size = Pt(9)
+                add_bold_runs(cell.paragraphs[0], h)
+                for run in cell.paragraphs[0].runs:
+                    run.font.size = Pt(9)
+                    run.bold = True
             for row in rows:
                 cells = table.add_row().cells
                 for j, val in enumerate(row[:len(header)]):
                     cells[j].text = ''
-                    run = cells[j].paragraphs[0].add_run(val)
-                    run.font.size = Pt(9)
+                    add_bold_runs(cells[j].paragraphs[0], val)
+                    for run in cells[j].paragraphs[0].runs:
+                        run.font.size = Pt(9)
             doc.add_paragraph()
             continue
         m = re.match(r'^!\[([^\]]*)\]\(([^)]+)\)\s*$', line.strip())

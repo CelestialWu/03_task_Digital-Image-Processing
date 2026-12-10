@@ -26,6 +26,15 @@ V2 阅读顺序：
 3. `docs/v2_learning_guide.md`：面向本科生的项目学习指南
 4. `docs/v2_literature_review.md`、`docs/v2_method_design.md`、`docs/v2_experiment_results.md`
 
+### V2.1 针对性补充（2026-12）
+
+- **实际运行 CSAD 官方关键模块**：克隆 `Tokichan/CSAD`（commit `d46cf85`，Apache-2.0），运行其 `FixedPatchClassDetector`（Patch Histogram 分支）。完整 842MB 官方权重因 Google Drive SSL/超时未跑通，已如实记录。
+- **模块二失败原因复核**：合并阈值 τ=0/0.15/0.30 对照 + “细粒度视觉簇 + 元件”双层特征。双层特征使早餐盒逻辑 0.812→0.841、果汁瓶 0.769→0.809；合并程度影响小且随类别变化。
+- **模块一独立消融**：同一模型只切换是否规范化，尺度 0.95 误报率 1.00→0.10，旋转 3° 1.00/0.90→0.40/0.40；亮度问题仍在。
+- **四场景工业需求与成功/失败案例**、**T1 课程知识对应与中间图**、**演示 OK/NG 面板**已加入报告/PPT/指南。
+
+详见 [`docs/v2.1_update.md`](docs/v2.1_update.md)。
+
 V2 演示：
 
 ```powershell

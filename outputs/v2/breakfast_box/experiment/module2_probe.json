@@ -1,0 +1,50 @@
+{
+  "category": "breakfast_box",
+  "protocol": "exploratory: test sets already analysed in V2",
+  "merge_ablation": {
+    "tau_0.0": {
+      "logical": 0.8190408693597921,
+      "structural": 0.5757080610021786,
+      "mean_components": {
+        "train": 11.86039886039886,
+        "validation": 12.67741935483871,
+        "test_good": 12.686274509803921,
+        "logical": 10.698795180722891,
+        "structural": 12.655555555555555
+      }
+    },
+    "tau_0.15": {
+      "logical": 0.8255374438932199,
+      "structural": 0.6071895424836601,
+      "mean_components": {
+        "train": 9.823361823361823,
+        "validation": 10.46774193548387,
+        "test_good": 10.53921568627451,
+        "logical": 8.74698795180723,
+        "structural": 10.555555555555555
+      }
+    },
+    "tau_0.3": {
+      "logical": 0.8118355776045357,
+      "structural": 0.5642701525054467,
+      "mean_components": {
+        "train": 7.586894586894587,
+        "validation": 8.17741935483871,
+        "test_good": 8.303921568627452,
+        "logical": 6.566265060240964,
+        "structural": 8.022222222222222
+      }
+    }
+  },
+  "dual": {
+    "c0_only": {
+      "logical": 0.8118355776045357,
+      "structural": 0.5642701525054467
+    },
+    "c0_plus_fine": {
+      "logical": 0.8405386250885897,
+      "structural": 0.6472766884531591
+    }
+  },
+  "seconds": 1007.2563182000304
+}

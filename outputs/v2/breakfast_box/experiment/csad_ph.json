@@ -1,0 +1,9 @@
+{
+  "category": "breakfast_box",
+  "module": "CSAD models/onnx_model.py::FixedPatchClassDetector (official code)",
+  "input": "our merged composition map, 256x256 one-hot, 9 classes",
+  "logical": 0.8110087408457358,
+  "structural": 0.519281045751634,
+  "seconds": 272.1509970999905,
+  "note": "Full CSAD checkpoint download failed (Google Drive SSL/timeout); only the key module was run."
+}

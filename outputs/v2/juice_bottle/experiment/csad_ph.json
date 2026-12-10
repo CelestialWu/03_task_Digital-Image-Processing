@@ -1,0 +1,9 @@
+{
+  "category": "juice_bottle",
+  "module": "CSAD models/onnx_model.py::FixedPatchClassDetector (official code)",
+  "input": "our merged composition map, 256x256 one-hot, 9 classes",
+  "logical": 0.7310458495654779,
+  "structural": 0.5019239474875509,
+  "seconds": 282.30330660002073,
+  "note": "Full CSAD checkpoint download failed (Google Drive SSL/timeout); only the key module was run."
+}

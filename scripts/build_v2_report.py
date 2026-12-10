@@ -53,12 +53,31 @@ def localization_table():
     return '\n'.join(lines)
 
 
+def canon_table():
+    lines = []
+    for cat, name in CATEGORIES.items():
+        p = ROOT / 'outputs/v2' / cat / 'experiment' / 'canon_ablation.json'
+        if not p.exists():
+            continue
+        r = json.loads(p.read_text())
+        lines.append(f'**{name}（{cat}）**：20 张正常验证图，B2 分数，报告误报率。\n')
+        lines.append('| 条件 | 原始输入 | 规范化输入 |')
+        lines.append('|---|---:|---:|')
+        for cond in r['summary']['raw']:
+            lines.append(f"| {cond.replace('_', ' ')} | "
+                         f"{r['summary']['raw'][cond]['fpr']:.2f} | "
+                         f"{r['summary']['canon'][cond]['fpr']:.2f} |")
+        lines.append('')
+    return '\n'.join(lines)
+
+
 def main():
     text = REPORT.read_text(encoding='utf-8')
     tables = (ROOT / 'outputs/v2/summary/tables.md').read_text(encoding='utf-8')
     text = text.replace('{{TABLES}}', tables)
     text = text.replace('{{ROBUSTNESS}}', robustness_table())
     text = text.replace('{{LOCALIZATION}}', localization_table())
+    text = text.replace('{{CANON}}', canon_table())
     OUT_MD.write_text(text, encoding='utf-8')
     print('wrote', OUT_MD)
     from scripts.md2docx import main as md2docx

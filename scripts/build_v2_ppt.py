@@ -113,6 +113,22 @@ bullets('V1 的三个具体问题', [
 image_slide('技术路线：从局部外观到元件级关系', FIG / 'fig_roadmap.png',
             '借鉴 CSAD(BMVC 2024) 的元件分割 + Patch Histogram，SALAD(ICCV 2025) 的 composition map。')
 
+table_slide('先进开源方法：CSAD 实际引入记录',
+            ['项目', '内容'],
+            [['仓库 / 提交', 'Tokichan/CSAD · d46cf85（Apache-2.0）'],
+             ['完整权重', 'Google Drive 842 MB，多轮 SSL/超时，未跑通'],
+             ['实际运行', '官方 FixedPatchClassDetector（Patch Histogram 分支）'],
+             ['输入适配', '我们的组成图 → 256×256 one-hot（8 类+背景）'],
+             ['结论', 'PH 分数 ≈ 我们的 C0 kNN，瓶颈在表示层']],
+            size=12)
+
+table_slide('CSAD-PH vs 我们的元件组成（逻辑 AUROC）',
+            ['类别', 'CSAD-PH', '我们的 C0', 'V1 B2'],
+            [['早餐盒', '0.811', '0.812', '0.950'],
+             ['果汁瓶', '0.731', '0.769', '0.849'],
+             ['螺丝袋', '0.582', '0.575', '0.600']],
+            size=13)
+
 image_slide('V1 与 V2 的算法结构', FIG / 'fig_architecture.png',
             '传统与深度两条路线都保留；元件模型是深度路线内部的升级，融合是额外方案。')
 
@@ -166,6 +182,21 @@ table_slide('跨类别平均 AUROC（节选）',
 image_slide('分支消融：元件抽象损失了什么', FIG / 'fig_ablation.png',
             'C0→C1→C2 逐级下降：当前分割质量下，几何与关系描述子主要引入噪声。')
 
+table_slide('负向结果补充验证：合并程度 vs 双层特征',
+            ['类别 / 指标', 'τ=0', 'τ=0.15', 'τ=0.30', 'C0+细粒度'],
+            [['早餐盒 逻辑', '0.819', '0.826', '0.812', '0.841'],
+             ['果汁瓶 逻辑', '0.753', '0.737', '0.769', '0.809'],
+             ['早餐盒 结构', '0.576', '0.607', '0.564', '0.647'],
+             ['果汁瓶 结构', '0.612', '0.610', '0.702', '0.655']],
+            size=12)
+
+bullets('补充验证说明了什么', [
+    '合并程度的影响很小且随类别变化：不是 C0 与 B2 相差 9 个百分点的主因。',
+    '把细粒度视觉簇与元件描述子拼接，两个类别的逻辑异常都稳定提升（+2.9 / +4.0）。',
+    '说明“丢掉细粒度组成”是真实损失来源；但剩余差距来自元件表示本身（无端点、无局部纹理）。',
+    '探索性实验：测试集已在 V2 分析过，不用于重新选参。',
+])
+
 table_slide('逐类型分析：C0 在接线连接器上的适用边界',
             ['异常类型', '单类 AUC', '解释'],
             [['颜色错误 / 污染 / 反插', '0.86–0.97', '组成或属性明显改变'],
@@ -177,6 +208,20 @@ table_slide('逐类型分析：C0 在接线连接器上的适用边界',
 
 image_slide('成像鲁棒性：模块一的主要收益', FIG / 'fig_robustness.png',
             '接线连接器 −8 像素：B2 误报 40% → 元件模型 5%；旋转 3°：B2 80–100% → 5–10%。')
+
+# module-1 independent ablation (same model, only normalisation on/off)
+import json as _json
+_rows = []
+for _cat in ['breakfast_box', 'juice_bottle']:
+    _p = ROOT / 'outputs/v2' / _cat / 'experiment' / 'canon_ablation.json'
+    if _p.exists():
+        _r = _json.loads(_p.read_text())
+        def _f(key):
+            return f"{_r['summary']['raw'][key]['fpr']:.2f} / {_r['summary']['canon'][key]['fpr']:.2f}"
+        _rows.append([_cat, _f('shift_x_-8'), _f('rotate_3'), _f('scale_0.95')])
+if _rows:
+    table_slide('模块一归因：同模型，只切换是否规范化（原始 / 规范化 误报率）',
+                ['类别', '水平 −8px', '旋转 3°', '尺度 0.95'], _rows, size=12)
 
 bullets('为什么元件模型没有超过 V1 基线', [
     '合并把 K=8 的细组成压到约 3 个有效标签，损失判别细节；细标签 D1 平均 0.765 > C0 0.711。',

@@ -36,6 +36,15 @@
   #drop{border:1px dashed var(--line);border-radius:10px;padding:14px;text-align:center;color:var(--muted);margin-bottom:12px}
   #drop.hover{border-color:var(--accent);color:var(--accent)}
   .badge{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;margin-left:6px}
+  .verdict{display:flex;gap:14px;align-items:stretch;margin:6px 0 14px}
+  .vbig{flex:0 0 210px;border-radius:12px;padding:16px;text-align:center;color:#fff}
+  .vbig.ok{background:#1f7a3f}.vbig.ng{background:#a3262b}
+  .vbig .lab{font-size:13px;opacity:.85}.vbig .st{font-size:52px;font-weight:800;line-height:1.1}
+  .vcard{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .vcard .k{font-size:12px;color:var(--muted)}
+  .vcard .v{font-size:22px;font-weight:700;margin-top:2px}
+  .vcard .v.bad{color:var(--bad)}.vcard .v.okc{color:var(--ok)}
+  .suspect{color:#e3b341;font-size:13px;margin-top:6px}
 </style>
 </head>
 <body>
@@ -57,6 +66,8 @@
     <button class="btn" id="go" disabled>开始分析</button>
     <span class="hint" id="status"></span>
   </div>
+
+  <div id="verdict" style="display:none"></div>
 
   <div id="result" style="display:none">
     <div class="grid" id="images"></div>
@@ -87,7 +98,7 @@ async function init(){
   const first=cats.find(c=>c.available); if(first) selectCat(first.id);
 }
 async function selectCat(id){
-  CAT=id; CURRENT=null; $('#result').style.display='none'; $('#status').textContent='';
+  CAT=id; CURRENT=null; $('#result').style.display='none'; $('#verdict').style.display='none'; $('#status').textContent='';
   const ss=await (await fetch('/api/samples/'+id)).json();
   const box=$('#samples'); box.innerHTML='';
   ss.forEach(s=>{
@@ -107,7 +118,7 @@ $('#file').addEventListener('change',e=>{if(e.target.files[0]) setFile(e.target.
 function setFile(f){ FILE=f; CURRENT=null; document.querySelectorAll('.sample').forEach(x=>x.style.borderColor=''); $('#go').disabled=false; $('#status').textContent='已选择本地图像：'+f.name; }
 
 $('#go').onclick=async()=>{
-  $('#go').disabled=true; $('#status').textContent='正在推理…'; const t0=performance.now();
+  $('#go').disabled=true; $('#status').textContent='正在推理…'; $('#verdict').style.display='none'; const t0=performance.now();
   try{
     let url='/api/analyze?category='+encodeURIComponent(CAT);
     let body=null; const headers={};
@@ -122,6 +133,18 @@ $('#go').onclick=async()=>{
 
 function render(r){
   $('#result').style.display='block';
+  const v=r.verdict;
+  if(v){
+    const sus=v.suspect? `疑似区域：元件标签 ${v.suspect.label}，${v.suspect.components} 个连通块，面积占比 ${(v.suspect.area_frac*100).toFixed(1)}%` : '未定位到明显元件区域';
+    $('#verdict').style.display='flex';
+    $('#verdict').className='verdict';
+    $('#verdict').innerHTML=`
+      <div class="vbig ${v.status==='NG'?'ng':'ok'}"><div class="lab">综合判定</div><div class="st">${v.status}</div><div class="lab">${v.rule||'阈值来自正常验证集 95% 分位'}</div></div>
+      <div class="vcard"><div class="k">外观异常分数 (D0 局部深度)</div><div class="v ${v.appearance_ng?'bad':'okc'}">${v.appearance_score.toFixed(2)} ${v.appearance_ng?'异常':'正常'}</div>
+        <div class="k" style="margin-top:8px">逻辑异常分数 (C0 元件组成)</div><div class="v ${v.logic_ng?'bad':'okc'}">${v.logic_score.toFixed(2)} ${v.logic_ng?'异常':'正常'}</div></div>
+      <div class="vcard"><div class="k">综合分数 (F_mean)</div><div class="v ${v.fused_ng?'bad':'okc'}">${v.fused_score.toFixed(2)}</div>
+        <div class="suspect">${sus}</div><div class="k" style="margin-top:6px">主要偏差：${v.reasons.join('、')}</div></div>`;
+  } else { $('#verdict').style.display='none'; }
   const panels=[['输入图像',r.input],['前景/背景抑制',r.foreground],['规范化产品',r.canonical],
     ['元件组成图',r.composition],['元件关系图',r.relations],['C0 元件组成热图',r.heat_c2],['B2 V1 基线热图',r.heat_b2]];
   $('#images').innerHTML=panels.map(([t,src])=>`<div class="card"><h3>${t}</h3><img src="data:image/png;base64,${src}"/></div>`).join('');

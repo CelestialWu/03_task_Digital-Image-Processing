@@ -92,3 +92,64 @@ RGB → 前景掩膜 → 产品规范化 → DINOv2 patch 特征
 - 没有使用 SAM/HQ-SAM 生成元件伪标签；这是明确的成本—精度权衡，不是等价替代。
 - 视觉码本得到的“元件”是**无监督区域**，不等于人工语义实例；报告中使用“元件区域 / composition 区域”而非“已识别物理元件”。
 - 没有引入图神经网络或视觉语言模型；关系建模采用可解释的成对描述子 + 原型匹配。
+
+## 6. V2.1 实际引入记录（2026-12-10）
+
+### 6.1 实际运行了哪个仓库
+
+- 仓库：<https://github.com/Tokichan/CSAD>
+- 本地路径：`work/third_party/CSAD`（`work/` 不进入 Git）
+- 提交：`d46cf856b99bf056088b5f510fd984e04813583a`（2025-08-22）
+- 许可证：Apache License 2.0
+- 依赖：`timm`、`torch`；官方 `requirements.txt` 另含 CUDA/TensorRT/TFLite 等本项目未使用的重依赖。
+
+### 6.2 尝试运行完整 CSAD 及其结果
+
+官方 README 提供预训练模型包（Google Drive 文件 `1V_X0sMFgpplAZhH4_iCjiqNs1AIXAxT3`）。实际尝试：
+
+1. `gdown` 直接下载：创建 0 字节 `.part` 后长时间无进展。
+2. 改用 `drive.usercontent.google.com/download?...&confirm=t` 直链：HEAD 请求成功，返回 `application/octet-stream`、`Content-Length=841,601,932`，首字节为 `PK`（ZIP）。
+3. 带 Range 断点续传的流式下载：多轮 `SSLError` / `ReadTimeout`，未能取得完整文件。
+
+因此**完整 CSAD 推理（Patch Histogram + LGST，官方权重）没有跑通**。原因记录为：Google Drive 大文件在本网络下不稳定，不是代码或算力问题。
+
+### 6.3 实际运行的官方关键模块
+
+退而运行 CSAD 官方源码中的 **Patch Histogram 分支**：
+
+- 文件：`models/onnx_model.py`
+- 类：`FixedPatchClassDetector`
+- 实际调用：`histogram()`、`patch_histogram()`、`mahalanobis()` 与 `forward()` 的官方实现
+- 输入适配：把本项目的元件组成图（448×224）最近邻放大到 256×256，8 个码本标签 + 背景 = 9 类 one-hot
+- 统计量：在正常 **train** 组成图上拟合 `hist_mean/hist_invcov/patch_hist_mean/patch_hist_invcov`
+- 归一化：按 CSAD 原实现，用正常 **validation** 分数的 20%–80% 分位区间估计 mean/std
+- 测试分数：`z(hist) + z(patch_hist)`
+
+这与官方流程的差异：
+
+| 项目 | CSAD 官方 | 本项目 V2.1 |
+|---|---|---|
+| 分割图来源 | 训练好的 Segmentor（SAM+HQ-SAM+Grounded-SAM 伪标签） | DINOv2 + SLIC + 凝聚合并的组成图 |
+| 类别数 | 每类 5–6 个语义类 | 8 个码本类 + 背景 |
+| 分支 | Patch Histogram + LGST | 仅 Patch Histogram |
+| 权重 | 官方预训练 | 无权重，统计量在本项目正常数据上拟合 |
+| 评价 | 官方 MVTec LOCO 测试集 | 本项目同划分测试集 |
+
+### 6.4 结果与结论
+
+| 类别 | CSAD-PH 逻辑 AUROC | CSAD-PH 结构 AUROC | 本项目 C0 逻辑 | 本项目 C0 结构 | V1 B2 逻辑 |
+|---|---:|---:|---:|---:|---:|
+| 早餐盒 | 0.811 | 0.519 | 0.812 | 0.564 | 0.950 |
+| 果汁瓶 | 0.731 | 0.502 | 0.769 | 0.703 | 0.849 |
+| 螺丝袋 | 0.582 | 0.559 | 0.575 | 0.562 | 0.600 |
+
+结论：把 CSAD 的官方 Patch Histogram 评分器原样接到本项目的组成图上，逻辑异常分数与我们的 C0 kNN 基本相当（早餐盒几乎相同，螺丝袋略高，果汁瓶略低），并没有出现“换成先进评分器就提升”的情况。这反过来支持了 V2 的诊断：**瓶颈在组成图这一表示层，而不在评分函数**。同时，由于没有跑通 LGST 分支，不能把该结果与 CSAD 论文的 95% 级成绩直接比较。
+
+复现命令：
+
+```powershell
+python scripts/v2_fetch_csad.py          # 尝试官方权重（本网络失败）
+python scripts/v2_csad_ph.py --category breakfast_box
+```
+
+输出：`outputs/v2/<category>/experiment/csad_ph.json`、`csad_ph_predictions.csv`。

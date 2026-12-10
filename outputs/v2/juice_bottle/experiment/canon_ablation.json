@@ -1,0 +1,1694 @@
+{
+  "category": "juice_bottle",
+  "n_images": 20,
+  "threshold_raw": 1.004800396871398,
+  "threshold_canon": 1.5118536254799022,
+  "summary": {
+    "raw": {
+      "original_0": {
+        "fpr": 0.05,
+        "mean_score": -0.09989006154733733
+      },
+      "shift_x_-8": {
+        "fpr": 0.15,
+        "mean_score": 0.16240785289818782
+      },
+      "shift_x_8": {
+        "fpr": 0.1,
+        "mean_score": -0.046665886875042285
+      },
+      "shift_y_-8": {
+        "fpr": 0.05,
+        "mean_score": 0.05877549224645072
+      },
+      "brightness_0.8": {
+        "fpr": 0.2,
+        "mean_score": 0.26832438585899826
+      },
+      "brightness_1.2": {
+        "fpr": 0.05,
+        "mean_score": -0.019890555787698178
+      },
+      "rotate_-3": {
+        "fpr": 0.85,
+        "mean_score": 1.4584527328188666
+      },
+      "rotate_3": {
+        "fpr": 0.9,
+        "mean_score": 1.6701603603741817
+      },
+      "scale_0.95": {
+        "fpr": 1.0,
+        "mean_score": 2.9968941326332477
+      },
+      "scale_1.05": {
+        "fpr": 1.0,
+        "mean_score": 5.1183807231698015
+      }
+    },
+    "canon": {
+      "original_0": {
+        "fpr": 0.1,
+        "mean_score": 0.11450586848935558
+      },
+      "shift_x_-8": {
+        "fpr": 0.1,
+        "mean_score": 0.1762347608137373
+      },
+      "shift_x_8": {
+        "fpr": 0.15,
+        "mean_score": 0.1322261072376716
+      },
+      "shift_y_-8": {
+        "fpr": 0.1,
+        "mean_score": 0.1324431479872819
+      },
+      "brightness_0.8": {
+        "fpr": 0.6,
+        "mean_score": 4.0448590683949694
+      },
+      "brightness_1.2": {
+        "fpr": 0.05,
+        "mean_score": 0.15493259881294874
+      },
+      "rotate_-3": {
+        "fpr": 0.55,
+        "mean_score": 1.7834548297947967
+      },
+      "rotate_3": {
+        "fpr": 0.4,
+        "mean_score": 1.3811289501704815
+      },
+      "scale_0.95": {
+        "fpr": 0.1,
+        "mean_score": -0.033073603664140624
+      },
+      "scale_1.05": {
+        "fpr": 0.5,
+        "mean_score": 10.269604947658319
+      }
+    }
+  },
+  "records": [
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -1.1694884458372012,
+      "canon": -0.42648417694214086,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": -1.1125481120995846,
+      "canon": -0.46782447456097626,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.7970997502036574,
+      "canon": -0.5183835416088921,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -1.0855382003291179,
+      "canon": -0.3123590975172609,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.2754177899707714,
+      "canon": 1.2117602114084984,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -1.0887546580221552,
+      "canon": 0.11621363279980124,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.3009358646811906,
+      "canon": 2.3397712111207283,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": -0.26336566477403267,
+      "canon": 0.6323110388831223,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.4516233321159357,
+      "canon": -0.8892922311494446,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 5.151467205630494,
+      "canon": 23.703406828601985,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 0.6054959139248709,
+      "canon": 0.1710937177880842,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.13180330349782876,
+      "canon": 0.36578738147365464,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.8967785102388897,
+      "canon": -0.014890371726314633,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.8249365704305094,
+      "canon": 1.686235530370041,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.10482959019575847,
+      "canon": 6.403057646508172,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.5594903934194233,
+      "canon": 0.28060559432697685,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.5042221416101365,
+      "canon": 2.3145872143425485,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 3.004807561249485,
+      "canon": 0.6306808011904901,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 2.9341994113586294,
+      "canon": 0.4425922966155691,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 6.406153694058134,
+      "canon": -0.09025811106864537,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.31678517863443495,
+      "canon": 0.6182064747588807,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.008697291342476487,
+      "canon": -0.0991749017143072,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.5455349761645282,
+      "canon": 0.3003349913749819,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.06117970556271196,
+      "canon": 1.3252905424225823,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": -0.7152098076020963,
+      "canon": 9.540199833944754,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.9511497614610904,
+      "canon": 0.7464103180452555,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.4783649899475875,
+      "canon": 2.2619233745474996,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.7468034939479122,
+      "canon": 0.8280358637815655,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 2.8320876249891107,
+      "canon": -0.13620402619721347,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.5739459373804605,
+      "canon": 21.463944549888577,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.8453893172600275,
+      "canon": -0.03613888069341098,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": -0.36723161147059535,
+      "canon": -0.4656684713530149,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.8211141785553302,
+      "canon": -0.3876431683878362,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.5007967644319197,
+      "canon": -0.4203909190036804,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.164106950950829,
+      "canon": -0.47516717955700694,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.5807042429951856,
+      "canon": -0.24927545918626834,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 0.8595896449929931,
+      "canon": 0.6248848493276001,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 0.3262468938286815,
+      "canon": 1.4264823727536602,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 1.9682173781654533,
+      "canon": -0.24534726350323977,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.247621696830444,
+      "canon": 19.347801444091182,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 0.3701387342431273,
+      "canon": -1.2423596606735137,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.10782991205399856,
+      "canon": -1.1202095960419143,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": 0.9467762565434159,
+      "canon": -1.1497885886612393,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.18046015597479736,
+      "canon": -0.8957829258699495,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.5387415864602437,
+      "canon": 2.7639325714777185,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.10091004117646801,
+      "canon": -0.15193124314649364,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 0.8325505213276368,
+      "canon": 0.35340802011897954,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.8335756221665536,
+      "canon": 0.8011534522300205,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.4205568228847247,
+      "canon": -0.6187164510618762,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 5.028023898444559,
+      "canon": -0.5968677475454865,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -1.2227877649534107,
+      "canon": 0.8023334694123548,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.6222930057747882,
+      "canon": 1.7325981241569235,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.24628770478011797,
+      "canon": 1.7972948015482888,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.4830999877439713,
+      "canon": 1.2393771133202465,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": -0.24186139866368994,
+      "canon": 15.623774022575258,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.6327198250953445,
+      "canon": 0.2691837569864789,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.4512825079021614,
+      "canon": 2.0222044647506663,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.990965375610059,
+      "canon": 1.8985971523181733,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.169200625280031,
+      "canon": 0.2652955610408116,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 5.502329712670809,
+      "canon": 0.27245959099652706,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.09059059630390219,
+      "canon": 2.196064341518705,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.693388417903692,
+      "canon": 2.2791986952091206,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.37292293783051117,
+      "canon": 2.3030587091055508,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.22297006810442555,
+      "canon": 1.9409857552244147,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": -0.0963137503320646,
+      "canon": 8.98899366049614,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.12685767812351315,
+      "canon": 2.091082818255055,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.2288649234785538,
+      "canon": 3.4461089773144775,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 2.5865298746628946,
+      "canon": 2.921976836701217,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.0113447875755,
+      "canon": 1.5168762486740235,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.352397292730529,
+      "canon": 1.617108379306082,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.10934795578826471,
+      "canon": 0.04857929015754472,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 1.2086976966970988,
+      "canon": 0.24343422540887405,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.5276701106242652,
+      "canon": -0.8238946315609618,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.6064481058679837,
+      "canon": -0.015842805694447404,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.8913861266728828,
+      "canon": 11.350418249842102,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.022835535498899717,
+      "canon": -0.8413403568019404,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.597529438702145,
+      "canon": 2.5481509509396,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.7041500276779897,
+      "canon": 2.3953453167593644,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 2.2464830912793667,
+      "canon": -0.5641181295560285,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 3.804124765345072,
+      "canon": 0.2843658853131774,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 0.3343250387699014,
+      "canon": 0.17378719733122483,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": -0.5545390699451567,
+      "canon": 0.2667669351214018,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": 0.46126951152361034,
+      "canon": 0.07403082576774284,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.965588292834727,
+      "canon": 0.5803096342302249,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 1.4811186457660208,
+      "canon": 1.5624124327291844,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.21984634565799738,
+      "canon": 0.30232050446494285,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 2.1170774547640248,
+      "canon": 3.352966441501209,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.8498306798305966,
+      "canon": 2.269514588591924,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.7407377867529474,
+      "canon": 0.4167863404181146,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 5.262365516232182,
+      "canon": 0.047647890080152355,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.3123539097154076,
+      "canon": 0.5797218847742294,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": -0.028223803403817027,
+      "canon": -0.07997285516056835,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.3680644488645911,
+      "canon": -0.7362231748929393,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.49314420347220994,
+      "canon": -0.13520674374424355,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.5470719397821572,
+      "canon": 0.0789692614161008,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.3982987371944156,
+      "canon": 0.011671755569718612,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.4138481001234506,
+      "canon": 1.483409078134573,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.4547595262585085,
+      "canon": 1.2503343115330139,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.0525838588745033,
+      "canon": -0.13481224159585015,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 6.112421965623926,
+      "canon": -0.21449105043594746,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 0.2689579934109752,
+      "canon": 0.024246375972890644,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.46915314521854423,
+      "canon": 0.15119195429565008,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": 1.868144769890038,
+      "canon": 0.3684123001307896,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.3747013887902283,
+      "canon": -0.4766353310125513,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.08103901679163597,
+      "canon": 3.3826965009464027,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.8514063685284933,
+      "canon": 0.1187602396815966,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.1929655953338838,
+      "canon": 2.375632836409251,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.6771960228779066,
+      "canon": 1.4231477943544972,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.4415621710318725,
+      "canon": 0.24926553849807045,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 6.672406698395065,
+      "canon": 24.625671289605645,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 1.302754944730911,
+      "canon": 1.6588948346458507,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 1.0504256887846017,
+      "canon": 1.46142035516053,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": 1.3393313645386777,
+      "canon": 1.7632878696132328,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 1.0291357589315906,
+      "canon": 0.30386249594956205,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 1.0418932550308926,
+      "canon": 1.4595373489786323,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.5136352719225445,
+      "canon": 1.2231860894614244,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.9856777307908342,
+      "canon": 1.4160650539138637,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 3.322580239896764,
+      "canon": 1.8272026249451603,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.0782330283413684,
+      "canon": 1.6866562942568124,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 5.129081258168101,
+      "canon": 23.329372398502827,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 0.35949573843887916,
+      "canon": -0.7126343859324182,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": -0.01654240728962597,
+      "canon": -0.14056757013965102,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": 0.2670984987884553,
+      "canon": -0.3555257216710559,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.645477604263476,
+      "canon": 1.203027881551465,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.9500258334464116,
+      "canon": 6.814249321670578,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 1.3213471300255288,
+      "canon": -0.3979739349766894,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.7549352288510485,
+      "canon": 1.3421443864182825,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.8029188134797585,
+      "canon": 0.8108339052328177,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 2.0507057791670316,
+      "canon": -0.22795227629797024,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 5.281894997544856,
+      "canon": 19.156147706515434,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.059822565945124306,
+      "canon": -1.253250740536149,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": -0.740302981329972,
+      "canon": -0.17671043271322526,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.07564694276545116,
+      "canon": 0.5402694329786775,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.8127938770102672,
+      "canon": 0.0945037439589077,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": -0.4088863510073697,
+      "canon": 5.865920401772462,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.4442049382435366,
+      "canon": 0.49019279256073967,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.1054324462570704,
+      "canon": 0.9331038907035917,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 2.2634008685863556,
+      "canon": 0.5504224044632877,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 2.146841377424866,
+      "canon": 0.19070933722054179,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 6.130607959647661,
+      "canon": 0.029323463109502537,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.015006301131323785,
+      "canon": -0.3509522828611948,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.07113055106673799,
+      "canon": 0.2206540138001267,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": 0.2505062896361138,
+      "canon": 0.29686535117172996,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.017328041893762358,
+      "canon": -1.153349315696282,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": -0.3440990760286762,
+      "canon": 0.46387423969528896,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.2706683679015882,
+      "canon": -0.048918835794915974,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 2.347057207609996,
+      "canon": 1.9985260644563003,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.463404737548719,
+      "canon": 1.346461746021733,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.1751259562107705,
+      "canon": -0.4795703946154142,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.529029738249846,
+      "canon": 23.543428616785494,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 0.12906577333705216,
+      "canon": -0.020996863457245662,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.26354513837486704,
+      "canon": -0.45826139029538976,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.42384389583129545,
+      "canon": -0.02567954774889017,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.9345508134823767,
+      "canon": -0.4723638570143798,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 0.08664100720851575,
+      "canon": 0.28170682256528834,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.5770469656434455,
+      "canon": 0.2657308761134959,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 2.0394788313528274,
+      "canon": 0.8053252289339787,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.1436111250657175,
+      "canon": 1.9951898142538838,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.440484128675224,
+      "canon": -0.40582806940177873,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.018134982710289,
+      "canon": 0.7087434300872297,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.46642553373472584,
+      "canon": 0.209927360101216,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.6766882726802517,
+      "canon": -0.7955858151301569,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": 0.3777322799432783,
+      "canon": -0.6171635385372417,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.7183834232352426,
+      "canon": -0.4842248114340436,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 1.4878419746377245,
+      "canon": -0.049616808469903476,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.05703313159840667,
+      "canon": -1.0115848545264736,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.2844731611602695,
+      "canon": 1.8908537042543925,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.1792144895100671,
+      "canon": 0.33898499594534176,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.7136150194483153,
+      "canon": -0.6381536142424182,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.818509853992893,
+      "canon": 23.656100630728787,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.45277263016282465,
+      "canon": -0.50810919416405,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": -0.27213504213076306,
+      "canon": -0.6529482178614012,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.2826006942440191,
+      "canon": -1.220936789353399,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": -0.773634656992466,
+      "canon": -1.1126295834942423,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": -0.9526818214345198,
+      "canon": 3.7214639272715018,
+      "raw_ng": false,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.2905988443263297,
+      "canon": -0.5329488919701832,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 0.8934251100922248,
+      "canon": 0.8846935509339106,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.080887493863433,
+      "canon": 1.666847827349672,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 2.996926790888053,
+      "canon": -0.6558785524454547,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.726665411279666,
+      "canon": -0.26026429409774593,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": -0.7198472979446139,
+      "canon": -0.38130051351539407,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 1.020111731488743,
+      "canon": 1.1145525919722772,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.27612205014889285,
+      "canon": 0.39001921790446525,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.439162307237727,
+      "canon": -0.5760797012349622,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": 1.141580975892749,
+      "canon": 1.6508418321058067,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": 0.07564880108564219,
+      "canon": 0.16281272264709212,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.4579257811588007,
+      "canon": 2.162954185347222,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.9601780347941147,
+      "canon": 0.11865419301692831,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 2.4136014201374585,
+      "canon": -0.32717931128561173,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 4.894876772620336,
+      "canon": 23.508422049298836,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "original",
+      "value": 0,
+      "raw": 0.4125821296087976,
+      "canon": 0.739489122101648,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": -8,
+      "raw": 0.015915930749642565,
+      "canon": 0.1460146646467929,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_x",
+      "value": 8,
+      "raw": -0.8104905081128851,
+      "canon": 0.6610777193067424,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "shift_y",
+      "value": -8,
+      "raw": 0.260987891895478,
+      "canon": 0.33013535443423697,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 0.8,
+      "raw": -0.6661547705582108,
+      "canon": 0.2581570705224098,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "brightness",
+      "value": 1.2,
+      "raw": -0.2223696649871549,
+      "canon": 0.2544544517493618,
+      "raw_ng": false,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": -3,
+      "raw": 1.3234179762404943,
+      "canon": 1.1123831124272514,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "rotate",
+      "value": 3,
+      "raw": 1.275511991402147,
+      "canon": 2.490401963083753,
+      "raw_ng": true,
+      "canon_ng": true
+    },
+    {
+      "condition": "scale",
+      "value": 0.95,
+      "raw": 3.6537522620638008,
+      "canon": -0.10660112865445533,
+      "raw_ng": true,
+      "canon_ng": false
+    },
+    {
+      "condition": "scale",
+      "value": 1.05,
+      "raw": 5.725555105840712,
+      "canon": 1.2600360034027829,
+      "raw_ng": true,
+      "canon_ng": false
+    }
+  ]
+}
