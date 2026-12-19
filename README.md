@@ -14,7 +14,7 @@
 
 ~~~powershell
 python -m pip install -r requirements-audit.txt
-python scripts/compare_predictions.py
+python scripts/evaluation/compare_predictions.py
 ~~~
 
 脚本按产品、测试类型和图像编号配对预测。每类分别计算正常对逻辑异常、正常对结构异常的图像级 AUROC，再对四类等权平均。
@@ -33,7 +33,7 @@ python scripts/compare_predictions.py
 已有本地环境、数据和各类检查点时，直接运行下列命令，打开 [本机演示页面](http://127.0.0.1:8765)。选择对应产品后可以载入样本或上传图像。
 
 ~~~powershell
-python scripts/run_demo_v2.py
+python scripts/demo/run_demo_v2.py
 ~~~
 
 ![早餐盒检测系统与各分支结果](outputs/acceptance/final_system.png)
@@ -46,20 +46,20 @@ python scripts/run_demo_v2.py
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python scripts/download_weights.py
+python scripts/data/download_weights.py
 $categories = 'splicing_connectors','screw_bag','breakfast_box','juice_bottle'
 foreach ($category in $categories) {
-    python scripts/v2_download.py --category $category
-    python scripts/v2_prepare.py --category $category
-    python scripts/v2_fit.py --category $category
-    python scripts/v2_evaluate.py --category $category
-    python scripts/v2_localize.py --category $category
+    python scripts/data/v2_download.py --category $category
+    python scripts/training/v2_prepare.py --category $category
+    python scripts/training/v2_fit.py --category $category
+    python scripts/experiments/v2_evaluate.py --category $category
+    python scripts/experiments/v2_localize.py --category $category
 }
 python -m pytest tests -q
-python scripts/validate_final_demo.py
+python scripts/demo/validate_final_demo.py
 ~~~
 
-[数据下载脚本](scripts/v2_download.py) 固定镜像版本并核对哈希。重新评价会写入 outputs/v2 下对应类别的实验目录。根目录的 run_all.ps1 保留早期接线连接器单类实验流程。
+[数据下载脚本](scripts/data/v2_download.py) 固定镜像版本并核对哈希。重新评价会写入 outputs/v2 下对应类别的实验目录。根目录的 run_all.ps1 保留早期接线连接器单类实验流程。
 
 ## 从检测差异到最终选型
 
@@ -89,7 +89,7 @@ V4 在相同区域标签内比较深度特征，尝试保留面积和数量统�
 
 ![CSAD分支对照](outputs/csad_full/branch_comparison.png)
 
-[CSAD](https://github.com/Tokichan/CSAD) 使用官方权重完成 1,494 张验证和测试图的推理。官方训练代码包含按测试 AUROC 选择检查点的流程，公开权重缺少完整训练记录，比较仅作外部参考。沿用源码版本 d46cf85，置于 work/third_party/CSAD，官方各类权重放在其 ckpt/pytorch_models 下。安装 timm==1.0.32 后运行 python scripts/csad_full_inference.py。脚本会跳过已有记录，完整重跑需先另存并移走对应的预测 CSV。
+[CSAD](https://github.com/Tokichan/CSAD) 使用官方权重完成 1,494 张验证和测试图的推理。官方训练代码包含按测试 AUROC 选择检查点的流程，公开权重缺少完整训练记录，比较仅作外部参考。沿用源码版本 d46cf85，置于 work/third_party/CSAD，官方各类权重放在其 ckpt/pytorch_models 下。安装 timm==1.0.32 后运行 python scripts/csad/csad_full_inference.py。脚本会跳过已有记录，完整重跑需先另存并移走对应的预测 CSV。
 
 ## 代码与实验记录
 
@@ -97,7 +97,7 @@ V4 在相同区域标签内比较深度特征，尝试保留面积和数量统�
 |---|---|
 | [src](src) · [demo](demo) | 算法、按类加载模型、网页及推理接口 |
 | [最终配置](configs/final_method.json) | B1 主判定及辅助分支 |
-| [V3 复算](scripts/v3_verify.py) | 使用已保存的验证和测试分数计算融合结果 |
+| [V3 复算](scripts/experiments/v3_verify.py) | 使用已保存的验证和测试分数计算融合结果 |
 | [V4 诊断](outputs/v4/diagnostics) | v4_diagnostics.py 和 v4_figures.py 分析分支互补性 |
 | [V4 特征](outputs/v4/features) | v4_representation.py 生成四类区域特征与表示消融 |
 | [V4 评价](outputs/v4/results) | v4_evaluate.py 调用 [区域记忆模型](src/v4_memory.py)，生成逐图分数、配对区间和敏感性结果 |
@@ -106,11 +106,11 @@ V4 在相同区域标签内比较深度特征，尝试保留面积和数量统�
 V4 的三个子目录分别对应诊断、特征提取和评价。重新提取区域特征需要 V2 缓存及 [LogiCo](https://github.com/cnulab/LogiCo) 源码 ac724ff，放在 work/third_party/LogiCo。仅调用元件原型池化和空间回填函数。已有各类区域特征缓存时可直接运行评价。
 
 ~~~powershell
-python scripts/v3_verify.py
-python scripts/v4_diagnostics.py
-python scripts/v4_figures.py
-python scripts/v4_representation.py
-python scripts/v4_evaluate.py
+python scripts/experiments/v3_verify.py
+python scripts/experiments/v4_diagnostics.py
+python scripts/figures/v4_figures.py
+python scripts/experiments/v4_representation.py
+python scripts/experiments/v4_evaluate.py
 ~~~
 
 图像来源为 [MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad)，许可为 CC BY-NC-SA 4.0。图中分割、标注叠加及热图用于课程实验分析。

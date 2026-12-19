@@ -52,13 +52,13 @@
     "src/metrics.py": "c967bd2db9e201522f4e8638b88a4b0fb1f364b7468924cc007a9c00354c64a0",
     "src/pipeline.py": "8c2d5bcd65d85b76fbc31871482f7149620fa0f3a63995621b1aea3c78d7da70",
     "src/traditional.py": "c41ab44adf3cbdbfedcfd92bc2e76257d39a189b1a53b2159d53317ad88be15e",
-    "scripts/download_data.py": "9427ce0c6b63a8b15c91062dbbe0be5f7f054d0211f03fa08a8e18f62e648161",
-    "scripts/download_weights.py": "80dd2070d02f87413175bb22b1ccd206ebbd713e42f1604f58231b9d4190ab7e",
-    "scripts/evaluate_localization.py": "b2f02ffe5c4e437eb4766601f4b900eaa385d757916ffa6e0b5a6b0523ce42fd",
-    "scripts/extract_features.py": "08c7ab41a43865c3c9b6988b952e60172c3642e07bbf8e48d6d5c98935a9c28f",
-    "scripts/fit_models.py": "7e939cc3e443755eaef2bcfeb5725292a6e6343334b0c12c494f71542067d754",
-    "scripts/inspect_dataset.py": "2a01dfd4dc67629bafdca60744d740e61cc00316b047a5d3608c3688c73f3ab6",
-    "scripts/run_experiment.py": "6b22cb549a7aa578c90aefbf2657e4deae8730ac307419cf1fb4752216a8a5fb"
+    "scripts/data/download_data.py": "9427ce0c6b63a8b15c91062dbbe0be5f7f054d0211f03fa08a8e18f62e648161",
+    "scripts/data/download_weights.py": "80dd2070d02f87413175bb22b1ccd206ebbd713e42f1604f58231b9d4190ab7e",
+    "scripts/experiments/evaluate_localization.py": "b2f02ffe5c4e437eb4766601f4b900eaa385d757916ffa6e0b5a6b0523ce42fd",
+    "scripts/training/extract_features.py": "08c7ab41a43865c3c9b6988b952e60172c3642e07bbf8e48d6d5c98935a9c28f",
+    "scripts/training/fit_models.py": "7e939cc3e443755eaef2bcfeb5725292a6e6343334b0c12c494f71542067d754",
+    "scripts/data/inspect_dataset.py": "2a01dfd4dc67629bafdca60744d740e61cc00316b047a5d3608c3688c73f3ab6",
+    "scripts/experiments/run_experiment.py": "6b22cb549a7aa578c90aefbf2657e4deae8730ac307419cf1fb4752216a8a5fb"
   },
   "statement": "No test labels, masks, test image inspection, or test metrics used for model/threshold selection."
 }
