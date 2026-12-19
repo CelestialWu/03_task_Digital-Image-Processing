@@ -1,9 +1,9 @@
 {
   "category": "splicing_connectors",
-  "total": 732,
-  "new": 692,
-  "skipped": 40,
-  "seconds": 760.7247697999992,
+  "total": 312,
+  "new": 312,
+  "skipped": 0,
+  "seconds": 172.81387429999995,
   "config": {
     "working": [
       448,

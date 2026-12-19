@@ -1,0 +1,35 @@
+{
+  "category": "breakfast_box",
+  "split": "logical",
+  "stem": "000",
+  "verdict": {
+    "status": "NG",
+    "rule": "B1 分数超过本类别正常验证阈值即 NG",
+    "method": "B1",
+    "primary_score": 13.47250894626538,
+    "primary_threshold": 0.9889668786206824,
+    "appearance_score": 4.4450178925307595,
+    "appearance_ng": true,
+    "logic_score": 8.038344922109665,
+    "logic_ng": false,
+    "fused_score": 7.093215095117789,
+    "fused_ng": true,
+    "suspect": {
+      "label": 2,
+      "bbox": [
+        18,
+        9,
+        189,
+        177
+      ],
+      "components": 1,
+      "area_frac": 0.3526
+    },
+    "reasons": [
+      "centroid[3].x",
+      "rel[2,4].adj",
+      "rel[4,7].adj"
+    ]
+  },
+  "capture": "Actual API inference response rendered by original HTML render function in headless Edge; no manual GUI claim"
+}

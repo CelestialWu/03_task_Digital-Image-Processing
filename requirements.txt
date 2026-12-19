@@ -14,3 +14,7 @@ uvicorn==0.41.0
 requests==2.32.3
 pytest==8.4.2
 opencv-python-headless==4.10.0.84
+
+scikit-image==0.25.2
+
+httpx==0.28.1

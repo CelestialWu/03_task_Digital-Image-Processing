@@ -1,0 +1,19 @@
+{
+  "rows": 1494,
+  "unique_and_count_checks": "passed",
+  "metric_recalculation": "passed",
+  "macro": {
+    "logical_anomalies": {
+      "CSAD": 0.9713791369654051,
+      "PH": 0.9208024971878109,
+      "LGST": 0.8541292904926296
+    },
+    "structural_anomalies": {
+      "CSAD": 0.9351351269637117,
+      "PH": 0.788087885425389,
+      "LGST": 0.9151891762607656
+    }
+  },
+  "training_split_overlap": "not yet verified",
+  "inference": "official pretrained weights; full forward; CPU; no detector retraining"
+}

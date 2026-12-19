@@ -1,0 +1,21 @@
+{
+  "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+  "executable": "D:\\python\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "actual_modules": {
+    "opencv": "4.10.0",
+    "pillow": "13.0.0",
+    "torch": "2.9.1+cpu"
+  },
+  "metadata": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "scikit-learn": "1.6.1",
+    "scikit-image": "0.25.2",
+    "httpx": "0.28.1",
+    "opencv-python-headless": "4.11.0.86",
+    "Pillow": "13.0.0"
+  },
+  "cuda": false,
+  "note": "module and package metadata may differ due to existing environment; original requirements retained separately"
+}

@@ -1,9 +1,4 @@
-# 项目进度入口
+# 项目维护记录
 
-2026-12-03：已完成数据审计、传统与深度两条真实运行路线、三种子测试、消融与参数/鲁棒性分析、定位、实时演示及报告/PPT整理。
-
-持续维护的详细记录：[docs/progress.md](docs/progress.md)。
-
-任务书：[PROJECT_SPECIFICATION.md](PROJECT_SPECIFICATION.md)。
-
-所有不足和待本人完成事项：[docs/limitations.md](docs/limitations.md)。
+当前主方案为 B1。运行说明与实验结果见 [README](README.md)。V4 的诊断、四类特征和修正评估集中在 outputs/v4 下。
+本次整理通过 9 项单元测试，并从逐图记录复算 B1、M0、V4 和 CSAD。原始运行日志与哈希保留采集时的文件名。

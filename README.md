@@ -1,132 +1,116 @@
-# 工业装配逻辑异常检测与可解释定位
+# 工业装配中的逻辑异常检测
 
-北京交通大学《数字图像处理》实验四。两套独立算法、真实数据评价、可解释定位和本地实时演示。
+一袋螺丝里的每个零件都完好，数量却可能不对。这个项目用正常产品图像建立参考，分别检查局部外观和整体组成，研究哪些装配错误能从图像中识别出来。
 
-## V2 升级（2026-12）
+实验使用 MVTec LOCO AD 的接线连接器、螺丝袋、早餐盒和果汁瓶。四类共用冻结的 DINOv2 骨干，各自建立正常特征库和判定阈值。演示系统使用 **B1** 判定，元件区域与关系图辅助检查。
 
-V1 只完成接线连接器。V2 在保留 V1 的前提下：
+![接线连接器的原图、前景、元件组成、区域关系和异常热图](outputs/v2/splicing_connectors/figures/case_logical_000.png)
 
-- 扩展到 MVTec LOCO AD 四个类别（接线连接器、螺丝袋、早餐盒、果汁瓶）；
-- 模块一：前景提取 + 产品规范化，修复 V1 "平移 8 像素误报 40%" 的成像敏感问题；
-- 模块二：借鉴 CSAD/SALAD，实现 DINOv2 组成图 + 超像素合并 + 元件属性/显式关系 + 正常样本库 kNN；
-- 模块三：传统与深度分数在正常验证集上标定后融合；
-- 更新交互演示、报告、PPT 与学习指南。
+上图展示接线连接器的分析过程。颜色表示自动划分的区域，连线表示空间关系。右侧热图用于比较不同分支，不能单凭连线推断电气连接是否正确。
 
-V2 结论（详见 `docs/v2_experiment_results.md` 与报告）：
+## 快速核对结果
 
-- 模块一带来明确鲁棒性收益：接线连接器 −8 像素误报率 40% → 5%，旋转 3° 100% → 5–10%，尺度 0.95 95% → 10%。
-- 元件组成模型（C0）逻辑异常四类别平均 AUROC 0.711，低于 V1 视觉簇关系 B2 的 0.801；几何/关系描述子（C1/C2）进一步下降。这是一个如实报告的负向结果，原因在报告中逐条分析。
-- 通用传统方案 T1 逻辑平均 0.735，说明经典方法仍有跨场景价值。
-- 三分支融合 F_all 逻辑平均 0.805，与 B2 基本持平。
+在项目根目录使用 Python 3.12。只核对已保存的预测时，运行以下命令即可。
 
-V2 阅读顺序：
+~~~powershell
+python -m pip install -r requirements-audit.txt
+python scripts/compare_predictions.py
+~~~
 
-1. `deliverables/report_v2/实验四_工业逻辑异常检测报告_V2.docx` / `.pdf`
-2. `deliverables/presentation_v2/实验四_工业逻辑异常检测汇报_V2.pptx`
-3. `docs/v2_learning_guide.md`：面向本科生的项目学习指南
-4. `docs/v2_literature_review.md`、`docs/v2_method_design.md`、`docs/v2_experiment_results.md`
+脚本按产品、测试类型和图像编号配对预测。每类分别计算正常对逻辑异常、正常对结构异常的图像级 AUROC，再对四类等权平均。
 
-### V2.1 针对性补充（2026-12）
+| 方法 | 逻辑 AUROC | 结构 AUROC |
+|---|---:|---:|
+| B1 · 局部近邻与全局视觉簇占比 | 80.64% | 83.00% |
+| M0 · B1 与元件组成等权融合 | 80.28% | 79.66% |
+| V4 · B1 与同标签区域记忆融合 | 80.19% | 81.72% |
+| CSAD · 官方预训练权重，外部对照 | 97.14% | 93.51% |
 
-- **实际运行 CSAD 官方关键模块**：克隆 `Tokichan/CSAD`（commit `d46cf85`，Apache-2.0），运行其 `FixedPatchClassDetector`（Patch Histogram 分支）。完整 842MB 官方权重因 Google Drive SSL/超时未跑通，已如实记录。
-- **模块二失败原因复核**：合并阈值 τ=0/0.15/0.30 对照 + “细粒度视觉簇 + 元件”双层特征。双层特征使早餐盒逻辑 0.812→0.841、果汁瓶 0.769→0.809；合并程度影响小且随类别变化。
-- **模块一独立消融**：同一模型只切换是否规范化，尺度 0.95 误报率 1.00→0.10，旋转 3° 1.00/0.90→0.40/0.40；亮度问题仍在。
-- **四场景工业需求与成功/失败案例**、**T1 课程知识对应与中间图**、**演示 OK/NG 面板**已加入报告/PPT/指南。
+本地镜像共有 1,406 张正常训练图、236 张正常验证图和 1,258 张测试图。测试集包含 437 张正常图、470 张逻辑异常图和 351 张结构异常图。每类以正常验证分数的第 95 百分位为阈值，严格超过阈值时报警。B1 误报 33 张，检出逻辑异常 247 张、结构异常 213 张。
 
-详见 [`docs/v2.1_update.md`](docs/v2.1_update.md)。
+## 启动四类检测系统
 
-V2 演示：
+已有本地环境、数据和各类检查点时，直接运行下列命令，打开 [本机演示页面](http://127.0.0.1:8765)。选择对应产品后可以载入样本或上传图像。
 
-```powershell
-.\.venv\Scripts\python.exe scripts\run_demo_v2.py
-# 浏览器打开 http://127.0.0.1:8765
-```
+~~~powershell
+python scripts/run_demo_v2.py
+~~~
 
-V2 复现：`scripts/v2_download.py` → `v2_prepare.py` → `v2_fit.py` → `v2_evaluate.py` → `v2_localize.py` → `v2_robustness.py` → `v2_tables.py` → `v2_figures.py`。均需 `--category` 参数（`v2_tables`/`v2_figures` 可选）。
+![早餐盒检测系统与各分支结果](outputs/acceptance/final_system.png)
 
-## V1 已完成结果
+## 从原图建立正常模型
 
-固定镜像Splicing Connectors：360正常训练、60正常验证、312测试；193异常掩膜。逐文件哈希与目录审计通过，无损坏、跨划分重复或缺失掩膜。
+首次运行时，在 Windows PowerShell 中创建环境。数据、权重和中间特征均在本地准备。已有数据时可跳过循环中的下载步骤，目录应为 data/raw/产品类别/train、validation、test 和 ground_truth。
 
-|方法（seed42）|全部AUROC|逻辑AUROC|结构AUROC|
-|---|---:|---:|---:|
-|A0中位RGB模板|68.80%|69.77%|67.56%|
-|A1传统数量属性|83.21%|86.13%|79.50%|
-|A2传统组成与关系|84.88%|94.30%|72.91%|
-|B0 PatchCore-R18变体|70.00%|61.15%|81.25%|
-|B1 DINO局部与组成|77.48%|79.01%|75.53%|
-|B2 DINO局部、组成与关系|78.53%|80.33%|76.25%|
-
-B2三随机种子逻辑AUROC：79.46%±0.92%。seed42对B1增益的配对区间跨零。详细分析在报告，所有不足集中在[docs/limitations.md](docs/limitations.md)。
-
-## 阅读顺序
-
-1. `deliverables/report/实验四_工业逻辑异常检测报告.docx`及PDF：完整报告。
-2. `deliverables/presentation/实验四_工业逻辑异常检测汇报.pptx`：19页汇报及逐页备注。
-3. `deliverables/guides/`：讲解稿、演示与提交检查、迁移说明。
-4. `docs/defense_qa.md`：原理与答辩准备。
-5. `PROJECT_SPECIFICATION.md`、`docs/progress.md`和`docs/decisions.md`：目标及真实过程。
-
-## 快速启动
-
-从项目根目录运行（Windows PowerShell）：
-
-```powershell
-.\.venv\Scripts\python.exe scripts\run_demo.py
-```
-
-浏览器打开`http://127.0.0.1:8764`。图像上传后实际计算，不播放预设截图；第一次推理含模型冷启动。仅监听本机。
-
-## 从零复现
-
-需要Python3.12，约32GB内存，至少8GB可用项目空间；本轮CPU即可运行。单独建模/评价为分钟级，首次下载约1.52GB图像及约135MB模型，耗时由网络决定。
-
-```powershell
-.\run_all.ps1 -Install -Download -Full
-```
-
-`-Install`创建本项目venv并安装CPU依赖；`-Download`核验并补全固定版本数据/权重；`-Full`包括预注册参数和成像压力实验。现有完整环境可省略`-Install`，现有完整数据可省略`-Download`。脚本遇到失败立即停止。报告/PPT构建使用Codex提供的文档Python或安装python-docx与python-pptx后运行`scripts/build_deliverables.py`；Windows渲染脚本使用本机Office文件导出API，不上传文档。
-
-分步命令与参数：
-
-```powershell
-python scripts/download_data.py
+~~~powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 python scripts/download_weights.py
-python scripts/inspect_dataset.py
-python scripts/extract_features.py --kind dino
-python scripts/extract_features.py --kind resnet
-python scripts/fit_models.py --method traditional
-python scripts/fit_models.py --method resnet
-python scripts/fit_models.py --method dino --seed 42
-python scripts/run_experiment.py --seed 42
-python scripts/evaluate_localization.py
+$categories = 'splicing_connectors','screw_bag','breakfast_box','juice_bottle'
+foreach ($category in $categories) {
+    python scripts/v2_download.py --category $category
+    python scripts/v2_prepare.py --category $category
+    python scripts/v2_fit.py --category $category
+    python scripts/v2_evaluate.py --category $category
+    python scripts/v2_localize.py --category $category
+}
 python -m pytest tests -q
-```
+python scripts/validate_final_demo.py
+~~~
 
-分步运行时`python`应指向本项目虚拟环境。三个种子、敏感性模型和图表的完整顺序见`run_all.ps1`。
+[数据下载脚本](scripts/v2_download.py) 固定镜像版本并核对哈希。重新评价会写入 outputs/v2 下对应类别的实验目录。根目录的 run_all.ps1 保留早期接线连接器单类实验流程。
 
-## 数据、监督与评价
+## 从检测差异到最终选型
 
-数据官方来源：[MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad)。下载固定HF镜像Rafa612/mvtec_loco revision839fee8178c10d2e50afddc671238ba85d9975d9；文件清单、Git/LFS哈希在`data/source_manifest.json`。许可CC BY-NC-SA4.0。正常训练/验证比论文354/59多6/1张，本结果标注实际镜像协议，不作为论文原划分精确复现。
+### 传统方法能发现什么
 
-训练正常样本拟合模板、记忆和码本；正常验证集标定分数和95%阈值；测试标签和掩膜只进入评价。预训练DINOv2与ResNet18全部冻结，深度方案不使用传统掩膜或人工元件标签。PatchCore-R18是记录差异的变体。图像AUROC/AP精确计算；像素指标和sPRO为全原图4096-bin近似独立实现，尚未与官方评价器核验。
+对固定机位的接线连接器，颜色分割和连通域分析可以估计夹口数量、导线占比和接入高度。加入入口位置约束后，逻辑 AUROC 从 86.13% 升至 94.30%。换成形状和布局差异较大的产品，统一的几何规则更难定义。
 
-原始区域与非零缺陷编码保留，逻辑/结构分组沿用官方目录。可见邻近不等于电气导通，视觉簇不等于真实实例，夹口计数是几何估计。
+![传统方法的颜色分割和区域测量](outputs/v2/figures/fig_t1_pipeline.png)
 
-## 产物与追溯
+![四类产品的逻辑和结构异常检测结果](outputs/v2/figures/fig_cross_category.png)
 
-- `outputs/audit/`：清单、计数、尺寸、完整性、正常与测试样本图。
-- `outputs/checkpoints/`：真实拟合模型（不进入Git）。
-- `outputs/features/`：冻结特征缓存（不进入Git，FP16存储/FP32计算）。
-- `outputs/experiments/`：验证标定、逐样本预测、证据JSON、图像与定位指标、运行记录；大热图不进入Git。
-- `outputs/extensions/`：参数敏感性与成像压力逐样本记录。
-- `outputs/figures/`：300DPI PNG、矢量PDF、图表来源清单和实际演示截图。
-- `configs/frozen_protocol.json`：第一次测试前保存的协议和代码哈希。
+### 元件分支能补回哪些漏检
 
-测试后只修正在线FP32特征与离线FP16缓存之间的数值一致性，模型、阈值、评分与离线测试指标未改变；HTTP一致性检查另存日志。没有针对错误案例重新调参。
+在 470 张逻辑异常图中，B1 和 C0 共同检出 106 张，只有 B1 检出 141 张，只有 C0 检出 30 张，其余 193 张均漏检。C0 单独检出的样本中有 19 张来自螺丝袋。这促使我们测试分数融合。等权融合同时改变其他样本的排序，最终 M0 的逻辑 AUROC 比 B1 低 0.37 个百分点。
 
-## 迁移与个人提交
+![互补检出与验证阈值波动](outputs/acceptance/complementarity_stability.png)
 
-整体复制本文件夹至移动硬盘，保留`data/`和`outputs/checkpoints/`；venv在新路径重建，方法见`deliverables/guides/migration.md`。大数据、权重、venv、缓存不上传Git，代码、配置、结果和整理材料保存在用户指定仓库。
+### 区域记忆是否改善结果
 
-姓名学号由本人填写；按讲稿录制腾讯会议视频。实验一至三保持原样，本项目不声称已经完成录制或最终课程邮箱提交。
+V4 在相同区域标签内比较深度特征，尝试保留面积和数量统计丢失的细节。修正未知标签处理后，果汁瓶逻辑 AUROC 从 86.31% 提高到 92.28%，其他三类下降。四类逻辑和结构差值的配对重抽样区间均跨过零，因此系统保留 B1。测试样本已多次用于分析，这些结果属于探索性复核。
+
+![区域记忆与基线对比](outputs/v4/results/comparison.png)
+
+### CSAD 的两条分支
+
+分块直方图 PH 检查区域组成，师生网络 LGST 检查视觉差异。螺丝袋逻辑异常上 PH 更强，果汁瓶结构异常上 LGST 更强。完整模型在两项宏平均上均超过各独立分支。
+
+![CSAD分支对照](outputs/csad_full/branch_comparison.png)
+
+[CSAD](https://github.com/Tokichan/CSAD) 使用官方权重完成 1,494 张验证和测试图的推理。官方训练代码包含按测试 AUROC 选择检查点的流程，公开权重缺少完整训练记录，比较仅作外部参考。沿用源码版本 d46cf85，置于 work/third_party/CSAD，官方各类权重放在其 ckpt/pytorch_models 下。安装 timm==1.0.32 后运行 python scripts/csad_full_inference.py。脚本会跳过已有记录，完整重跑需先另存并移走对应的预测 CSV。
+
+## 代码与实验记录
+
+| 入口 | 用途 |
+|---|---|
+| [src](src) · [demo](demo) | 算法、按类加载模型、网页及推理接口 |
+| [最终配置](configs/final_method.json) | B1 主判定及辅助分支 |
+| [V3 复算](scripts/v3_verify.py) | 使用已保存的验证和测试分数计算融合结果 |
+| [V4 诊断](outputs/v4/diagnostics) | v4_diagnostics.py 和 v4_figures.py 分析分支互补性 |
+| [V4 特征](outputs/v4/features) | v4_representation.py 生成四类区域特征与表示消融 |
+| [V4 评价](outputs/v4/results) | v4_evaluate.py 调用 [区域记忆模型](src/v4_memory.py)，生成逐图分数、配对区间和敏感性结果 |
+| [CSAD 记录](outputs/csad_full) | 预测、分支结果、案例及权重来源 |
+
+V4 的三个子目录分别对应诊断、特征提取和评价。重新提取区域特征需要 V2 缓存及 [LogiCo](https://github.com/cnulab/LogiCo) 源码 ac724ff，放在 work/third_party/LogiCo。仅调用元件原型池化和空间回填函数。已有各类区域特征缓存时可直接运行评价。
+
+~~~powershell
+python scripts/v3_verify.py
+python scripts/v4_diagnostics.py
+python scripts/v4_figures.py
+python scripts/v4_representation.py
+python scripts/v4_evaluate.py
+~~~
+
+图像来源为 [MVTec LOCO AD](https://www.mvtec.com/research-teaching/datasets/mvtec-loco-ad)，许可为 CC BY-NC-SA 4.0。图中分割、标注叠加及热图用于课程实验分析。

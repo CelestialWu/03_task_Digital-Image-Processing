@@ -1,0 +1,29 @@
+{
+  "official_repository": "https://github.com/Tokichan/CSAD",
+  "zip_bytes": 841601932,
+  "inference": "full official PyTorch forward, CPU, no retraining",
+  "normal_threshold": "per-category validation quantile 0.95; strict greater",
+  "checkpoint_selection_audit": "official CSAD.py uses test AUROC for best checkpoint; released checkpoint history unavailable",
+  "sources": {
+    "CSAD.py": "aec39f24953ad9becffca2af815631585d6b78e75d69f80f49f118768dab4776",
+    "export_model.py": "1ea44f5cc258c0787480bc2ac8e4b9a9a1db422ec855617a30a2bd6e6d760c4b",
+    "data_loader.py": "51ee2d457181be8f622d91db482a49acfb58913bb4dea09ef69cd6212de50131",
+    "models/onnx_model.py": "74a3061bc2370fad4377b47d6ba3dbac0dc48b8d8200e366efc7a7e4ca8d2088"
+  },
+  "official_commit": "d46cf856b99bf056088b5f510fd984e04813583a",
+  "weights": {
+    "breakfast_box": "45b43b08d1ffd24c30507b2a8c739485da65677a1a33f1815fa1020ab2223b39",
+    "juice_bottle": "6a7e3ee01869b1579d389fb8f30cf7677d477ae54ff14bd9b76fa71ef4080814",
+    "screw_bag": "1c93be937672004dc6ecc66f5c010e84dfc05f7b35e0905882cb035c359aab68",
+    "splicing_connectors": "cb4ac94bfd26af16f762829e054a178526979586803153497427e683632ad239"
+  },
+  "zip_sha256": "6bf86eb016baec5ff4b95f395df0e1a305475d3dd0ca65bbd40814d93a9202ab",
+  "environment": {
+    "torch": "2.9.1",
+    "torchvision": "0.24.1",
+    "timm": "1.0.32",
+    "numpy": "1.26.4",
+    "scikit-learn": "1.6.1",
+    "Pillow": "13.0.0"
+  }
+}

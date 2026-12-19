@@ -1,0 +1,17 @@
+{
+  "method": "B1",
+  "reason": "no stable corrected V4 improvement; avoid per-category routing selected from known test",
+  "B1": {
+    "logical": 0.8064362714845121,
+    "structural": 0.8299994896778833
+  },
+  "V4": {
+    "logical": 0.8018756742594955,
+    "structural": 0.8171696809770581
+  },
+  "limitations": [
+    "known benchmark already analysed",
+    "no full LogiCo inference",
+    "no retraining variability estimate"
+  ]
+}

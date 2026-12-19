@@ -1,0 +1,10 @@
+[
+  {
+    "path": "data/raw/breakfast_box/test/good/023.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/breakfast_box/test/structural_anomalies/010.png",
+    "score_difference": 3.552713678800501e-15
+  }
+]

@@ -1,0 +1,17 @@
+﻿category,split,unknown_images,unknown_labels
+breakfast_box,validation,0,0
+breakfast_box,test_good,0,0
+breakfast_box,logical,0,0
+breakfast_box,structural,0,0
+juice_bottle,validation,0,0
+juice_bottle,test_good,0,0
+juice_bottle,logical,6,6
+juice_bottle,structural,1,1
+screw_bag,validation,0,0
+screw_bag,test_good,0,0
+screw_bag,logical,0,0
+screw_bag,structural,0,0
+splicing_connectors,validation,0,0
+splicing_connectors,test_good,0,0
+splicing_connectors,logical,2,2
+splicing_connectors,structural,0,0

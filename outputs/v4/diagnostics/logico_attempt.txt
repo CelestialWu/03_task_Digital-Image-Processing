@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\Z-BANK\�γ�\������\����ͼ����\ʵ��\ʵ����\work\third_party\LogiCo\evaluation.py", line 9, in <module>
+    from easydict import EasyDict
+ModuleNotFoundError: No module named 'easydict'

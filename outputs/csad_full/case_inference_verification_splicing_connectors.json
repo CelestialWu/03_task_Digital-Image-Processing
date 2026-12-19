@@ -1,0 +1,18 @@
+[
+  {
+    "path": "data/raw/splicing_connectors/test/logical_anomalies/057.png",
+    "score_difference": 2.842170943040401e-14
+  },
+  {
+    "path": "data/raw/splicing_connectors/test/structural_anomalies/027.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/splicing_connectors/test/good/107.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/splicing_connectors/test/structural_anomalies/052.png",
+    "score_difference": 0.0
+  }
+]

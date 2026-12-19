@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "outputs\\v2\\breakfast_box\\experiment\\validation_scores.csv": "2bf1dee2de84177fcee14329e6ffbf5a335cf47820af52befaf9088066fe6670",
+    "outputs\\v2\\breakfast_box\\experiment\\predictions.csv": "fdc7989d0baea6cb1b7198722b9d1d3ed32a873bcc64aeddc01c2f9613e24b33",
+    "outputs\\v2\\juice_bottle\\experiment\\validation_scores.csv": "f9842c00b0d5e5da701df38ec96f727f124af28ef5e27ef53e044ebe9559ff71",
+    "outputs\\v2\\juice_bottle\\experiment\\predictions.csv": "aa58fd2aa2c831b5659c44d1bab0958f63c6a5b53cd869f5a8b73fc74c6ba884",
+    "outputs\\v2\\screw_bag\\experiment\\validation_scores.csv": "d513dced25f199677f00ef190f69b950d4751054813c10bae4bf91d19b17601f",
+    "outputs\\v2\\screw_bag\\experiment\\predictions.csv": "c18de92d3a024e5a73d804d021da5eeb0133379e6bf0859a14f3cbe050a0e324",
+    "outputs\\v2\\splicing_connectors\\experiment\\validation_scores.csv": "c9a0fa1273f0f90b9e106976dcb8943faa1a30840ca6c8aa1ffe97f59de4224a",
+    "outputs\\v2\\splicing_connectors\\experiment\\predictions.csv": "b751441eec8119fed320fbf4e01a1ddd6476691e100123b3c9cfb6b6752c5001"
+  },
+  "method": "even validation reference ECDF, odd validation q95, max(B1,C0); no test-selected weight",
+  "test_role": "previously analysed exploratory",
+  "script": "615e6d854e815a4e801eea8938ae84cc0087276c6ad04d2fb74dd9c07923e327"
+}

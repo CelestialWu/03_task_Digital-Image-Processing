@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "training": 1406,
+    "validation": 236,
+    "test": 1258
+  },
+  "bootstrap": [
+    -2.1460737362675064,
+    1.2145285826828043
+  ],
+  "scope": "four full categories; previously analysed test; fixed 5-NN and dimension weights; 2000 paired category-stratified resamples",
+  "sources": {
+    "scripts\\v4_full_representation.py": "3038c0e05e964ebe2f3cc77cd967fff1b3816e1ce3b52a94b43d0f990fc476f9",
+    "scripts\\v4_component_memory.py": "112573c4de3a4f5317a05461e9c95bff511eb623b04c69504080bfbcec4a8550",
+    "outputs\\v2\\breakfast_box\\checkpoints\\deep.joblib": "e778019c27a5378f9d5adbff9748beb19e01d86a48c0d4d89e44952e6593c1e9",
+    "outputs\\v2\\juice_bottle\\checkpoints\\deep.joblib": "15e049217ce78291ddc7460d3e59172739ebf0eb4271786604af4288f9c43230",
+    "outputs\\v2\\screw_bag\\checkpoints\\deep.joblib": "79f9379e34a9f6ff363788390bf423235a0b11df01c1767edab9bba8749d25d6",
+    "outputs\\v2\\splicing_connectors\\checkpoints\\deep.joblib": "cc682e707b5fcde902ff9e4047f189615553f598104bbe7825401cf3ce5bdb43"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-18T09:35:48.030807",
+  "status": "frozen before corrected evaluation",
+  "data_role": "known benchmark re-evaluation, no new held-out test",
+  "methods": [
+    "B1",
+    "B2",
+    "M0",
+    "V4_corrected"
+  ],
+  "unknown_label": "no training prototype means zero reference similarity, cosine distance 1; absent query label ignored",
+  "reference_subsamples": {
+    "fraction": 0.8,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "scope": "V4 region library only; B1 frozen"
+  },
+  "calibration_quantiles": [
+    0.9,
+    0.95,
+    0.975
+  ],
+  "bootstrap": {
+    "n": 2000,
+    "seed": 12345,
+    "stratified": "category and anomaly type",
+    "paired": true
+  },
+  "selection": "retain B1 unless corrected V4 has clear repeatable overall benefit without important category/structural/operating-point regressions; no per-category routing selected from test",
+  "disclosure": "criteria are prospective to corrected run, benchmark already inspected in prior versions"
+}

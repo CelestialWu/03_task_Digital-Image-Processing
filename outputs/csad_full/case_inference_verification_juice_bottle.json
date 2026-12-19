@@ -1,0 +1,18 @@
+[
+  {
+    "path": "data/raw/juice_bottle/test/logical_anomalies/118.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/juice_bottle/test/structural_anomalies/065.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/juice_bottle/test/good/032.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/juice_bottle/test/structural_anomalies/086.png",
+    "score_difference": 0.0
+  }
+]

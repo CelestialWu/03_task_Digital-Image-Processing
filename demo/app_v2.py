@@ -18,7 +18,8 @@ from src.v2_data import CATEGORIES, files, read_rgb
 from src.v2_pipeline import V2Pipeline
 
 seed_all(42)
-app = FastAPI(title='工业逻辑异常检测 V2')
+app = FastAPI(title='工业逻辑异常检测')
+FINAL_METHOD = json.loads((ROOT / 'configs/final_method.json').read_text(encoding='utf-8'))['method']
 _cache = {}
 
 PALETTE = np.array([
@@ -143,7 +144,7 @@ async def api_analyze(request: Request, category: str, split: str = 'test_good',
     can = raw['prepared']['can']
     comps = raw['deep']['components']
     scores = {}
-    for m in ['T0', 'T1', 'T2', 'C0', 'C1', 'C2', 'B2', 'D0', 'F_mean', 'F_max']:
+    for m in ['T0', 'T1', 'T2', 'C0', 'C1', 'C2', 'B1', 'B2', 'D0', 'F_mean', 'F_max']:
         if m in r['scores']:
             scores[m] = dict(score=float(r['scores'][m]),
                              threshold=float(pipe.calibration['thresholds'][m]) if pipe.calibration else None,
@@ -173,8 +174,10 @@ async def api_analyze(request: Request, category: str, split: str = 'test_good',
                            components=len(cand),
                            area_frac=round(sum(c['area'] for c in cand) /
                                            max(int(raw['prepared']['mcan'].sum()), 1), 4))
-    verdict = dict(status='NG' if (fused_ng or app_ng or logic_ng) else 'OK',
-                   rule='外观/逻辑/综合任一分支超阈值即 NG',
+    verdict = dict(status='NG' if r['decisions'][FINAL_METHOD] else 'OK',
+                   rule='B1 分数超过本类别正常验证阈值即 NG',
+                   method=FINAL_METHOD, primary_score=float(r['scores'][FINAL_METHOD]),
+                   primary_threshold=float(pipe.calibration['thresholds'][FINAL_METHOD]),
                    appearance_score=app_score, appearance_ng=app_ng,
                    logic_score=float(r['scores']['C0']), logic_ng=logic_ng,
                    fused_score=float(r['scores']['F_mean']), fused_ng=fused_ng,
@@ -188,9 +191,9 @@ async def api_analyze(request: Request, category: str, split: str = 'test_good',
         composition=png(cv2.resize(composition_rgb(raw['deep']['label_map']), (672, 336), interpolation=cv2.INTER_NEAREST)),
         relations=png(cv2.resize(relation_rgb(can, comps), (672, 336))),
         heat_c2=png(cv2.resize(heat_rgb(can, r['maps']['C0'], scale), (672, 336))),
-        heat_b2=png(cv2.resize(heat_rgb(can, cv2.resize(r['maps']['B2'], (can.shape[1], can.shape[0])), v1scale), (672, 336))),
+        heat_b2=png(cv2.resize(heat_rgb(can, cv2.resize(r['maps'][FINAL_METHOD], (can.shape[1], can.shape[0])), 1.0), (672, 336))),
         scores=scores, components=comp_table,
         verdict=verdict,
         explanation=raw['deep']['explanation'],
         traditional_explanation=raw['trad']['explanation'],
-        note='分数为正常验证集标定后的原始分支分数；C2 为元件级关系模型，B2 为 V1 视觉簇关系基线。')
+        note='最终判定采用 B1，各类别阈值由正常验证集标定。元件区域与偏差为辅助检查信息，不作为 B1 的因果解释。')

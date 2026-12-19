@@ -1,0 +1,16 @@
+{
+  "test_paths": 1258,
+  "inference_rows_including_validation": 1494,
+  "metric_checks": 24,
+  "cases": 16,
+  "case_max_score_difference": 2.842170943040401e-14,
+  "local_pixel_duplicate_pairs": 0,
+  "abstract_sentences": 5,
+  "figure_references": 40,
+  "missing_figures": [],
+  "official_checkpoint_training_manifest_verified": false,
+  "official_archive_byte_verified": false,
+  "office_exported": false,
+  "ppt_updated": false,
+  "final_package_generated": false
+}

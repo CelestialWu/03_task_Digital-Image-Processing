@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "category": "breakfast_box",
+      "split": "test_good",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "OK"
+    },
+    {
+      "category": "breakfast_box",
+      "split": "logical",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "NG"
+    },
+    {
+      "category": "breakfast_box",
+      "split": "structural",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "OK"
+    },
+    {
+      "category": "juice_bottle",
+      "split": "test_good",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "OK"
+    },
+    {
+      "category": "juice_bottle",
+      "split": "logical",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "NG"
+    },
+    {
+      "category": "juice_bottle",
+      "split": "structural",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "NG"
+    },
+    {
+      "category": "screw_bag",
+      "split": "test_good",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "OK"
+    },
+    {
+      "category": "screw_bag",
+      "split": "logical",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "OK"
+    },
+    {
+      "category": "screw_bag",
+      "split": "structural",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "NG"
+    },
+    {
+      "category": "splicing_connectors",
+      "split": "test_good",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "OK"
+    },
+    {
+      "category": "splicing_connectors",
+      "split": "logical",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "NG"
+    },
+    {
+      "category": "splicing_connectors",
+      "split": "structural",
+      "stem": "000",
+      "difference": 0.0,
+      "verdict": "OK"
+    }
+  ],
+  "invalid_image_status": 400
+}

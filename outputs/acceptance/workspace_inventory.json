@@ -1,0 +1,37 @@
+[
+  {
+    "directory": "src",
+    "files": 26,
+    "bytes": 182876
+  },
+  {
+    "directory": "scripts",
+    "files": 73,
+    "bytes": 486163
+  },
+  {
+    "directory": "demo",
+    "files": 6,
+    "bytes": 52386
+  },
+  {
+    "directory": "configs",
+    "files": 3,
+    "bytes": 3802
+  },
+  {
+    "directory": "docs",
+    "files": 23,
+    "bytes": 112383
+  },
+  {
+    "directory": "outputs",
+    "files": 9044,
+    "bytes": 7019691187
+  },
+  {
+    "directory": "deliverables",
+    "files": 38,
+    "bytes": 257226886
+  }
+]

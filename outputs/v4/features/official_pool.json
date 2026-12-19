@@ -1,0 +1,9 @@
+{
+  "module": "work\\third_party\\LogiCo\\models\\logico.py",
+  "source_sha256": "1e17f9c5c7279ef7bc5f2d3c2358a916b677530c4a2eb432fb700ccf877b1627",
+  "methods": [
+    "get_comp_prototypes",
+    "lookup"
+  ],
+  "note": "exact official methods on project DINOv2 features; not full LogiCo inference"
+}

@@ -1,0 +1,13 @@
+category,kind,n,both,B1_only,CSAD_only,neither,PH,LGST,CSAD,B1
+breakfast_box,good,102,0,6,1,95,1,1,1,6
+breakfast_box,logical_anomalies,83,50,25,4,4,57,36,54,75
+breakfast_box,structural_anomalies,90,21,42,0,27,24,19,21,63
+juice_bottle,good,94,1,5,6,82,6,1,7,6
+juice_bottle,logical_anomalies,142,92,1,41,8,112,124,133,93
+juice_bottle,structural_anomalies,94,59,4,24,7,44,80,83,63
+screw_bag,good,122,0,8,3,111,3,4,3,8
+screw_bag,logical_anomalies,137,20,0,114,3,137,6,134,20
+screw_bag,structural_anomalies,82,27,19,25,11,52,29,52,46
+splicing_connectors,good,119,2,11,1,105,8,4,3,13
+splicing_connectors,logical_anomalies,108,57,2,38,11,61,92,95,59
+splicing_connectors,structural_anomalies,85,31,10,30,14,26,63,61,41

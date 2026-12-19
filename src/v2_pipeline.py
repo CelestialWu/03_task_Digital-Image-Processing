@@ -97,9 +97,9 @@ class V2Pipeline:
 
     def raw(self, rgb=None, prepared=None, fcan=None, fraw=None, rraw=None):
         p = prepared or self.prepare(rgb)
-        fcan = fcan if fcan is not None else self._extractor('dino')(p['can'])
-        fraw = fraw if fraw is not None else self._extractor('dino')(p['rgb'])
-        rraw = rraw if rraw is not None else self._extractor('resnet')(p['rgb'])
+        fcan = fcan if fcan is not None else self._extractor('dino')(p['can']).astype(np.float16).astype(np.float32)
+        fraw = fraw if fraw is not None else self._extractor('dino')(p['rgb']).astype(np.float16).astype(np.float32)
+        rraw = rraw if rraw is not None else self._extractor('resnet')(p['rgb']).astype(np.float16).astype(np.float32)
         deep, ddesc = self.deep.predict(fcan, p['can'], p['mcan'], p['meta'])
         trad, tdesc = self.trad.predict(p['can'], p['mcan'], p['meta'])
         base = self.base_v1.raw(fraw, rraw)

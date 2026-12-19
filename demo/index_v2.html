@@ -49,8 +49,8 @@
 </head>
 <body>
 <header>
-  <h1>工业装配逻辑异常检测 · V2 可解释定位演示</h1>
-  <span>前景归一化 · 深度元件组成图 · 显式关系建模 · 传统/深度融合 · 真实推理</span>
+  <h1>工业产品异常检测 · 最终方案 B1</h1>
+  <span>真实推理 · 传统与深度对照 · 元件辅助检查</span>
 </header>
 <main>
   <div class="row" id="tabs"></div>
@@ -139,16 +139,16 @@ function render(r){
     $('#verdict').style.display='flex';
     $('#verdict').className='verdict';
     $('#verdict').innerHTML=`
-      <div class="vbig ${v.status==='NG'?'ng':'ok'}"><div class="lab">综合判定</div><div class="st">${v.status}</div><div class="lab">${v.rule||'阈值来自正常验证集 95% 分位'}</div></div>
-      <div class="vcard"><div class="k">外观异常分数 (D0 局部深度)</div><div class="v ${v.appearance_ng?'bad':'okc'}">${v.appearance_score.toFixed(2)} ${v.appearance_ng?'异常':'正常'}</div>
-        <div class="k" style="margin-top:8px">逻辑异常分数 (C0 元件组成)</div><div class="v ${v.logic_ng?'bad':'okc'}">${v.logic_score.toFixed(2)} ${v.logic_ng?'异常':'正常'}</div></div>
-      <div class="vcard"><div class="k">综合分数 (F_mean)</div><div class="v ${v.fused_ng?'bad':'okc'}">${v.fused_score.toFixed(2)}</div>
-        <div class="suspect">${sus}</div><div class="k" style="margin-top:6px">主要偏差：${v.reasons.join('、')}</div></div>`;
+      <div class="vbig ${v.status==='NG'?'ng':'ok'}"><div class="lab">最终判定 (B1)</div><div class="st">${v.status}</div><div class="lab">${v.rule||'阈值来自正常验证集 95% 分位'}</div></div>
+      <div class="vcard"><div class="k">辅助外观分数 (D0)</div><div class="v ${v.appearance_ng?'bad':'okc'}">${v.appearance_score.toFixed(2)} ${v.appearance_ng?'异常':'正常'}</div>
+        <div class="k" style="margin-top:8px">辅助组成分数 (C0)</div><div class="v ${v.logic_ng?'bad':'okc'}">${v.logic_score.toFixed(2)} ${v.logic_ng?'异常':'正常'}</div></div>
+      <div class="vcard"><div class="k">主分数 (B1)</div><div class="v ${v.status==='NG'?'bad':'okc'}">${v.primary_score.toFixed(2)}</div>
+        <div class="suspect">${sus}</div><div class="k" style="margin-top:6px">辅助元件偏差：${v.reasons.join('、')}</div></div>`;
   } else { $('#verdict').style.display='none'; }
   const panels=[['输入图像',r.input],['前景/背景抑制',r.foreground],['规范化产品',r.canonical],
-    ['元件组成图',r.composition],['元件关系图',r.relations],['C0 元件组成热图',r.heat_c2],['B2 V1 基线热图',r.heat_b2]];
+    ['元件组成图',r.composition],['元件关系图',r.relations],['C0 元件组成热图',r.heat_c2],['B1 视觉基线热图',r.heat_b2]];
   $('#images').innerHTML=panels.map(([t,src])=>`<div class="card"><h3>${t}</h3><img src="data:image/png;base64,${src}"/></div>`).join('');
-  const names={T0:'T0 传统模板',T1:'T1 传统组成',T2:'T2 传统关系',C0:'C0 元件组成',C1:'C1 元件几何',C2:'C2 元件关系',B2:'B2 V1深度关系',D0:'D0 局部深度',F_mean:'F 等权融合',F_max:'F 最大值融合'};
+  const names={T0:'T0 传统模板',T1:'T1 传统组成',T2:'T2 传统关系',C0:'C0 元件组成',C1:'C1 元件几何',C2:'C2 元件关系',B1:'B1 视觉主方案',B2:'B2 V1深度关系',D0:'D0 局部深度',F_mean:'F 等权融合',F_max:'F 最大值融合'};
   $('#scores').innerHTML='<tr><th>方法</th><th>分数</th><th>阈值</th><th>判定</th></tr>'+
     Object.entries(r.scores).map(([k,v])=>`<tr><td>${names[k]||k}</td><td>${v.score.toFixed(4)}</td><td>${v.threshold!=null?v.threshold.toFixed(4):'-'}</td><td class="${v.abnormal?'bad':'ok'}">${v.abnormal?'异常':'正常'}</td></tr>`).join('');
   $('#components').innerHTML='<tr><th>#</th><th>区域标签</th><th>面积占比</th><th>质心(x,y)</th></tr>'+

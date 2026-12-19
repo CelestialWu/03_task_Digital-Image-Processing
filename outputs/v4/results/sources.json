@@ -1,0 +1,8 @@
+{
+  "src\\v4_memory.py": "f7bae988823ad2c523cc2d80ec0a71c4a2769c1bb5ff1413f8a83aa747838241",
+  "scripts\\v4_validate_final.py": "ebef6a9800c38a7744549a95ccffda45cc48ffaf2ef2f69b226c924a46d8bc45",
+  "outputs\\v2\\breakfast_box\\experiment\\calibration.json": "b997fbeee58fa7c0f975c2cca6364b908213ea10e9e71a2889c418310c54b061",
+  "outputs\\v2\\juice_bottle\\experiment\\calibration.json": "849f4631cd3fcf711bd906c2af20a216a71098f98713eefddc9870019e3d482f",
+  "outputs\\v2\\screw_bag\\experiment\\calibration.json": "8116b6518d783c7e9c67a298e91051de98fe22c463cd2f1cbeca534064543323",
+  "outputs\\v2\\splicing_connectors\\experiment\\calibration.json": "3561ad289b64ac4aebd433e33735f104a56cc9ec97cd7fdb00e8371e76f8eb78"
+}

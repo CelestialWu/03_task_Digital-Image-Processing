@@ -1,0 +1,15 @@
+{
+  "method": "B1",
+  "threshold": "existing per-category normal validation q95; strict greater",
+  "scope": "four known product classes",
+  "supporting_methods": [
+    "D0",
+    "C0",
+    "C2",
+    "T1",
+    "T2"
+  ],
+  "decision": "supporting methods do not change primary verdict",
+  "V4": "corrected experimental only; no stable four-category improvement",
+  "evidence": "outputs/v4/results"
+}

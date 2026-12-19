@@ -1,0 +1,4 @@
+breakfast_box {'test/good': 102, 'test/logical_anomalies': 83, 'test/structural_anomalies': 90, 'train/good': 351, 'validation/good': 62}
+juice_bottle {'test/good': 94, 'test/logical_anomalies': 142, 'test/structural_anomalies': 94, 'train/good': 335, 'validation/good': 54}
+screw_bag {'test/good': 122, 'test/logical_anomalies': 137, 'test/structural_anomalies': 82, 'train/good': 360, 'validation/good': 60}
+splicing_connectors {'test/good': 119, 'test/logical_anomalies': 108, 'test/structural_anomalies': 85, 'train/good': 360, 'validation/good': 60}

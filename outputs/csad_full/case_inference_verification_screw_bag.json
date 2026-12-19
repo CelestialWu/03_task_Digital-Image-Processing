@@ -1,0 +1,18 @@
+[
+  {
+    "path": "data/raw/screw_bag/test/logical_anomalies/132.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/screw_bag/test/structural_anomalies/002.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/screw_bag/test/good/065.png",
+    "score_difference": 0.0
+  },
+  {
+    "path": "data/raw/screw_bag/test/structural_anomalies/075.png",
+    "score_difference": 0.0
+  }
+]

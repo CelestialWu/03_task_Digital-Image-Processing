@@ -1,0 +1,13 @@
+﻿category,group,both_correct,B1_only,C0_only,both_wrong
+breakfast_box,test_good,89,7,6,0
+breakfast_box,logical,37,38,1,7
+breakfast_box,structural,8,55,1,26
+juice_bottle,test_good,84,4,6,0
+juice_bottle,logical,43,50,3,46
+juice_bottle,structural,12,51,1,30
+screw_bag,test_good,106,8,7,1
+screw_bag,logical,4,16,19,98
+screw_bag,structural,10,36,4,32
+splicing_connectors,test_good,104,2,13,0
+splicing_connectors,logical,22,37,7,42
+splicing_connectors,structural,1,40,4,40

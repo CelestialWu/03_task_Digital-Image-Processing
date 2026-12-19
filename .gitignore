@@ -17,3 +17,10 @@ outputs/v2/*/checkpoints/
 outputs/logs/environment_full.txt
 outputs/logs/demo_stdout.log
 outputs/logs/demo_stderr.log
+outputs/v4/features/*_repr.npz
+outputs/v4/features/*_diagnostic.npz
+
+# Local documents and submission archives
+*.docx
+*.pptx
+deliverables/
